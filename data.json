@@ -39576,6 +39576,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx0h6cdovi1sbb",
+      "createdAt": "2026-11-28T13:57:56.652Z",
+      "dataAtendimento": "2026-11-28",
+      "nomeCliente": "adelino",
+      "contatoCliente": "+55 69 9234-9107",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -39604,5 +39620,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-28T13:35:59.037Z"
+  "updatedAt": "2026-11-28T13:57:57.821Z"
 }
