@@ -39651,14 +39651,15 @@
       "nomeCliente": "Luana",
       "contatoCliente": "+55 31 9336-3737",
       "origem": "Prime Gourmet",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Link enviado",
       "produtoInteresse": "",
       "dataVenda": "2026-11-28",
       "valorVenda": "390.00",
       "numeroPedido": "22001",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-11-28T17:21:24.512Z"
     }
   ],
   "siteVendas": [
@@ -39687,5 +39688,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-28T17:21:10.902Z"
+  "updatedAt": "2026-11-28T17:21:24.512Z"
 }
