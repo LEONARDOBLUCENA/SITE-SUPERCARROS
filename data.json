@@ -39560,6 +39560,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx0ge2jhwuwaev",
+      "createdAt": "2026-11-28T13:35:57.533Z",
+      "dataAtendimento": "2026-11-28",
+      "nomeCliente": "~Cristiane Linhaus Bienow",
+      "contatoCliente": "+55 69 8485-6266",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -39588,5 +39604,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-28T13:32:30.049Z"
+  "updatedAt": "2026-11-28T13:35:59.037Z"
 }
