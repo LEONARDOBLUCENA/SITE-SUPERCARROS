@@ -39693,6 +39693,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx0tkehvjaa5of",
+      "createdAt": "2026-11-28T19:44:47.971Z",
+      "dataAtendimento": "2026-11-28",
+      "nomeCliente": "Dos santos",
+      "contatoCliente": "+55 79 8135-0979",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -39721,5 +39737,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-28T17:47:40.659Z"
+  "updatedAt": "2026-11-28T19:44:49.960Z"
 }
