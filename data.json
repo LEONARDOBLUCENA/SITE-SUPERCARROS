@@ -39420,17 +39420,18 @@
       "id": "rmx0dom3ueuj7xx",
       "createdAt": "2026-11-28T12:20:10.602Z",
       "dataAtendimento": "2026-11-28",
-      "nomeCliente": "Sem nome",
+      "nomeCliente": "Matheus soares ",
       "contatoCliente": "+55 21 99796-0907",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-11-28",
+      "valorVenda": "190.00",
+      "numeroPedido": "21991",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-11-28T13:32:30.049Z"
     },
     {
       "id": "rmx0dqqwgjb4yij",
@@ -39587,5 +39588,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-28T13:11:56.226Z"
+  "updatedAt": "2026-11-28T13:32:30.049Z"
 }
