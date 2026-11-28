@@ -39709,6 +39709,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx0vo2hgql7pbz",
+      "createdAt": "2026-11-28T20:43:38.260Z",
+      "dataAtendimento": "2026-11-28",
+      "nomeCliente": "~Jackeline silva",
+      "contatoCliente": "+55 96 8117-8434",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -39737,5 +39753,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-28T19:44:49.960Z"
+  "updatedAt": "2026-11-28T20:43:39.475Z"
 }
