@@ -31141,12 +31141,12 @@
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "drive+ carona portofino",
       "dataVenda": "2026-11-08",
-      "valorVenda": "3270.00",
-      "numeroPedido": "21163  e 21995",
+      "valorVenda": "2950.00",
+      "numeroPedido": "21163  ",
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-11-28T14:21:37.811Z"
+      "updatedAt": "2026-11-28T17:22:30.910Z"
     },
     {
       "id": "rmw8ebrcx6saca9",
@@ -39688,5 +39688,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-28T17:21:24.512Z"
+  "updatedAt": "2026-11-28T17:22:30.910Z"
 }
