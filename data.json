@@ -39660,6 +39660,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-11-28T17:21:24.512Z"
+    },
+    {
+      "id": "rmx0oi7irjn66uw",
+      "createdAt": "2026-11-28T17:23:07.539Z",
+      "dataAtendimento": "2026-11-28",
+      "nomeCliente": "Kauan",
+      "contatoCliente": "+55 71 9159-9018",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-11-28",
+      "valorVenda": "320.00",
+      "numeroPedido": "21995",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -39688,5 +39704,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-28T17:22:30.910Z"
+  "updatedAt": "2026-11-28T17:23:09.386Z"
 }
