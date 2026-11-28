@@ -39676,6 +39676,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx0okz4qa63mfx",
+      "createdAt": "2026-11-28T17:25:16.634Z",
+      "dataAtendimento": "2026-11-28",
+      "nomeCliente": "~Edson Locação Ubatuba",
+      "contatoCliente": "+55 12 99708-0518",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -39704,5 +39720,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-28T17:23:09.386Z"
+  "updatedAt": "2026-11-28T17:25:17.837Z"
 }
