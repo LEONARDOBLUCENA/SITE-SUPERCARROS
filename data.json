@@ -39517,9 +39517,9 @@
       "id": "rmx0exqabnpzuor",
       "createdAt": "2026-11-28T12:55:15.539Z",
       "dataAtendimento": "2026-11-28",
-      "nomeCliente": "Sem nome",
+      "nomeCliente": "andré",
       "contatoCliente": "+55 69 8477-6610",
-      "origem": "Voucher Cotas",
+      "origem": "Cara de Mau",
       "statusAtendimento": "Dúvidas",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -39527,7 +39527,8 @@
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-11-28T17:34:10.974Z"
     },
     {
       "id": "rmx0fcd62brnm4q",
@@ -39720,5 +39721,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-28T17:25:17.837Z"
+  "updatedAt": "2026-11-28T17:34:10.974Z"
 }
