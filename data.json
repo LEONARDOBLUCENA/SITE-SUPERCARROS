@@ -39608,6 +39608,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx0mwopgoilqr7",
+      "createdAt": "2026-11-28T16:38:23.764Z",
+      "dataAtendimento": "2026-11-28",
+      "nomeCliente": "mariana ana",
+      "contatoCliente": "+55 11 98555-8286",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -39636,5 +39652,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-28T16:38:07.265Z"
+  "updatedAt": "2026-11-28T16:38:25.070Z"
 }
