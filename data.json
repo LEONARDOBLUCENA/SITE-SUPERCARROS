@@ -39886,10 +39886,10 @@
       "dataVenda": "2026-11-29",
       "valorVenda": "580.00",
       "numeroPedido": "22039",
-      "statusPagamento": "Pendente",
+      "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-11-29T16:16:08.022Z"
+      "updatedAt": "2026-11-29T16:16:25.418Z"
     }
   ],
   "siteVendas": [
@@ -39918,5 +39918,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T16:16:08.022Z"
+  "updatedAt": "2026-11-29T16:16:25.418Z"
 }
