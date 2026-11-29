@@ -39411,14 +39411,15 @@
       "nomeCliente": "Mariana",
       "contatoCliente": "+55 24 99966-6211",
       "origem": "Prime Gourmet",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-11-29",
+      "valorVenda": "99.00",
+      "numeroPedido": "22077",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-11-29T21:00:34.341Z"
     },
     {
       "id": "rmx0dr38i4aqmey",
@@ -40211,5 +40212,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T20:01:57.693Z"
+  "updatedAt": "2026-11-29T21:00:34.341Z"
 }
