@@ -37995,12 +37995,12 @@
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-11-25",
-      "valorVenda": "1070.00",
+      "valorVenda": "1470.00",
       "numeroPedido": "21853",
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-11-25T17:04:35.493Z"
+      "updatedAt": "2026-11-29T23:00:32.680Z"
     },
     {
       "id": "rmww4925pjjj12k",
@@ -40244,5 +40244,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T23:00:24.373Z"
+  "updatedAt": "2026-11-29T23:00:32.680Z"
 }
