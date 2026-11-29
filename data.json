@@ -40184,6 +40184,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx2cpy0h9nj10c",
+      "createdAt": "2026-11-29T21:28:45.425Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "~Isabella Antunes",
+      "contatoCliente": "+55 31 8794-3502",
+      "origem": "",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "drive boxster integral + cayman cortesia",
+      "dataVenda": "2026-11-29",
+      "valorVenda": "440.00",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -40212,5 +40228,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T21:00:34.341Z"
+  "updatedAt": "2026-11-29T21:28:46.622Z"
 }
