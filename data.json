@@ -39906,6 +39906,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx22si0muknhxh",
+      "createdAt": "2026-11-29T16:50:48.502Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "Alex",
+      "contatoCliente": "+55 83 9940-9885",
+      "origem": "",
+      "statusAtendimento": "Link enviado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-11-29",
+      "valorVenda": "434.00",
+      "numeroPedido": "22049",
+      "statusPagamento": "Pendente",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -39934,5 +39950,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T16:34:29.994Z"
+  "updatedAt": "2026-11-29T16:50:49.771Z"
 }
