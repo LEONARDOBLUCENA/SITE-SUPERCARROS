@@ -39933,12 +39933,13 @@
       "origem": "",
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
+      "dataVenda": "2026-11-29",
       "valorVenda": "186.50",
       "numeroPedido": "22051",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-11-29T19:08:11.963Z"
     },
     {
       "id": "rmx26c33f355kw8",
@@ -40192,5 +40193,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T18:59:47.948Z"
+  "updatedAt": "2026-11-29T19:08:11.963Z"
 }
