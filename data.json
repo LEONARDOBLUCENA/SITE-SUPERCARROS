@@ -39923,6 +39923,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-11-29T17:11:48.245Z"
+    },
+    {
+      "id": "rmx24reuyt722oh",
+      "createdAt": "2026-11-29T17:45:56.986Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "débora",
+      "contatoCliente": "+55 83 8800-1634",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "186.50",
+      "numeroPedido": "22051",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -39951,5 +39967,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T17:11:48.245Z"
+  "updatedAt": "2026-11-29T17:45:59.156Z"
 }
