@@ -39216,14 +39216,15 @@
       "nomeCliente": "deliane",
       "contatoCliente": "+55 86 9988-3874",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "valorVenda": "137.00",
+      "numeroPedido": "22033",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-11-29T14:50:12.333Z"
     },
     {
       "id": "rmwzg1rkokvt0bu",
@@ -39900,5 +39901,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T14:33:57.935Z"
+  "updatedAt": "2026-11-29T14:50:12.334Z"
 }
