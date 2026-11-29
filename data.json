@@ -39914,14 +39914,15 @@
       "nomeCliente": "Alex",
       "contatoCliente": "+55 83 9940-9885",
       "origem": "",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-11-29",
       "valorVenda": "434.00",
       "numeroPedido": "22049",
-      "statusPagamento": "Pendente",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-11-29T17:11:48.245Z"
     }
   ],
   "siteVendas": [
@@ -39950,5 +39951,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T16:50:49.771Z"
+  "updatedAt": "2026-11-29T17:11:48.245Z"
 }
