@@ -38231,23 +38231,6 @@
       "vendedora": "bruna"
     },
     {
-      "id": "rmwweym2fk5z1xx",
-      "createdAt": "2026-11-25T17:44:52.023Z",
-      "dataAtendimento": "2026-11-25",
-      "nomeCliente": "Lilian ",
-      "contatoCliente": "71 8487-5022",
-      "origem": "Upgrade Site",
-      "statusAtendimento": "Cliente desistiu",
-      "produtoInteresse": "",
-      "dataVenda": "2026-11-25",
-      "valorVenda": "1470.00",
-      "numeroPedido": "21853",
-      "statusPagamento": "Cancelado",
-      "observacao": "",
-      "vendedora": "gisele",
-      "updatedAt": "2026-11-26T00:36:28.889Z"
-    },
-    {
       "id": "rmwwf3ko9zkxwju",
       "createdAt": "2026-11-25T17:48:43.497Z",
       "dataAtendimento": "2026-11-25",
@@ -40261,5 +40244,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T22:57:50.038Z"
+  "updatedAt": "2026-11-29T23:00:24.373Z"
 }
