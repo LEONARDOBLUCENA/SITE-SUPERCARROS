@@ -40265,6 +40265,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx2i0x5yy0905t",
+      "createdAt": "2026-11-29T23:57:15.622Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "Cleide Oliveira",
+      "contatoCliente": "(73) 99153 8674",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -40293,5 +40309,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T23:56:56.758Z"
+  "updatedAt": "2026-11-29T23:57:17.184Z"
 }
