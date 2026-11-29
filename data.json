@@ -38985,13 +38985,14 @@
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-11-27",
-      "valorVenda": "250.80",
+      "valorVenda": "264.00",
       "numeroPedido": "21939",
       "statusPagamento": "Pago",
       "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
-      "compartilhado": true
+      "compartilhado": true,
+      "updatedAt": "2026-11-29T23:08:48.181Z"
     },
     {
       "id": "rmwz5v039dghbe2",
@@ -40244,5 +40245,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T23:00:32.680Z"
+  "updatedAt": "2026-11-29T23:08:48.181Z"
 }
