@@ -39972,6 +39972,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx270mkidzyir0",
+      "createdAt": "2026-11-29T18:49:06.114Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "Wilian",
+      "contatoCliente": "+55 51 9643-9593",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -40000,5 +40016,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T18:48:49.434Z"
+  "updatedAt": "2026-11-29T18:49:08.122Z"
 }
