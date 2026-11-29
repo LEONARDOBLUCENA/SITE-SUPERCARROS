@@ -40068,6 +40068,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx275zy28dhyh1",
+      "createdAt": "2026-11-29T18:53:16.730Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "~Stefany Anjos",
+      "contatoCliente": "+55 68 9912-2896",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -40096,5 +40112,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T18:52:20.908Z"
+  "updatedAt": "2026-11-29T18:53:19.330Z"
 }
