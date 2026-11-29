@@ -40051,11 +40051,11 @@
       "produtoInteresse": "",
       "dataVenda": "2026-11-29",
       "valorVenda": "743.00",
-      "numeroPedido": "22073",
+      "numeroPedido": "22081",
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-11-29T22:19:32.098Z"
+      "updatedAt": "2026-11-29T23:30:17.486Z"
     },
     {
       "id": "rmx275zy28dhyh1",
@@ -40261,5 +40261,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T23:28:21.809Z"
+  "updatedAt": "2026-11-29T23:30:17.486Z"
 }
