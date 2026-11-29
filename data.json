@@ -39956,6 +39956,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-11-29T18:43:46.609Z"
+    },
+    {
+      "id": "rmx2708betehadl",
+      "createdAt": "2026-11-29T18:48:47.642Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "~Silp0",
+      "contatoCliente": "+55 42 9802-2104",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "gtr",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -39984,5 +40000,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T18:43:46.609Z"
+  "updatedAt": "2026-11-29T18:48:49.434Z"
 }
