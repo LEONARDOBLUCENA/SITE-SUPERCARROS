@@ -40345,6 +40345,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx2i39dn42tpql",
+      "createdAt": "2026-11-29T23:59:04.763Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 95 9148-1125",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -40373,5 +40389,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T23:58:47.161Z"
+  "updatedAt": "2026-11-29T23:59:06.553Z"
 }
