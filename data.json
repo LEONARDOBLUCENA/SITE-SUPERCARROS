@@ -40157,14 +40157,15 @@
       "nomeCliente": "francieli",
       "contatoCliente": "+55 47 9612-9952",
       "origem": "Prime Gourmet",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-11-29",
+      "valorVenda": "99.00",
+      "numeroPedido": "22067",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-11-29T19:50:49.147Z"
     },
     {
       "id": "rmx27ry04nk77le",
@@ -40209,5 +40210,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T19:10:22.087Z"
+  "updatedAt": "2026-11-29T19:50:49.147Z"
 }
