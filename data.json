@@ -39952,10 +39952,10 @@
       "dataVenda": "2026-11-29",
       "valorVenda": "1017.00",
       "numeroPedido": "22059",
-      "statusPagamento": "Pendente",
+      "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-11-29T18:42:58.258Z"
+      "updatedAt": "2026-11-29T18:43:11.006Z"
     }
   ],
   "siteVendas": [
@@ -39984,5 +39984,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T18:42:58.258Z"
+  "updatedAt": "2026-11-29T18:43:11.006Z"
 }
