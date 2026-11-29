@@ -40329,6 +40329,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx2i2ueq5n6u59",
+      "createdAt": "2026-11-29T23:58:45.362Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "~Renan ®️",
+      "contatoCliente": "+55 98 9111-0555",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -40357,5 +40373,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T23:58:06.027Z"
+  "updatedAt": "2026-11-29T23:58:47.161Z"
 }
