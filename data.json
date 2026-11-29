@@ -39890,6 +39890,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-11-29T16:16:25.418Z"
+    },
+    {
+      "id": "rmx227hpe13wcpk",
+      "createdAt": "2026-11-29T16:34:28.322Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "leia",
+      "contatoCliente": "+55 14 99845-0043",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-11-29",
+      "valorVenda": "349.00",
+      "numeroPedido": "22047",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -39918,5 +39934,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T16:29:33.827Z"
+  "updatedAt": "2026-11-29T16:34:29.994Z"
 }
