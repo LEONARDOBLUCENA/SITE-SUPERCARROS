@@ -40020,6 +40020,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx273mc6lvp3s6",
+      "createdAt": "2026-11-29T18:51:25.782Z",
+      "dataAtendimento": "2026-11-26",
+      "nomeCliente": "cintia",
+      "contatoCliente": "+55 18 99742-2914",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -40048,5 +40064,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T18:50:02.378Z"
+  "updatedAt": "2026-11-29T18:51:27.775Z"
 }
