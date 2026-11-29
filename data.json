@@ -40015,12 +40015,13 @@
       "origem": "",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-11-29",
+      "valorVenda": "1060.00",
+      "numeroPedido": "22069",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-11-29T20:01:37.681Z"
     },
     {
       "id": "rmx273mc6lvp3s6",
@@ -40210,5 +40211,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T19:50:49.147Z"
+  "updatedAt": "2026-11-29T20:01:37.681Z"
 }
