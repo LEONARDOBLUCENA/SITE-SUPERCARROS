@@ -32887,15 +32887,15 @@
       "nomeCliente": "~Dayane Ameno",
       "contatoCliente": "+55 31 7543-6584",
       "origem": "",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Sem retorno/perdido",
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "434.00",
       "numeroPedido": "21333",
-      "statusPagamento": "Pendente",
+      "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-11-13T13:14:30.040Z"
+      "updatedAt": "2026-11-29T12:56:51.960Z"
     },
     {
       "id": "rmweytlulh61gmv",
@@ -39881,5 +39881,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T12:54:45.633Z"
+  "updatedAt": "2026-11-29T12:56:51.960Z"
 }
