@@ -39218,13 +39218,13 @@
       "origem": "WhatsApp",
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
+      "dataVenda": "2026-11-29",
       "valorVenda": "137.00",
       "numeroPedido": "22033",
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-11-29T14:50:12.333Z"
+      "updatedAt": "2026-11-29T16:29:33.827Z"
     },
     {
       "id": "rmwzg1rkokvt0bu",
@@ -39918,5 +39918,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T16:16:25.418Z"
+  "updatedAt": "2026-11-29T16:29:33.827Z"
 }
