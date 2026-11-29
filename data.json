@@ -40063,14 +40063,15 @@
       "nomeCliente": "rodrigo",
       "contatoCliente": "+55 81 9965-9936",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Dúvidas",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-11-29",
+      "valorVenda": "743.00",
+      "numeroPedido": "22073",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-11-29T22:19:32.098Z"
     },
     {
       "id": "rmx275zy28dhyh1",
@@ -40260,5 +40261,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T21:38:52.808Z"
+  "updatedAt": "2026-11-29T22:19:32.098Z"
 }
