@@ -14508,7 +14508,7 @@
       "nomeCliente": "~Matheus Maia",
       "contatoCliente": "+55 75 9109-4468",
       "origem": "",
-      "statusAtendimento": "Recuperação",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "valor para cobrir laçador",
       "dataVenda": "2026-11-25",
       "valorVenda": "450.00",
@@ -14516,7 +14516,7 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-11-26T01:17:24.126Z"
+      "updatedAt": "2026-11-29T22:57:50.038Z"
     },
     {
       "id": "rmuo8musz51c7gn",
@@ -40261,5 +40261,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T22:19:32.098Z"
+  "updatedAt": "2026-11-29T22:57:50.038Z"
 }
