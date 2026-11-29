@@ -39837,6 +39837,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx1ucwllwn2ai8",
+      "createdAt": "2026-11-29T12:54:43.977Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "~Bruno Barbalho",
+      "contatoCliente": "+55 84 9855-6007",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -39865,5 +39881,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T12:29:48.416Z"
+  "updatedAt": "2026-11-29T12:54:45.633Z"
 }
