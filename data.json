@@ -37163,14 +37163,15 @@
       "nomeCliente": "~Helena Rosenkranz",
       "contatoCliente": "+55 81 8899-9132",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Em negociação",
+      "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-11-29T13:12:50.768Z"
     },
     {
       "id": "rmwsimtefztrocs",
@@ -39866,5 +39867,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T13:10:44.440Z"
+  "updatedAt": "2026-11-29T13:12:50.768Z"
 }
