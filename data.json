@@ -38650,22 +38650,6 @@
       "vendedora": "gisele"
     },
     {
-      "id": "rmwy1rbgtsggly7",
-      "createdAt": "2026-11-26T21:10:49.037Z",
-      "dataAtendimento": "2026-11-26",
-      "nomeCliente": "Wenderson",
-      "contatoCliente": "+55 81 8185-6595",
-      "origem": "",
-      "statusAtendimento": "Em negociação",
-      "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
-      "observacao": "",
-      "vendedora": "gisele"
-    },
-    {
       "id": "rmwy2kcangsh9q2",
       "createdAt": "2026-11-26T21:33:23.135Z",
       "dataAtendimento": "2026-11-26",
@@ -39882,5 +39866,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T13:08:50.744Z"
+  "updatedAt": "2026-11-29T13:10:44.440Z"
 }
