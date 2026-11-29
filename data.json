@@ -39773,6 +39773,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx1t5wk9p1s2b3",
+      "createdAt": "2026-11-29T12:21:17.721Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "kauã",
+      "contatoCliente": "+55 71 8686-1075",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -39801,5 +39817,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T12:10:45.819Z"
+  "updatedAt": "2026-11-29T12:21:18.953Z"
 }
