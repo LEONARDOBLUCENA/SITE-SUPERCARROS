@@ -39805,6 +39805,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx1t9syskwtiaf",
+      "createdAt": "2026-11-29T12:24:19.684Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "~Kímberly Rodrigues",
+      "contatoCliente": "+55 27 99812-0590",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -39833,5 +39849,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T12:24:02.631Z"
+  "updatedAt": "2026-11-29T12:24:21.278Z"
 }
