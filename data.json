@@ -39944,7 +39944,7 @@
       "id": "rmx26c33f355kw8",
       "createdAt": "2026-11-29T18:30:01.131Z",
       "dataAtendimento": "2026-11-29",
-      "nomeCliente": "alexandre",
+      "nomeCliente": "alexandre/pollyana",
       "contatoCliente": "+55 62 9980-5507",
       "origem": "WhatsApp",
       "statusAtendimento": "Pedido finalizado",
@@ -39955,7 +39955,7 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-11-29T18:43:46.609Z"
+      "updatedAt": "2026-11-29T18:49:29.251Z"
     },
     {
       "id": "rmx2708betehadl",
@@ -40016,5 +40016,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T18:49:08.122Z"
+  "updatedAt": "2026-11-29T18:49:29.251Z"
 }
