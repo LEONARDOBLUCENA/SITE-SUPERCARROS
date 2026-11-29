@@ -32831,22 +32831,6 @@
       "compartilhado": true
     },
     {
-      "id": "rmwe0aum6mb277c",
-      "createdAt": "2026-11-12T20:34:37.566Z",
-      "dataAtendimento": "2026-11-12",
-      "nomeCliente": "mary",
-      "contatoCliente": "+55 31 9526-4601",
-      "origem": "Prime Gourmet",
-      "statusAtendimento": "Em negociação",
-      "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
-      "observacao": "",
-      "vendedora": "gisele"
-    },
-    {
       "id": "rmwe0hw7xnmo685",
       "createdAt": "2026-11-12T20:40:06.237Z",
       "dataAtendimento": "2026-11-12",
@@ -39882,5 +39866,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T13:02:30.330Z"
+  "updatedAt": "2026-11-29T13:06:46.397Z"
 }
