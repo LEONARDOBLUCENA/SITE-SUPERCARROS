@@ -40217,6 +40217,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx2gzq6r5xcamn",
+      "createdAt": "2026-11-29T23:28:20.307Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "Camilla",
+      "contatoCliente": "+55 21 99666-2510",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -40245,5 +40261,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T23:11:24.480Z"
+  "updatedAt": "2026-11-29T23:28:21.809Z"
 }
