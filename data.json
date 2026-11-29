@@ -39939,6 +39939,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx26c33f355kw8",
+      "createdAt": "2026-11-29T18:30:01.131Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "pollyana",
+      "contatoCliente": "+55 62 9980-5507",
+      "origem": "",
+      "statusAtendimento": "Recuperação",
+      "produtoInteresse": "",
+      "dataVenda": "2026-11-29",
+      "valorVenda": "1017.00",
+      "numeroPedido": "22057",
+      "statusPagamento": "Pendente",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -39967,5 +39983,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T17:45:59.156Z"
+  "updatedAt": "2026-11-29T18:30:02.164Z"
 }
