@@ -40427,6 +40427,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx3h1nnmhxuynu",
+      "createdAt": "2026-11-30T16:17:36.514Z",
+      "dataAtendimento": "2026-11-30",
+      "nomeCliente": "Heber Berbat Barbosa Pinheiro",
+      "contatoCliente": "(22) 99742-7921",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "380.00",
+      "numeroPedido": "22115",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -40455,5 +40471,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-30T15:18:14.013Z"
+  "updatedAt": "2026-11-30T16:17:38.216Z"
 }
