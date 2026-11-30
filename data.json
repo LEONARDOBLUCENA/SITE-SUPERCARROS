@@ -31455,12 +31455,12 @@
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-11-30",
-      "valorVenda": "1985.89",
+      "valorVenda": "1968.00",
       "numeroPedido": "22109",
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna",
-      "updatedAt": "2026-11-30T15:16:03.289Z"
+      "updatedAt": "2026-11-30T15:16:16.263Z"
     },
     {
       "id": "rmw9tqd6j2aylse",
@@ -40439,5 +40439,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-30T15:16:03.289Z"
+  "updatedAt": "2026-11-30T15:16:16.263Z"
 }
