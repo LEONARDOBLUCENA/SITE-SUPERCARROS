@@ -40377,6 +40377,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx2ixreo7y968z",
+      "createdAt": "2026-11-30T00:22:47.808Z",
+      "dataAtendimento": "2026-11-29",
+      "nomeCliente": "Lucas",
+      "contatoCliente": "+55 21 98053-8900",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -40405,5 +40421,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-29T23:59:33.567Z"
+  "updatedAt": "2026-11-30T00:22:49.127Z"
 }
