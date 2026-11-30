@@ -31580,14 +31580,15 @@
       "nomeCliente": "Júlia",
       "contatoCliente": "+55 51 8194-6976 ",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-11-27",
+      "valorVenda": "1350.00",
+      "numeroPedido": "21961",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-11-30T12:52:20.328Z"
     },
     {
       "id": "rmw9ttzxkpxqmbs",
@@ -40421,5 +40422,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-30T00:22:49.127Z"
+  "updatedAt": "2026-11-30T12:52:20.329Z"
 }
