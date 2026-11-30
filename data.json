@@ -40699,6 +40699,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx3nh2wtgt7jil",
+      "createdAt": "2026-11-30T19:17:33.821Z",
+      "dataAtendimento": "2026-11-30",
+      "nomeCliente": "Raphael Danzer",
+      "contatoCliente": "+55 45 8405-3308 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -40727,5 +40743,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-30T19:16:59.323Z"
+  "updatedAt": "2026-11-30T19:17:35.433Z"
 }
