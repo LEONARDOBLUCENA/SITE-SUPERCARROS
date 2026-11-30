@@ -40715,6 +40715,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx3nijpufj40vo",
+      "createdAt": "2026-11-30T19:18:42.258Z",
+      "dataAtendimento": "2026-11-30",
+      "nomeCliente": "Jhonatan Rodrigues",
+      "contatoCliente": "+55 31 8376-4151 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -40743,5 +40759,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-30T19:17:35.433Z"
+  "updatedAt": "2026-11-30T19:18:43.304Z"
 }
