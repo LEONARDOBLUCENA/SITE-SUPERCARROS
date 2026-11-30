@@ -31451,15 +31451,16 @@
       "dataAtendimento": "2026-11-09",
       "nomeCliente": "Victor Garcia",
       "contatoCliente": "+55 31 9279-6681 ",
-      "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-11-30",
+      "valorVenda": "1985.89",
+      "numeroPedido": "22109",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-11-30T15:16:03.289Z"
     },
     {
       "id": "rmw9tqd6j2aylse",
@@ -40438,5 +40439,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-30T14:30:15.937Z"
+  "updatedAt": "2026-11-30T15:16:03.289Z"
 }
