@@ -40740,14 +40740,15 @@
       "nomeCliente": "Daniel Invernizzi Rodrigues Neves",
       "contatoCliente": "(62) 98138-8005",
       "origem": "Carrinho Abandonado",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "4194.00",
       "numeroPedido": "22129",
-      "statusPagamento": "",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-11-30T21:01:17.652Z"
     }
   ],
   "siteVendas": [
@@ -40776,5 +40777,5 @@
       "updatedAt": "2026-11-30T20:57:08.629Z"
     }
   ],
-  "updatedAt": "2026-11-30T21:00:59.590Z"
+  "updatedAt": "2026-11-30T21:01:17.652Z"
 }
