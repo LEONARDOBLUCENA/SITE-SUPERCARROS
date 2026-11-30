@@ -40443,6 +40443,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx3km9tadtmdwh",
+      "createdAt": "2026-11-30T17:57:37.198Z",
+      "dataAtendimento": "2026-11-30",
+      "nomeCliente": "Sasamori E.",
+      "contatoCliente": "+55 51 9130-2333 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "490.00",
+      "numeroPedido": "22123",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -40471,5 +40487,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-30T16:17:38.216Z"
+  "updatedAt": "2026-11-30T17:57:38.607Z"
 }
