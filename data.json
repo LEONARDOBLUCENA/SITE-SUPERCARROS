@@ -40667,6 +40667,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx3nfe6vr22mq6",
+      "createdAt": "2026-11-30T19:16:15.127Z",
+      "dataAtendimento": "2026-11-30",
+      "nomeCliente": "Ana Flávia Dombroski Moreira",
+      "contatoCliente": "+55 41 9821-2220 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -40695,5 +40711,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-30T19:15:58.191Z"
+  "updatedAt": "2026-11-30T19:16:17.016Z"
 }
