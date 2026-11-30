@@ -40411,6 +40411,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx3ex9qi07pu3p",
+      "createdAt": "2026-11-30T15:18:12.618Z",
+      "dataAtendimento": "2026-11-30",
+      "nomeCliente": "Franklin Faustino Bernardes",
+      "contatoCliente": "(11) 98468-0991",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "1100.00",
+      "numeroPedido": "22113",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -40439,5 +40455,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-30T15:16:16.263Z"
+  "updatedAt": "2026-11-30T15:18:14.013Z"
 }
