@@ -40603,6 +40603,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx3ndizndo4xfx",
+      "createdAt": "2026-11-30T19:14:48.035Z",
+      "dataAtendimento": "2026-11-30",
+      "nomeCliente": "Wanessa Alexandre",
+      "contatoCliente": "+55 85 8624-3613 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -40631,5 +40647,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-30T19:14:34.608Z"
+  "updatedAt": "2026-11-30T19:14:49.495Z"
 }
