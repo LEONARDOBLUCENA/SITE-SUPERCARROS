@@ -40507,6 +40507,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx3natmc09bvg0",
+      "createdAt": "2026-11-30T19:12:41.844Z",
+      "dataAtendimento": "2026-11-30",
+      "nomeCliente": "Camila Alcici",
+      "contatoCliente": "+55 12 99244-0024 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -40535,5 +40551,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-30T19:12:25.511Z"
+  "updatedAt": "2026-11-30T19:12:43.793Z"
 }
