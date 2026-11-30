@@ -40651,6 +40651,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx3nezuv52cw0q",
+      "createdAt": "2026-11-30T19:15:56.551Z",
+      "dataAtendimento": "2026-11-30",
+      "nomeCliente": "Henrique Villar",
+      "contatoCliente": "+55 32 8851-0630 ",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Sem retorno/perdido",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -40679,5 +40695,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-30T19:15:38.426Z"
+  "updatedAt": "2026-11-30T19:15:58.191Z"
 }
