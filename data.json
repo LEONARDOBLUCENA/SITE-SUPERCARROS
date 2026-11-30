@@ -40749,6 +40749,22 @@
       "observacao": "",
       "vendedora": "bruna",
       "updatedAt": "2026-11-30T21:01:17.652Z"
+    },
+    {
+      "id": "rmx3s3k2gv17urn",
+      "createdAt": "2026-11-30T21:27:00.952Z",
+      "dataAtendimento": "2026-11-30",
+      "nomeCliente": "José Maurício Benevides",
+      "contatoCliente": "+55 11 92761-2402",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -40777,5 +40793,5 @@
       "updatedAt": "2026-11-30T20:57:08.629Z"
     }
   ],
-  "updatedAt": "2026-11-30T21:01:17.652Z"
+  "updatedAt": "2026-11-30T21:27:03.512Z"
 }
