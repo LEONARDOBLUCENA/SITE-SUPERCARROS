@@ -40732,6 +40732,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx3r62aaja7a6u",
+      "createdAt": "2026-11-30T21:00:58.258Z",
+      "dataAtendimento": "2026-11-30",
+      "nomeCliente": "Daniel Invernizzi Rodrigues Neves",
+      "contatoCliente": "(62) 98138-8005",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "4194.00",
+      "numeroPedido": "22129",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -40760,5 +40776,5 @@
       "updatedAt": "2026-11-30T20:57:08.629Z"
     }
   ],
-  "updatedAt": "2026-11-30T20:57:08.629Z"
+  "updatedAt": "2026-11-30T21:00:59.590Z"
 }
