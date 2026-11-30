@@ -40394,6 +40394,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx3d7kzc51iy7m",
+      "createdAt": "2026-11-30T14:30:14.520Z",
+      "dataAtendimento": "2026-11-30",
+      "nomeCliente": "Guilherme",
+      "contatoCliente": "+55 54 9632-9072 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "130.15",
+      "numeroPedido": "22107",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -40422,5 +40438,5 @@
       "updatedAt": "2026-11-27T12:20:47.010Z"
     }
   ],
-  "updatedAt": "2026-11-30T12:52:20.329Z"
+  "updatedAt": "2026-11-30T14:30:15.937Z"
 }
