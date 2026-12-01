@@ -40790,7 +40790,7 @@
       "dataAtendimento": "2026-12-01",
       "nomeCliente": "kaua / monara",
       "contatoCliente": "(71) 98772-5857",
-      "origem": "",
+      "origem": "Upgrade Site",
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-01",
@@ -40799,7 +40799,7 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-01T20:56:00.560Z"
+      "updatedAt": "2026-12-01T21:09:26.443Z"
     },
     {
       "id": "rmx4zmqugsr3k0r",
@@ -41529,5 +41529,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T21:09:14.911Z"
+  "updatedAt": "2026-12-01T21:09:26.444Z"
 }
