@@ -41204,6 +41204,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx50cl4w0t8u9a",
+      "createdAt": "2026-12-01T18:05:45.344Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "danylo gomes",
+      "contatoCliente": "+55 61 9178-3884",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -41232,5 +41248,5 @@
       "updatedAt": "2026-11-30T20:57:08.629Z"
     }
   ],
-  "updatedAt": "2026-12-01T18:04:48.090Z"
+  "updatedAt": "2026-12-01T18:05:46.601Z"
 }
