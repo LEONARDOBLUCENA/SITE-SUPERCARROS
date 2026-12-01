@@ -41138,6 +41138,24 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx507zvjonnrlw",
+      "createdAt": "2026-12-01T18:02:11.167Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "~Rebeca  Romilly",
+      "contatoCliente": "+55 27 99809-8642",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
+      "vendedora": "bruna",
+      "vendedoraFinalizou": "gisele",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -41166,5 +41184,5 @@
       "updatedAt": "2026-11-30T20:57:08.629Z"
     }
   ],
-  "updatedAt": "2026-12-01T18:01:46.516Z"
+  "updatedAt": "2026-12-01T18:02:12.684Z"
 }
