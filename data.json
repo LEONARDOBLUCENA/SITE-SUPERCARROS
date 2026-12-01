@@ -41500,6 +41500,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx56n4mm9tl7m9",
+      "createdAt": "2026-12-01T21:01:54.862Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "Ana carolina Maia",
+      "contatoCliente": "+55 17 99606-6323",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-01",
+      "valorVenda": "",
+      "numeroPedido": "22173",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -41528,5 +41544,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T21:01:04.549Z"
+  "updatedAt": "2026-12-01T21:01:57.736Z"
 }
