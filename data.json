@@ -40823,7 +40823,7 @@
       "id": "rmx4zst2chlsa9k",
       "createdAt": "2026-12-01T17:50:22.500Z",
       "dataAtendimento": "2026-12-01",
-      "nomeCliente": "Ana",
+      "nomeCliente": "Ana carolina maia",
       "contatoCliente": "+55 17 99606-6323",
       "origem": "Prime Gourmet",
       "statusAtendimento": "Pedido finalizado",
@@ -40834,7 +40834,7 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-01T20:57:18.267Z"
+      "updatedAt": "2026-12-01T21:00:30.708Z"
     },
     {
       "id": "rmx5007w9gyskeq",
@@ -41545,5 +41545,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T20:57:18.267Z"
+  "updatedAt": "2026-12-01T21:00:30.708Z"
 }
