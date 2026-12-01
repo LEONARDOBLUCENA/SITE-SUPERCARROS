@@ -41500,6 +41500,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-12-01T21:02:12.886Z"
+    },
+    {
+      "id": "rmx56q7oclpgxu5",
+      "createdAt": "2026-12-01T21:04:18.780Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "Juliana",
+      "contatoCliente": "+55 85 9666-0543",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-01",
+      "valorVenda": "99.00",
+      "numeroPedido": "22175",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -41528,5 +41544,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T21:03:57.077Z"
+  "updatedAt": "2026-12-01T21:04:21.390Z"
 }
