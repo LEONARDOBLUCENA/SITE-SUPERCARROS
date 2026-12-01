@@ -41462,6 +41462,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx551gc4zzjd0m",
+      "createdAt": "2026-12-01T20:17:03.988Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "~Fernando Ramos",
+      "contatoCliente": "+55 31 9689-7843",
+      "origem": "",
+      "statusAtendimento": "Link enviado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-01",
+      "valorVenda": "580.00",
+      "numeroPedido": "22179",
+      "statusPagamento": "Pendente",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -41490,5 +41506,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T19:03:17.198Z"
+  "updatedAt": "2026-12-01T20:17:06.069Z"
 }
