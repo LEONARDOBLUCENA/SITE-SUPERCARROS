@@ -41405,7 +41405,7 @@
       "nomeCliente": "isabella",
       "contatoCliente": "+55 19 99818-9751",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-01",
       "valorVenda": "297.00",
@@ -41413,7 +41413,7 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-01T20:38:41.060Z"
+      "updatedAt": "2026-12-01T21:05:30.506Z"
     },
     {
       "id": "rmx551gc4zzjd0m",
@@ -41544,5 +41544,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T21:04:21.390Z"
+  "updatedAt": "2026-12-01T21:05:30.506Z"
 }
