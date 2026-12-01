@@ -40755,19 +40755,19 @@
     {
       "id": "rmx4x7sjy1dc2ug",
       "createdAt": "2026-12-01T16:38:02.830Z",
-      "dataAtendimento": "2026-12-01",
+      "dataAtendimento": "2026-11-27",
       "nomeCliente": "eduarda",
       "contatoCliente": "+55 54 8429-1615",
       "origem": "Upgrade Site",
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "2026-12-01",
+      "dataVenda": "2029-11-30",
       "valorVenda": "99.00",
       "numeroPedido": "21945",
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-01T21:10:27.016Z"
+      "updatedAt": "2026-12-01T21:11:31.376Z"
     },
     {
       "id": "rmx4xfw01lokvza",
@@ -41530,5 +41530,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T21:10:27.016Z"
+  "updatedAt": "2026-12-01T21:11:31.376Z"
 }
