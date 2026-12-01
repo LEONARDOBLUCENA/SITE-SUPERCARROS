@@ -41502,6 +41502,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-12-01T21:08:07.762Z"
+    },
+    {
+      "id": "rmx58opj6wcpr4m",
+      "createdAt": "2026-12-01T21:59:07.842Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "~Caio F Cavalcante",
+      "contatoCliente": "+55 11 99159-6839",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -41530,5 +41546,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T21:11:31.376Z"
+  "updatedAt": "2026-12-01T21:59:10.171Z"
 }
