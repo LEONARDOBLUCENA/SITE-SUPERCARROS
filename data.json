@@ -41278,14 +41278,15 @@
       "nomeCliente": "Juliana",
       "contatoCliente": "+55 85 9666-0543",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Em negociação",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2029-12-01",
+      "valorVenda": "137.00",
+      "numeroPedido": "22175",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-01T20:25:24.558Z"
     },
     {
       "id": "rmx50i8vrt97ouz",
@@ -41525,5 +41526,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T20:24:21.105Z"
+  "updatedAt": "2026-12-01T20:25:24.558Z"
 }
