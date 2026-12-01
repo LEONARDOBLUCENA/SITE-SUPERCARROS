@@ -41470,14 +41470,15 @@
       "nomeCliente": "~Fernando Ramos",
       "contatoCliente": "+55 31 9689-7843",
       "origem": "",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-01",
       "valorVenda": "580.00",
       "numeroPedido": "22179",
-      "statusPagamento": "Pendente",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-01T20:24:21.105Z"
     },
     {
       "id": "rmx553fa3ot8xk9",
@@ -41524,5 +41525,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T20:18:38.017Z"
+  "updatedAt": "2026-12-01T20:24:21.105Z"
 }
