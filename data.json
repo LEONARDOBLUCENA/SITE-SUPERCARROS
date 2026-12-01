@@ -41295,12 +41295,13 @@
       "origem": "",
       "statusAtendimento": "Link enviado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
+      "dataVenda": "2026-12-01",
+      "valorVenda": "1070.00",
       "numeroPedido": "22167",
       "statusPagamento": "Pendente",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-01T20:52:35.908Z"
     },
     {
       "id": "rmx50je1btu7w0z",
@@ -41527,5 +41528,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T20:45:35.644Z"
+  "updatedAt": "2026-12-01T20:52:35.908Z"
 }
