@@ -40788,7 +40788,7 @@
       "id": "rmx4xign9xfgllu",
       "createdAt": "2026-12-01T16:46:20.613Z",
       "dataAtendimento": "2026-12-01",
-      "nomeCliente": "kaua",
+      "nomeCliente": "kaua / monara",
       "contatoCliente": "(71) 98772-5857",
       "origem": "",
       "statusAtendimento": "Pedido finalizado",
@@ -40798,7 +40798,8 @@
       "numeroPedido": "22159",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-01T20:56:00.560Z"
     },
     {
       "id": "rmx4zmqugsr3k0r",
@@ -41544,5 +41545,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T20:52:50.927Z"
+  "updatedAt": "2026-12-01T20:56:00.560Z"
 }
