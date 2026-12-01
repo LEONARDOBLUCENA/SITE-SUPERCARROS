@@ -41090,6 +41090,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx506lauykmbae",
+      "createdAt": "2026-12-01T18:01:05.622Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "~Luise Neves✨",
+      "contatoCliente": "+55 71 9338-8687",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -41118,5 +41134,5 @@
       "updatedAt": "2026-11-30T20:57:08.629Z"
     }
   ],
-  "updatedAt": "2026-12-01T18:00:50.089Z"
+  "updatedAt": "2026-12-01T18:01:07.093Z"
 }
