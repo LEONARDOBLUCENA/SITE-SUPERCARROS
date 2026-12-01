@@ -41367,23 +41367,6 @@
       "vendedora": "gisele"
     },
     {
-      "id": "rmx50nrobyo4gb3",
-      "createdAt": "2026-12-01T18:14:27.035Z",
-      "dataAtendimento": "2026-12-01",
-      "nomeCliente": "kaua",
-      "contatoCliente": "+55 71 8686-1075",
-      "origem": "Upgrade Site",
-      "statusAtendimento": "Pedido finalizado",
-      "produtoInteresse": "",
-      "dataVenda": "2026-12-01",
-      "valorVenda": "99.00",
-      "numeroPedido": "22159",
-      "statusPagamento": "Pago",
-      "observacao": "",
-      "vendedora": "gisele",
-      "updatedAt": "2026-12-01T21:05:46.821Z"
-    },
-    {
       "id": "rmx50pkzaijga3r",
       "createdAt": "2026-12-01T18:15:51.670Z",
       "dataAtendimento": "2026-12-01",
@@ -41546,5 +41529,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T21:08:07.762Z"
+  "updatedAt": "2026-12-01T21:09:14.911Z"
 }
