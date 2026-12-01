@@ -41397,6 +41397,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx50mnivxnu3of",
+      "createdAt": "2026-12-01T18:13:34.999Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "jose ",
+      "contatoCliente": "+55 15 98831-2699",
+      "origem": "",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -41425,5 +41441,5 @@
       "updatedAt": "2026-11-30T20:57:08.629Z"
     }
   ],
-  "updatedAt": "2026-12-01T18:13:00.197Z"
+  "updatedAt": "2026-12-01T18:13:36.539Z"
 }
