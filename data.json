@@ -41478,6 +41478,24 @@
       "statusPagamento": "Pendente",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx553fa3ot8xk9",
+      "createdAt": "2026-12-01T20:18:35.931Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "renata",
+      "contatoCliente": "+55 51 9971-9938",
+      "origem": "",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
+      "vendedora": "gisele",
+      "vendedoraFinalizou": "bruna",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -41506,5 +41524,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T20:17:06.069Z"
+  "updatedAt": "2026-12-01T20:18:38.017Z"
 }
