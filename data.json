@@ -40834,6 +40834,22 @@
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
       "compartilhado": true
+    },
+    {
+      "id": "rmx4zst2chlsa9k",
+      "createdAt": "2026-12-01T17:50:22.500Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "ca",
+      "contatoCliente": "+55 17 99606-6323",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Link enviado",
+      "produtoInteresse": "",
+      "dataVenda": "0206-12-01",
+      "valorVenda": "99.00",
+      "numeroPedido": "22173",
+      "statusPagamento": "Pendente",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -40862,5 +40878,5 @@
       "updatedAt": "2026-11-30T20:57:08.629Z"
     }
   ],
-  "updatedAt": "2026-12-01T17:47:22.524Z"
+  "updatedAt": "2026-12-01T17:50:23.376Z"
 }
