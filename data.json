@@ -41349,6 +41349,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx50kx2d9mkl55",
+      "createdAt": "2026-12-01T18:12:14.053Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "~Rodrigo Rodrigues",
+      "contatoCliente": "+55 64 9338-7359",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "22143",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -41377,5 +41393,5 @@
       "updatedAt": "2026-11-30T20:57:08.629Z"
     }
   ],
-  "updatedAt": "2026-12-01T18:11:23.497Z"
+  "updatedAt": "2026-12-01T18:12:15.206Z"
 }
