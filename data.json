@@ -40799,6 +40799,22 @@
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
       "compartilhado": true
+    },
+    {
+      "id": "rmx4xign9xfgllu",
+      "createdAt": "2026-12-01T16:46:20.613Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "kaua",
+      "contatoCliente": "(71) 98772-5857",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-01",
+      "valorVenda": "99.00",
+      "numeroPedido": "22159",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -40827,5 +40843,5 @@
       "updatedAt": "2026-11-30T20:57:08.629Z"
     }
   ],
-  "updatedAt": "2026-12-01T16:45:44.353Z"
+  "updatedAt": "2026-12-01T16:46:21.888Z"
 }
