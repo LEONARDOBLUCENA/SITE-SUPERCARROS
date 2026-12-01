@@ -41512,11 +41512,12 @@
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-01",
-      "valorVenda": "99.00",
+      "valorVenda": "137.00",
       "numeroPedido": "22175",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-01T21:08:07.762Z"
     }
   ],
   "siteVendas": [
@@ -41545,5 +41546,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T21:05:46.821Z"
+  "updatedAt": "2026-12-01T21:08:07.762Z"
 }
