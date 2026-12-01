@@ -41500,6 +41500,22 @@
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
       "compartilhado": true
+    },
+    {
+      "id": "rmx56bfl7cwqfoe",
+      "createdAt": "2026-12-01T20:52:49.195Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "de jesus",
+      "contatoCliente": "+55 62 8636-6036",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -41528,5 +41544,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T20:52:35.908Z"
+  "updatedAt": "2026-12-01T20:52:50.927Z"
 }
