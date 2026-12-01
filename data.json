@@ -41481,6 +41481,24 @@
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
       "compartilhado": true
+    },
+    {
+      "id": "rmx5623o6exisae",
+      "createdAt": "2026-12-01T20:45:33.846Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "Renan",
+      "contatoCliente": "+55 98 9111-0555",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-01",
+      "valorVenda": "1470.00",
+      "numeroPedido": "22153",
+      "statusPagamento": "Pago",
+      "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
+      "vendedora": "bruna",
+      "vendedoraFinalizou": "gisele",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -41509,5 +41527,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T20:44:25.520Z"
+  "updatedAt": "2026-12-01T20:45:35.644Z"
 }
