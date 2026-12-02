@@ -41600,22 +41600,6 @@
       "vendedora": "gisele"
     },
     {
-      "id": "rmx632wqcrcjy9t",
-      "createdAt": "2026-12-02T12:09:58.836Z",
-      "dataAtendimento": "2026-12-02",
-      "nomeCliente": "Aline",
-      "contatoCliente": "+55 14 99680-4481",
-      "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
-      "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
-      "observacao": "",
-      "vendedora": "gisele"
-    },
-    {
       "id": "rmx63hrv6umqzqc",
       "createdAt": "2026-12-02T12:21:32.370Z",
       "dataAtendimento": "2026-12-02",
@@ -41706,5 +41690,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-02T18:20:21.762Z"
+  "updatedAt": "2026-12-02T18:23:49.297Z"
 }
