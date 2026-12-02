@@ -41518,6 +41518,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx5exszymuws92",
+      "createdAt": "2026-12-02T00:54:09.934Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "Mariana Ana",
+      "contatoCliente": "+55 11 98555-8286",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-01",
+      "valorVenda": "200.00",
+      "numeroPedido": "22189",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -41546,5 +41562,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-01T21:59:10.171Z"
+  "updatedAt": "2026-12-02T00:54:11.512Z"
 }
