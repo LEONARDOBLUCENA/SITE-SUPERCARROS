@@ -41566,6 +41566,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx6323vto3tfn7",
+      "createdAt": "2026-12-02T12:09:21.449Z",
+      "dataAtendimento": "2026-12-02",
+      "nomeCliente": "~Jonathan Alves",
+      "contatoCliente": "+55 43 9906-6650",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -41594,5 +41610,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-02T12:08:56.343Z"
+  "updatedAt": "2026-12-02T12:09:22.523Z"
 }
