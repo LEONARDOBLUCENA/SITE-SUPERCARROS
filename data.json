@@ -41762,6 +41762,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx6gxmaz3ccszm",
+      "createdAt": "2026-12-02T18:37:46.667Z",
+      "dataAtendimento": "2026-12-02",
+      "nomeCliente": "Gustavo PARRO",
+      "contatoCliente": "+55 14 99766-4555 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -41790,5 +41806,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-02T18:37:23.297Z"
+  "updatedAt": "2026-12-02T18:37:48.479Z"
 }
