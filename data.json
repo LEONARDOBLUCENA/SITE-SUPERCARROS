@@ -41680,6 +41680,22 @@
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
       "compartilhado": true
+    },
+    {
+      "id": "rmx6grsql3dnh3b",
+      "createdAt": "2026-12-02T18:33:15.069Z",
+      "dataAtendimento": "2026-12-02",
+      "nomeCliente": "ASEC GESTÃO FINANCEIRA E CONTÁBIL",
+      "contatoCliente": " +55 11 91723-7669",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "1128.50",
+      "numeroPedido": "22205 ",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -41708,5 +41724,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-02T18:25:09.354Z"
+  "updatedAt": "2026-12-02T18:33:16.544Z"
 }
