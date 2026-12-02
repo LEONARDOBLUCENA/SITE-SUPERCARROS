@@ -41670,16 +41670,17 @@
       "nomeCliente": "aline",
       "contatoCliente": "+55 14 99680-4481",
       "origem": "",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-02",
       "valorVenda": "550.00",
       "numeroPedido": "22195",
-      "statusPagamento": "Pendente",
+      "statusPagamento": "Pago",
       "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
-      "compartilhado": true
+      "compartilhado": true,
+      "updatedAt": "2026-12-02T19:06:43.601Z"
     },
     {
       "id": "rmx6grsql3dnh3b",
@@ -41886,5 +41887,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-02T18:40:57.579Z"
+  "updatedAt": "2026-12-02T19:06:43.601Z"
 }
