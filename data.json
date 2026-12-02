@@ -41720,7 +41720,7 @@
       "dataAtendimento": "2026-12-02",
       "nomeCliente": "Cynthia Teles",
       "contatoCliente": "+55 79 9936-1595 ",
-      "origem": "",
+      "origem": "Prime Gourmet",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -41728,7 +41728,8 @@
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-02T18:35:47.317Z"
     }
   ],
   "siteVendas": [
@@ -41757,5 +41758,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-02T18:35:33.212Z"
+  "updatedAt": "2026-12-02T18:35:47.317Z"
 }
