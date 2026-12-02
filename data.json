@@ -41646,6 +41646,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx6afjisiph7jm",
+      "createdAt": "2026-12-02T15:35:45.556Z",
+      "dataAtendimento": "2026-12-02",
+      "nomeCliente": "Júlio Cézar De Lima Santos",
+      "contatoCliente": "+55 81 99943-5641",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -41674,5 +41690,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-02T14:13:09.965Z"
+  "updatedAt": "2026-12-02T15:35:47.163Z"
 }
