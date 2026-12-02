@@ -41713,6 +41713,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx6guqdddh1uqb",
+      "createdAt": "2026-12-02T18:35:31.969Z",
+      "dataAtendimento": "2026-12-02",
+      "nomeCliente": "Cynthia Teles",
+      "contatoCliente": "+55 79 9936-1595 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -41741,5 +41757,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-02T18:35:00.161Z"
+  "updatedAt": "2026-12-02T18:35:33.212Z"
 }
