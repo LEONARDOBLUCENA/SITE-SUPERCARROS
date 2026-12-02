@@ -41826,6 +41826,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx6h0tacy74b0h",
+      "createdAt": "2026-12-02T18:40:15.684Z",
+      "dataAtendimento": "2026-12-02",
+      "nomeCliente": "Júlia Souza",
+      "contatoCliente": "+55 51 9365-9675 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -41854,5 +41870,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-02T18:39:35.813Z"
+  "updatedAt": "2026-12-02T18:40:17.178Z"
 }
