@@ -41687,7 +41687,7 @@
       "dataAtendimento": "2026-12-02",
       "nomeCliente": "ASEC GESTÃO FINANCEIRA E CONTÁBIL",
       "contatoCliente": " +55 11 91723-7669",
-      "origem": "",
+      "origem": "Prime Gourmet",
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -41695,7 +41695,8 @@
       "numeroPedido": "22205 ",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-02T18:34:46.642Z"
     }
   ],
   "siteVendas": [
@@ -41724,5 +41725,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-02T18:33:16.544Z"
+  "updatedAt": "2026-12-02T18:34:46.642Z"
 }
