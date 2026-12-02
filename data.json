@@ -41778,6 +41778,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx6gyeyoxvm4ub",
+      "createdAt": "2026-12-02T18:38:23.808Z",
+      "dataAtendimento": "2026-12-02",
+      "nomeCliente": "Leonardo Santana",
+      "contatoCliente": "+55 71 8825-0513 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "550.00",
+      "numeroPedido": "22197",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -41806,5 +41822,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-02T18:37:48.479Z"
+  "updatedAt": "2026-12-02T18:38:25.246Z"
 }
