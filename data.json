@@ -41697,6 +41697,22 @@
       "observacao": "",
       "vendedora": "bruna",
       "updatedAt": "2026-12-02T18:34:46.642Z"
+    },
+    {
+      "id": "rmx6gu0yb24p3rw",
+      "createdAt": "2026-12-02T18:34:59.027Z",
+      "dataAtendimento": "2026-12-02",
+      "nomeCliente": "Diogo Nou",
+      "contatoCliente": "+55 79 9851-8673 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -41725,5 +41741,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-02T18:34:46.642Z"
+  "updatedAt": "2026-12-02T18:35:00.161Z"
 }
