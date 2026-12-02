@@ -41630,6 +41630,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx67hap45svt03",
+      "createdAt": "2026-12-02T14:13:08.584Z",
+      "dataAtendimento": "2026-12-02",
+      "nomeCliente": "Camilla Nogueira Barbosa",
+      "contatoCliente": "Camilla Nogueira Barbosa",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -41658,5 +41674,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-02T12:21:33.429Z"
+  "updatedAt": "2026-12-02T14:13:09.965Z"
 }
