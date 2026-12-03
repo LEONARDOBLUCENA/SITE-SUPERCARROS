@@ -42007,6 +42007,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx7k2r0s8btqg1",
+      "createdAt": "2026-12-03T12:53:31.084Z",
+      "dataAtendimento": "2026-12-03",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 37 9150-7094",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42035,5 +42051,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T12:53:09.274Z"
+  "updatedAt": "2026-12-03T12:53:32.220Z"
 }
