@@ -41959,6 +41959,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx7k1jcs07un4u",
+      "createdAt": "2026-12-03T12:52:34.492Z",
+      "dataAtendimento": "2026-12-03",
+      "nomeCliente": "Tafner",
+      "contatoCliente": "+55 55 9632-3756 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -41987,5 +42003,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T12:52:25.247Z"
+  "updatedAt": "2026-12-03T12:52:35.719Z"
 }
