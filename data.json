@@ -42201,6 +42201,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx7rgna5f7km1g",
+      "createdAt": "2026-12-03T16:20:16.733Z",
+      "dataAtendimento": "2026-12-03",
+      "nomeCliente": "bruna",
+      "contatoCliente": "+55 24 98162-5130",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42229,5 +42245,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T16:20:02.047Z"
+  "updatedAt": "2026-12-03T16:20:18.168Z"
 }
