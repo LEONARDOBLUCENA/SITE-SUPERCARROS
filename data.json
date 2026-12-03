@@ -41881,7 +41881,7 @@
       "id": "rmx7jt0qtuqg2ef",
       "createdAt": "2026-12-03T12:45:57.125Z",
       "dataAtendimento": "2026-12-02",
-      "nomeCliente": "+55 27 99786-8995",
+      "nomeCliente": "Ruan",
       "contatoCliente": "(27) 99786-8995",
       "origem": "",
       "statusAtendimento": "Pedido finalizado",
@@ -41891,7 +41891,8 @@
       "numeroPedido": "22221 e 22225",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-03T12:46:14.779Z"
     }
   ],
   "siteVendas": [
@@ -41920,5 +41921,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T12:45:58.654Z"
+  "updatedAt": "2026-12-03T12:46:14.779Z"
 }
