@@ -41876,6 +41876,22 @@
       "observacao": "",
       "vendedora": "bruna",
       "updatedAt": "2026-12-03T12:43:19.660Z"
+    },
+    {
+      "id": "rmx7jt0qtuqg2ef",
+      "createdAt": "2026-12-03T12:45:57.125Z",
+      "dataAtendimento": "2026-12-02",
+      "nomeCliente": "+55 27 99786-8995",
+      "contatoCliente": "(27) 99786-8995",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "329.17",
+      "numeroPedido": "22221 e 22225",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -41904,5 +41920,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T12:43:19.660Z"
+  "updatedAt": "2026-12-03T12:45:58.654Z"
 }
