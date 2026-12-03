@@ -42233,6 +42233,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx81zzlj2ybjjy",
+      "createdAt": "2026-12-03T21:15:15.319Z",
+      "dataAtendimento": "2026-12-03",
+      "nomeCliente": "~Eduardo Petronas/selenia",
+      "contatoCliente": "+55 79 9997-0746",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42261,5 +42277,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T19:55:09.442Z"
+  "updatedAt": "2026-12-03T21:15:16.559Z"
 }
