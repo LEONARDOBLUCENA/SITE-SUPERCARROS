@@ -42098,11 +42098,12 @@
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "590.00",
-      "numeroPedido": "22253",
+      "valorVenda": "1080.00",
+      "numeroPedido": "22253 e 22259",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-03T15:04:57.035Z"
     },
     {
       "id": "rmx7ohgkdgjfbaw",
@@ -42147,5 +42148,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T14:56:57.516Z"
+  "updatedAt": "2026-12-03T15:04:57.035Z"
 }
