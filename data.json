@@ -41859,6 +41859,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx7jp9wwa32tno",
+      "createdAt": "2026-12-03T12:43:02.384Z",
+      "dataAtendimento": "2026-12-02",
+      "nomeCliente": " Cris Botelho",
+      "contatoCliente": "+55 21 97430-8186",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "699.86",
+      "numeroPedido": "22213",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -41887,5 +41903,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-02T19:06:43.601Z"
+  "updatedAt": "2026-12-03T12:43:03.735Z"
 }
