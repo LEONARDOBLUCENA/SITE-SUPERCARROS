@@ -41870,11 +41870,12 @@
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "699.86",
+      "valorVenda": "700.00",
       "numeroPedido": "22213",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-03T12:43:19.660Z"
     }
   ],
   "siteVendas": [
@@ -41903,5 +41904,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T12:43:03.735Z"
+  "updatedAt": "2026-12-03T12:43:19.660Z"
 }
