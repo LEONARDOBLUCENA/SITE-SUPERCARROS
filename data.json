@@ -42136,6 +42136,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx7pahi83fm5uu",
+      "createdAt": "2026-12-03T15:19:30.080Z",
+      "dataAtendimento": "2026-12-03",
+      "nomeCliente": "sandra",
+      "contatoCliente": "+55 54 9279-6700",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42164,5 +42180,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T15:19:14.386Z"
+  "updatedAt": "2026-12-03T15:19:31.721Z"
 }
