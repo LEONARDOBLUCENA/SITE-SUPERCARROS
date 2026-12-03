@@ -42071,6 +42071,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx7kzfbxjzpfjd",
+      "createdAt": "2026-12-03T13:18:55.581Z",
+      "dataAtendimento": "2026-12-03",
+      "nomeCliente": "Bhianca",
+      "contatoCliente": "+55 51 8198-3253 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42099,5 +42115,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T13:18:27.229Z"
+  "updatedAt": "2026-12-03T13:18:56.947Z"
 }
