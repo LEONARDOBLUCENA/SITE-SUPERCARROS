@@ -42153,6 +42153,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx7pc1yrkt2ipt",
+      "createdAt": "2026-12-03T15:20:43.251Z",
+      "dataAtendimento": "2026-12-03",
+      "nomeCliente": "dany",
+      "contatoCliente": "+55 11 99885-7143",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42181,5 +42197,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T15:19:32.414Z"
+  "updatedAt": "2026-12-03T15:20:44.636Z"
 }
