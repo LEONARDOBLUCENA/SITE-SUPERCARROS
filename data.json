@@ -41975,6 +41975,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx7k1u6toda95y",
+      "createdAt": "2026-12-03T12:52:48.533Z",
+      "dataAtendimento": "2026-12-03",
+      "nomeCliente": "Tiago",
+      "contatoCliente": "+55 45 9910-6584 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42003,5 +42019,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T12:52:35.719Z"
+  "updatedAt": "2026-12-03T12:52:50.034Z"
 }
