@@ -42217,6 +42217,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx7z4ygobgi7zq",
+      "createdAt": "2026-12-03T19:55:08.280Z",
+      "dataAtendimento": "2026-12-03",
+      "nomeCliente": "Guilherme",
+      "contatoCliente": "+55 11 95096-0564",
+      "origem": "",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "drive calif ver + 1 carona + 1foto + 1 sim",
+      "dataVenda": "",
+      "valorVenda": "1700.00",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42245,5 +42261,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T16:20:18.168Z"
+  "updatedAt": "2026-12-03T19:55:09.442Z"
 }
