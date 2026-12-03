@@ -41991,6 +41991,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx7k29b5zqbex6",
+      "createdAt": "2026-12-03T12:53:08.129Z",
+      "dataAtendimento": "2026-12-03",
+      "nomeCliente": "Uiliam Martins",
+      "contatoCliente": "+55 24 99944-8783 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42019,5 +42035,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T12:52:50.034Z"
+  "updatedAt": "2026-12-03T12:53:09.274Z"
 }
