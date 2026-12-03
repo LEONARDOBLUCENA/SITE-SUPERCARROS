@@ -42115,11 +42115,12 @@
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "520.60",
-      "numeroPedido": "22255",
+      "valorVenda": "784.70",
+      "numeroPedido": "22255 e 22261",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-03T15:19:32.414Z"
     },
     {
       "id": "rmx7pa49toje59s",
@@ -42180,5 +42181,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T15:19:31.721Z"
+  "updatedAt": "2026-12-03T15:19:32.414Z"
 }
