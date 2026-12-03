@@ -42103,6 +42103,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx7ohgkdgjfbaw",
+      "createdAt": "2026-12-03T14:56:55.837Z",
+      "dataAtendimento": "2026-12-03",
+      "nomeCliente": "Evellyn Silva",
+      "contatoCliente": "+55 54 8114-1902 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "520.60",
+      "numeroPedido": "22255",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42131,5 +42147,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T14:32:38.484Z"
+  "updatedAt": "2026-12-03T14:56:57.516Z"
 }
