@@ -42604,6 +42604,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx99yz2ch5q3ee",
+      "createdAt": "2026-12-04T17:46:11.076Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Eulina Diniz",
+      "contatoCliente": "+55 99 9129-2119 ",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42632,5 +42648,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T16:19:23.995Z"
+  "updatedAt": "2026-12-04T17:46:12.719Z"
 }
