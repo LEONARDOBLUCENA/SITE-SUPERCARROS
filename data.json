@@ -42537,6 +42537,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx92540mqswjk5",
+      "createdAt": "2026-12-04T14:07:00.502Z",
+      "dataAtendimento": "2026-12-03",
+      "nomeCliente": "Romilda Psicóloga",
+      "contatoCliente": "+55 62 9958-4096 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42565,5 +42581,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T14:06:18.233Z"
+  "updatedAt": "2026-12-04T14:07:02.084Z"
 }
