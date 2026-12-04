@@ -42281,6 +42281,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx911678ky24t0",
+      "createdAt": "2026-12-04T13:35:57.092Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Krissiany Schultz",
+      "contatoCliente": "+55 27 99854-8157 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42309,5 +42325,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T13:35:47.058Z"
+  "updatedAt": "2026-12-04T13:36:00.005Z"
 }
