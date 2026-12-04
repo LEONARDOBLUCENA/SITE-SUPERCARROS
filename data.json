@@ -42273,14 +42273,15 @@
       "nomeCliente": "Samara",
       "contatoCliente": "+55 98 8753-8187 ",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "valorVenda": "513.00",
+      "numeroPedido": "22297",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-04T14:24:43.961Z"
     },
     {
       "id": "rmx911678ky24t0",
@@ -42582,5 +42583,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T14:14:10.848Z"
+  "updatedAt": "2026-12-04T14:24:43.961Z"
 }
