@@ -42265,6 +42265,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx910thcilh8o0",
+      "createdAt": "2026-12-04T13:35:40.608Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Samara",
+      "contatoCliente": "+55 98 8753-8187 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42293,5 +42309,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T13:34:49.311Z"
+  "updatedAt": "2026-12-04T13:35:47.058Z"
 }
