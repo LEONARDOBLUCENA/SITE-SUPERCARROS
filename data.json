@@ -42329,6 +42329,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx91nydkl7tgi0",
+      "createdAt": "2026-12-04T13:53:40.040Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Victoria França",
+      "contatoCliente": "+55 21 99981-6683 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42357,5 +42373,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T13:40:36.788Z"
+  "updatedAt": "2026-12-04T13:53:41.222Z"
 }
