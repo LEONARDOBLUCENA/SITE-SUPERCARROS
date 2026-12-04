@@ -42425,6 +42425,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx9221ou1nvboa",
+      "createdAt": "2026-12-04T14:04:37.518Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Olivani Izabel",
+      "contatoCliente": "+55 98 9976-7443 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42453,5 +42469,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T14:04:11.929Z"
+  "updatedAt": "2026-12-04T14:04:44.470Z"
 }
