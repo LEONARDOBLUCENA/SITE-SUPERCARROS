@@ -42377,6 +42377,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx920f5nau5xti",
+      "createdAt": "2026-12-04T14:03:21.659Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Leticia Brandao",
+      "contatoCliente": "+55 11 98288-7536 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42405,5 +42421,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T14:01:07.485Z"
+  "updatedAt": "2026-12-04T14:03:25.467Z"
 }
