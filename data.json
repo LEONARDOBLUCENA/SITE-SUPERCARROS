@@ -42345,6 +42345,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx91winjr0pr7n",
+      "createdAt": "2026-12-04T14:00:19.567Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Luiz",
+      "contatoCliente": "+55 16 99708-4531 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42373,5 +42389,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T13:53:41.222Z"
+  "updatedAt": "2026-12-04T14:00:21.414Z"
 }
