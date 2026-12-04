@@ -39301,15 +39301,15 @@
       "nomeCliente": "igor",
       "contatoCliente": "+55 21 99134-6450",
       "origem": "",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-04",
       "valorVenda": "600.00",
       "numeroPedido": "22317",
-      "statusPagamento": "Pendente",
+      "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-04T21:42:46.027Z"
+      "updatedAt": "2026-12-04T23:45:01.777Z"
     },
     {
       "id": "rmwznzk6bq4zq62",
@@ -42680,5 +42680,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T21:42:46.027Z"
+  "updatedAt": "2026-12-04T23:45:01.777Z"
 }
