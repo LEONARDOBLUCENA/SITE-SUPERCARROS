@@ -42313,6 +42313,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx91756m0mg4r2",
+      "createdAt": "2026-12-04T13:40:35.710Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Sabrinna Brás",
+      "contatoCliente": "+55 38 9750-9325 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "244.10",
+      "numeroPedido": "22289",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42341,5 +42357,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T13:36:18.458Z"
+  "updatedAt": "2026-12-04T13:40:36.788Z"
 }
