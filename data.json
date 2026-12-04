@@ -41180,15 +41180,16 @@
       "dataAtendimento": "2026-12-01",
       "nomeCliente": "danylo gomes",
       "contatoCliente": "+55 61 9178-3884",
-      "origem": "Upgrade Site",
-      "statusAtendimento": "Primeiro atendimento",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-04",
+      "valorVenda": "137.00",
+      "numeroPedido": "22303",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-04T15:48:17.000Z"
     },
     {
       "id": "rmx50ewmvy7zqjz",
@@ -42599,5 +42600,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T15:26:49.103Z"
+  "updatedAt": "2026-12-04T15:48:17.000Z"
 }
