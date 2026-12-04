@@ -42588,6 +42588,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx96vcf55rh6gf",
+      "createdAt": "2026-12-04T16:19:22.913Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "~Jackson Camargo",
+      "contatoCliente": "+55 48 9137-8698",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42616,5 +42632,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T15:50:17.383Z"
+  "updatedAt": "2026-12-04T16:19:23.995Z"
 }
