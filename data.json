@@ -42457,6 +42457,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx922whc97tflu",
+      "createdAt": "2026-12-04T14:05:17.424Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Miguel",
+      "contatoCliente": "+55 11 95074-7641 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42485,5 +42501,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T14:05:02.619Z"
+  "updatedAt": "2026-12-04T14:05:21.372Z"
 }
