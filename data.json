@@ -42521,6 +42521,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx9245mzrfqtb8",
+      "createdAt": "2026-12-04T14:06:15.947Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 11 97673-9842",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42549,5 +42565,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T14:06:04.180Z"
+  "updatedAt": "2026-12-04T14:06:18.233Z"
 }
