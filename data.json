@@ -42361,6 +42361,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx91xhs14ilh5g",
+      "createdAt": "2026-12-04T14:01:05.089Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Bárbara",
+      "contatoCliente": "+55 27 98862-8521 ",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Sem retorno/perdido",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42389,5 +42405,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T14:00:21.414Z"
+  "updatedAt": "2026-12-04T14:01:07.485Z"
 }
