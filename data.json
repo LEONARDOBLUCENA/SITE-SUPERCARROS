@@ -42249,6 +42249,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx90zoe3wm3rtu",
+      "createdAt": "2026-12-04T13:34:47.355Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Eduardo",
+      "contatoCliente": "+55 19 99242-6979 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "510.30",
+      "numeroPedido": "22287",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42277,5 +42293,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-03T21:15:16.559Z"
+  "updatedAt": "2026-12-04T13:34:49.311Z"
 }
