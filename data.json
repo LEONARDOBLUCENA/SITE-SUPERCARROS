@@ -42652,6 +42652,24 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx9my1dz3x5djs",
+      "createdAt": "2026-12-04T23:49:22.439Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Guilherme",
+      "contatoCliente": "+55 11 95096-0564",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-04",
+      "valorVenda": "1700.00",
+      "numeroPedido": "22311",
+      "statusPagamento": "Pago",
+      "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
+      "vendedora": "bruna",
+      "vendedoraFinalizou": "gisele",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -42680,5 +42698,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T23:45:01.777Z"
+  "updatedAt": "2026-12-04T23:49:24.189Z"
 }
