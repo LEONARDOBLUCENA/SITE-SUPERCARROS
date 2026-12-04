@@ -42636,6 +42636,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx9a2gn3bil2jv",
+      "createdAt": "2026-12-04T17:48:53.823Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Schmidt",
+      "contatoCliente": "+55 99 8146-0553 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42664,5 +42680,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T17:48:35.077Z"
+  "updatedAt": "2026-12-04T17:48:55.627Z"
 }
