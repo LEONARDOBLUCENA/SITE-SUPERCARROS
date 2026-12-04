@@ -42393,6 +42393,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmx920scxowdof0",
+      "createdAt": "2026-12-04T14:03:38.769Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Alex",
+      "contatoCliente": "+55 51 8027-5039 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -42421,5 +42437,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T14:03:25.467Z"
+  "updatedAt": "2026-12-04T14:03:46.098Z"
 }
