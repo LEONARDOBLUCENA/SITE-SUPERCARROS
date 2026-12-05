@@ -43063,9 +43063,10 @@
       "dataVenda": "2026-12-05",
       "valorVenda": "790.00",
       "numeroPedido": "22371",
-      "statusPagamento": "",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-05T18:49:54.847Z"
     }
   ],
   "siteVendas": [
@@ -43094,5 +43095,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T18:49:43.635Z"
+  "updatedAt": "2026-12-05T18:49:54.847Z"
 }
