@@ -42686,6 +42686,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx9of2a8k7cgu9",
+      "createdAt": "2026-12-05T00:30:36.368Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 51 9824-6561",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42714,5 +42730,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T00:30:12.153Z"
+  "updatedAt": "2026-12-05T00:30:37.661Z"
 }
