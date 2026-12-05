@@ -43016,6 +43016,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-12-05T16:25:44.266Z"
+    },
+    {
+      "id": "rmxan63heg53c6a",
+      "createdAt": "2026-12-05T16:43:24.578Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "emerson",
+      "contatoCliente": "+55 86 9815-7260",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-05",
+      "valorVenda": "200.00",
+      "numeroPedido": "22363",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -43044,5 +43060,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T16:27:50.808Z"
+  "updatedAt": "2026-12-05T16:43:26.000Z"
 }
