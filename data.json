@@ -42867,6 +42867,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxac0y7malmo9l",
+      "createdAt": "2026-12-05T11:31:28.690Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "yan",
+      "contatoCliente": "+55 11 94033-9943",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42895,5 +42911,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T11:31:12.008Z"
+  "updatedAt": "2026-12-05T11:31:29.821Z"
 }
