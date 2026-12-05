@@ -43032,6 +43032,24 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxancxid7ls3ix",
+      "createdAt": "2026-12-05T16:48:43.429Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "maria",
+      "contatoCliente": "+55 84 9640-2564",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-05",
+      "valorVenda": "189.00",
+      "numeroPedido": "22293",
+      "statusPagamento": "Pago",
+      "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
+      "vendedora": "gisele",
+      "vendedoraFinalizou": "bruna",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -43060,5 +43078,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T16:43:26.000Z"
+  "updatedAt": "2026-12-05T16:48:45.198Z"
 }
