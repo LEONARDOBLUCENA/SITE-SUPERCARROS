@@ -42883,6 +42883,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxac1nfqctridi",
+      "createdAt": "2026-12-05T11:32:01.382Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "Missas",
+      "contatoCliente": "+55 38 9161-8454",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42911,5 +42927,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T11:31:29.821Z"
+  "updatedAt": "2026-12-05T11:32:03.339Z"
 }
