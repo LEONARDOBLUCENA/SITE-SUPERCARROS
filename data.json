@@ -42654,6 +42654,22 @@
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
       "compartilhado": true
+    },
+    {
+      "id": "rmx9oe9ujzcqgu3",
+      "createdAt": "2026-12-05T00:29:59.515Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 92 8521-0532",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42682,5 +42698,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-04T23:49:54.696Z"
+  "updatedAt": "2026-12-05T00:30:01.301Z"
 }
