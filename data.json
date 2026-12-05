@@ -38691,16 +38691,17 @@
       "nomeCliente": "Kerolen",
       "contatoCliente": "51) 99644-1736",
       "origem": "",
-      "statusAtendimento": "Link enviado",
-      "produtoInteresse": "",
+      "statusAtendimento": "Outros",
+      "produtoInteresse": "namorado comprou no site",
       "dataVenda": "2026-11-27",
       "valorVenda": "346.50",
       "numeroPedido": "51) 99644-1736",
-      "statusPagamento": "Pendente",
+      "statusPagamento": "",
       "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
-      "compartilhado": true
+      "compartilhado": true,
+      "updatedAt": "2026-12-05T01:44:52.655Z"
     },
     {
       "id": "rmwyz8nnoofovjh",
@@ -42763,5 +42764,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T01:29:52.437Z"
+  "updatedAt": "2026-12-05T01:44:52.655Z"
 }
