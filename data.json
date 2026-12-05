@@ -42899,6 +42899,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxactgh674bdx2",
+      "createdAt": "2026-12-05T11:53:38.730Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "matheus",
+      "contatoCliente": "+55 41 9530-2977",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42927,5 +42943,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T11:32:03.339Z"
+  "updatedAt": "2026-12-05T11:53:39.746Z"
 }
