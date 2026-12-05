@@ -33532,14 +33532,15 @@
       "nomeCliente": "jaqueline",
       "contatoCliente": "+55 84 9483-4334",
       "origem": "Prime Gourmet",
-      "statusAtendimento": "Dúvidas",
+      "statusAtendimento": "Link enviado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
+      "dataVenda": "2026-12-05",
+      "valorVenda": "99.00",
       "numeroPedido": "",
-      "statusPagamento": "",
+      "statusPagamento": "Pendente",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-05T13:06:55.351Z"
     },
     {
       "id": "rmwgs1gzykpvjy9",
@@ -42991,5 +42992,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T13:06:31.203Z"
+  "updatedAt": "2026-12-05T13:06:55.352Z"
 }
