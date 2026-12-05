@@ -40809,7 +40809,7 @@
       "nomeCliente": "Ana",
       "contatoCliente": "+55 81 9696-3998",
       "origem": "",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Sem retorno/perdido",
       "produtoInteresse": "",
       "dataVenda": "2026-12-01",
       "valorVenda": "274.00",
@@ -40818,7 +40818,8 @@
       "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
-      "compartilhado": true
+      "compartilhado": true,
+      "updatedAt": "2026-12-05T01:29:52.437Z"
     },
     {
       "id": "rmx5007w9gyskeq",
@@ -42762,5 +42763,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T01:26:44.526Z"
+  "updatedAt": "2026-12-05T01:29:52.437Z"
 }
