@@ -41248,14 +41248,15 @@
       "nomeCliente": "~Ericson Anjos",
       "contatoCliente": "+55 11 94074-5205",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Link enviado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-04",
+      "valorVenda": "473.69",
+      "numeroPedido": "22325",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-05T01:53:43.546Z"
     },
     {
       "id": "rmx50j15zefr57k",
@@ -42764,5 +42765,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T01:44:52.655Z"
+  "updatedAt": "2026-12-05T01:53:43.546Z"
 }
