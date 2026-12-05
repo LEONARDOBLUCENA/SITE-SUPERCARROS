@@ -42718,6 +42718,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx9qf7ugrrr799",
+      "createdAt": "2026-12-05T01:26:42.808Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "Hauana Da Silva Ferrari",
+      "contatoCliente": "+55 16 99188-1120",
+      "origem": "Outro",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "captado no cadastro",
+      "dataVenda": "2026-12-04",
+      "valorVenda": "594.00",
+      "numeroPedido": "22321",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42746,5 +42762,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T01:25:19.536Z"
+  "updatedAt": "2026-12-05T01:26:44.526Z"
 }
