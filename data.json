@@ -42999,6 +42999,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxalwlxs6r30hz",
+      "createdAt": "2026-12-05T16:08:02.320Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "Marina",
+      "contatoCliente": "+55 16 99964-3506",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -43027,5 +43043,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T15:25:51.544Z"
+  "updatedAt": "2026-12-05T16:08:04.136Z"
 }
