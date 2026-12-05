@@ -42835,6 +42835,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxabzz2zxvp49g",
+      "createdAt": "2026-12-05T11:30:43.163Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "~Thaiane Oliveira",
+      "contatoCliente": "+55 41 9694-3570",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42863,5 +42879,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T11:30:10.068Z"
+  "updatedAt": "2026-12-05T11:30:44.159Z"
 }
