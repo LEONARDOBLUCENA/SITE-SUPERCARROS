@@ -42819,6 +42819,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxabz8dao3tlau",
+      "createdAt": "2026-12-05T11:30:08.542Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "~Alexandre Leite",
+      "contatoCliente": "+55 62 9910-3836",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42847,5 +42863,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T11:28:01.559Z"
+  "updatedAt": "2026-12-05T11:30:10.068Z"
 }
