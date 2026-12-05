@@ -43067,6 +43067,24 @@
       "observacao": "",
       "vendedora": "bruna",
       "updatedAt": "2026-12-05T18:49:54.847Z"
+    },
+    {
+      "id": "rmxavo9ct2dmb6v",
+      "createdAt": "2026-12-05T20:41:28.925Z",
+      "dataAtendimento": "2026-12-01",
+      "nomeCliente": "Dr. Miguel",
+      "contatoCliente": "+55 98 8784-0843 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-05",
+      "valorVenda": "282.15",
+      "numeroPedido": "22377",
+      "statusPagamento": "Pago",
+      "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
+      "vendedora": "gisele",
+      "vendedoraFinalizou": "bruna",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -43095,5 +43113,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T18:49:54.847Z"
+  "updatedAt": "2026-12-05T20:41:30.416Z"
 }
