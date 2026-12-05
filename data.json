@@ -42915,6 +42915,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxaf406iuooi3z",
+      "createdAt": "2026-12-05T12:57:50.058Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "~Leonardo Castro",
+      "contatoCliente": "+55 48 9160-3610",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42943,5 +42959,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T11:53:39.746Z"
+  "updatedAt": "2026-12-05T12:57:51.219Z"
 }
