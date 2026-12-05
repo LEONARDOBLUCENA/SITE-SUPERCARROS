@@ -42965,6 +42965,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxagpasb26hzut",
+      "createdAt": "2026-12-05T13:42:23.195Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "glenda",
+      "contatoCliente": "+55 47 8903-5957",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "0026-12-05",
+      "valorVenda": "99.00",
+      "numeroPedido": "22345",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42993,5 +43009,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T13:10:19.505Z"
+  "updatedAt": "2026-12-05T13:42:24.713Z"
 }
