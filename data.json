@@ -42537,14 +42537,15 @@
       "nomeCliente": "Romilda Psicóloga",
       "contatoCliente": "+55 62 9958-4096 ",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "valorVenda": "551.00",
+      "numeroPedido": "22309",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-05T13:56:33.736Z"
     },
     {
       "id": "rmx94zptfqmwqiy",
@@ -43009,5 +43010,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T13:42:24.713Z"
+  "updatedAt": "2026-12-05T13:56:33.738Z"
 }
