@@ -31838,14 +31838,15 @@
       "nomeCliente": "~Grasielle Dias",
       "contatoCliente": "+55 24 99915-1235",
       "origem": "Prime Gourmet",
-      "statusAtendimento": "Dúvidas",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-05",
+      "valorVenda": "99.00",
+      "numeroPedido": "22331",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-05T13:10:19.505Z"
     },
     {
       "id": "rmwamsk34kecwe2",
@@ -42992,5 +42993,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T13:06:55.352Z"
+  "updatedAt": "2026-12-05T13:10:19.505Z"
 }
