@@ -42880,12 +42880,13 @@
       "origem": "WhatsApp",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-05",
+      "valorVenda": "250.00",
+      "numeroPedido": "22349",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-05T14:09:29.171Z"
     },
     {
       "id": "rmxac1nfqctridi",
@@ -43010,5 +43011,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T13:56:33.738Z"
+  "updatedAt": "2026-12-05T14:09:29.171Z"
 }
