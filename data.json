@@ -42702,6 +42702,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmx9qdeflsvnpyu",
+      "createdAt": "2026-12-05T01:25:18.033Z",
+      "dataAtendimento": "2026-12-04",
+      "nomeCliente": "sulene",
+      "contatoCliente": "+55 31 9764-7365",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-04",
+      "valorVenda": "589.00",
+      "numeroPedido": "22323",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42730,5 +42746,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T00:30:37.661Z"
+  "updatedAt": "2026-12-05T01:25:19.536Z"
 }
