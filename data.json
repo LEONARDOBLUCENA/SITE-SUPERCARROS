@@ -42983,6 +42983,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxakec4fh3l0us",
+      "createdAt": "2026-12-05T15:25:50.175Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "Caro",
+      "contatoCliente": "+598 92 163 403 ",
+      "origem": "Evento",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "303.00",
+      "numeroPedido": "#1603 Online ",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43011,5 +43027,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T14:09:29.171Z"
+  "updatedAt": "2026-12-05T15:25:51.544Z"
 }
