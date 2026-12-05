@@ -42851,6 +42851,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxac0kbi8ks206",
+      "createdAt": "2026-12-05T11:31:10.686Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "Arlysthon",
+      "contatoCliente": "+55 85 8810-5663",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -42879,5 +42895,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T11:30:44.159Z"
+  "updatedAt": "2026-12-05T11:31:12.008Z"
 }
