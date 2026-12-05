@@ -42561,22 +42561,6 @@
       "vendedora": "gisele"
     },
     {
-      "id": "rmx95tsime58iu2",
-      "createdAt": "2026-12-04T15:50:10.846Z",
-      "dataAtendimento": "2026-11-10",
-      "nomeCliente": "otávio",
-      "contatoCliente": "+55 31 8329-0327",
-      "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
-      "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
-      "observacao": "",
-      "vendedora": "gisele"
-    },
-    {
       "id": "rmx96vcf55rh6gf",
       "createdAt": "2026-12-04T16:19:22.913Z",
       "dataAtendimento": "2026-12-04",
@@ -42765,5 +42749,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T01:55:53.629Z"
+  "updatedAt": "2026-12-05T10:58:02.471Z"
 }
