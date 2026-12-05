@@ -42721,6 +42721,24 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxaawa244iw9tb",
+      "createdAt": "2026-12-05T10:59:51.148Z",
+      "dataAtendimento": "2026-11-10",
+      "nomeCliente": "Otávio",
+      "contatoCliente": "+55 31 8329-0327",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "Master",
+      "dataVenda": "2026-12-05",
+      "valorVenda": "650.00",
+      "numeroPedido": "22291",
+      "statusPagamento": "Pago",
+      "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
+      "vendedora": "bruna",
+      "vendedoraFinalizou": "gisele",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -42749,5 +42767,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-05T10:58:02.471Z"
+  "updatedAt": "2026-12-05T10:59:53.084Z"
 }
