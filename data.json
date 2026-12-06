@@ -43182,6 +43182,24 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxc35854nr7lrb",
+      "createdAt": "2026-12-06T16:58:23.992Z",
+      "dataAtendimento": "2026-12-06",
+      "nomeCliente": "Alexandre Leite",
+      "contatoCliente": "(62) 99910-3836",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "346.50",
+      "numeroPedido": "22397 e 22405",
+      "statusPagamento": "Pago",
+      "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
+      "vendedora": "gisele",
+      "vendedoraFinalizou": "bruna",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -43210,5 +43228,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T16:57:11.532Z"
+  "updatedAt": "2026-12-06T16:58:25.360Z"
 }
