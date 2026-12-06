@@ -43344,6 +43344,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxc3edepzsfb79",
+      "createdAt": "2026-12-06T17:05:30.721Z",
+      "dataAtendimento": "2026-12-06",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+351 911 048 944",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43372,5 +43388,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T17:05:16.952Z"
+  "updatedAt": "2026-12-06T17:05:32.024Z"
 }
