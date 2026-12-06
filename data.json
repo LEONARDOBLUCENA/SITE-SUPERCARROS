@@ -43165,6 +43165,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxc2wuaau7dc4m",
+      "createdAt": "2026-12-06T16:51:52.786Z",
+      "dataAtendimento": "2026-12-06",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 21 97007-3449",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Sem retorno/perdido",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43193,5 +43209,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T16:51:11.967Z"
+  "updatedAt": "2026-12-06T16:51:54.032Z"
 }
