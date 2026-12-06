@@ -43456,6 +43456,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxc3gxoid52x5i",
+      "createdAt": "2026-12-06T17:07:30.306Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "Gabriel Pagnusati",
+      "contatoCliente": "+55 54 9972-7607 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43484,5 +43500,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T17:07:15.341Z"
+  "updatedAt": "2026-12-06T17:07:31.495Z"
 }
