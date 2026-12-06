@@ -43328,6 +43328,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxc3e1rnmjlfzf",
+      "createdAt": "2026-12-06T17:05:15.635Z",
+      "dataAtendimento": "2026-12-06",
+      "nomeCliente": "Tatiana",
+      "contatoCliente": "+55 21 97885-5253 ",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Sem retorno/perdido",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43356,5 +43372,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T17:04:55.647Z"
+  "updatedAt": "2026-12-06T17:05:16.952Z"
 }
