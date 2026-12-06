@@ -43296,6 +43296,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxc3ctvmyooe7g",
+      "createdAt": "2026-12-06T17:04:18.754Z",
+      "dataAtendimento": "2026-12-06",
+      "nomeCliente": "Bruno Fonte",
+      "contatoCliente": "+55 51 8433-9577 ",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "323.50",
+      "numeroPedido": "22401",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43324,5 +43340,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T17:03:40.987Z"
+  "updatedAt": "2026-12-06T17:04:20.703Z"
 }
