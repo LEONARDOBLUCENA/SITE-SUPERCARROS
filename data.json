@@ -43424,6 +43424,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxc3g6wysw19a0",
+      "createdAt": "2026-12-06T17:06:55.618Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 91 9324-7164",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43452,5 +43468,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T17:06:38.460Z"
+  "updatedAt": "2026-12-06T17:06:56.758Z"
 }
