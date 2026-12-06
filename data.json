@@ -35175,17 +35175,18 @@
       "id": "rmwnsdk8c9opdpw",
       "createdAt": "2026-11-19T16:50:28.908Z",
       "dataAtendimento": "2026-11-19",
-      "nomeCliente": "Sem nome ",
+      "nomeCliente": "Isabel Bolívar munera",
       "contatoCliente": "+57 305 2396553",
-      "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "origem": "Evento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-06",
+      "valorVenda": "2160.00",
+      "numeroPedido": "#1605 Online",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-06T16:54:25.011Z"
     },
     {
       "id": "rmwnsdv067p2ja8",
@@ -43209,5 +43210,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T16:51:54.032Z"
+  "updatedAt": "2026-12-06T16:54:25.011Z"
 }
