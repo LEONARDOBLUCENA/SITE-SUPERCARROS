@@ -43432,14 +43432,15 @@
       "nomeCliente": "Sem nome ",
       "contatoCliente": "+55 91 9324-7164",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "valorVenda": "297.00",
+      "numeroPedido": "22381",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-06T17:13:55.678Z"
     },
     {
       "id": "rmxc3gl51bd3dum",
@@ -43548,5 +43549,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T17:08:40.158Z"
+  "updatedAt": "2026-12-06T17:13:55.678Z"
 }
