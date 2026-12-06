@@ -43232,6 +43232,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxc3as5009jhyl",
+      "createdAt": "2026-12-06T17:02:43.188Z",
+      "dataAtendimento": "2026-12-06",
+      "nomeCliente": "Sayeda",
+      "contatoCliente": "+55 53 9910-1877 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43260,5 +43276,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T17:01:34.599Z"
+  "updatedAt": "2026-12-06T17:02:44.460Z"
 }
