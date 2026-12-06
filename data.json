@@ -43200,6 +43200,22 @@
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
       "compartilhado": true
+    },
+    {
+      "id": "rmxc36051ndmdyq",
+      "createdAt": "2026-12-06T16:59:00.277Z",
+      "dataAtendimento": "2026-12-06",
+      "nomeCliente": "Daiana Amorim",
+      "contatoCliente": "+55 11 98226-7652 ",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Sem retorno/perdido",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43228,5 +43244,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T16:58:25.360Z"
+  "updatedAt": "2026-12-06T16:59:01.358Z"
 }
