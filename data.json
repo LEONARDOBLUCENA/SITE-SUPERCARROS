@@ -43472,6 +43472,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxc3hd2v05lnpl",
+      "createdAt": "2026-12-06T17:07:50.263Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "S. Junior",
+      "contatoCliente": "+55 53 9999-5037 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43500,5 +43516,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T17:07:31.495Z"
+  "updatedAt": "2026-12-06T17:07:51.473Z"
 }
