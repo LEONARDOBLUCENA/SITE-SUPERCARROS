@@ -43312,6 +43312,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxc3dl8qfxeurd",
+      "createdAt": "2026-12-06T17:04:54.218Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "Lidiana",
+      "contatoCliente": "+55 98 8863-4684 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43340,5 +43356,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T17:04:20.703Z"
+  "updatedAt": "2026-12-06T17:04:55.647Z"
 }
