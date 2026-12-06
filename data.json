@@ -43537,6 +43537,22 @@
       "statusPagamento": "Pendente",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxc7xc7yqejbl6",
+      "createdAt": "2026-12-06T19:12:14.110Z",
+      "dataAtendimento": "2026-12-06",
+      "nomeCliente": "Laura Campos Vasconcellos",
+      "contatoCliente": "(37) 99194-1103",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "902.50",
+      "numeroPedido": "22443 e 22441",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43565,5 +43581,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T18:34:29.180Z"
+  "updatedAt": "2026-12-06T19:12:15.343Z"
 }
