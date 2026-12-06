@@ -43488,6 +43488,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxc3htmygoqii3",
+      "createdAt": "2026-12-06T17:08:11.722Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "Andre Santorini",
+      "contatoCliente": "+55 83 8145-8130 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43516,5 +43532,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T17:07:51.473Z"
+  "updatedAt": "2026-12-06T17:08:13.177Z"
 }
