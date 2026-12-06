@@ -43521,6 +43521,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxc6krnat27l9w",
+      "createdAt": "2026-12-06T18:34:27.958Z",
+      "dataAtendimento": "2026-12-06",
+      "nomeCliente": "Kevin Cristian Duarte De Lima",
+      "contatoCliente": "+55 21 97530-9699",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "Pendente",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43549,5 +43565,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T17:13:55.678Z"
+  "updatedAt": "2026-12-06T18:34:29.180Z"
 }
