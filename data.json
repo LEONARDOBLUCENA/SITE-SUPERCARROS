@@ -43216,6 +43216,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxc39a3hp2d92m",
+      "createdAt": "2026-12-06T17:01:33.149Z",
+      "dataAtendimento": "2026-12-06",
+      "nomeCliente": "Adriana",
+      "contatoCliente": "+55 84 9801-6711 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "459.32",
+      "numeroPedido": "22415",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43244,5 +43260,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T16:59:01.358Z"
+  "updatedAt": "2026-12-06T17:01:34.599Z"
 }
