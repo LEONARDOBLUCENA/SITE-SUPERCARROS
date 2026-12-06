@@ -43133,6 +43133,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxc2vkb8u0uzc6",
+      "createdAt": "2026-12-06T16:50:53.204Z",
+      "dataAtendimento": "2026-12-06",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 41 8482-0720",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43161,5 +43177,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T16:50:39.489Z"
+  "updatedAt": "2026-12-06T16:50:54.526Z"
 }
