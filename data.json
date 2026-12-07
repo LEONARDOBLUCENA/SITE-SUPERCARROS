@@ -43650,6 +43650,22 @@
       "statusPagamento": "Pago",
       "observacao": "VOLTA10",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxdb7sv227tf46",
+      "createdAt": "2026-12-07T13:32:07.262Z",
+      "dataAtendimento": "2026-12-07",
+      "nomeCliente": "Giovan Chiarello",
+      "contatoCliente": "+55 51 9113-4828 ",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43685,5 +43701,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T13:23:48.769Z"
+  "updatedAt": "2026-12-07T13:32:08.715Z"
 }
