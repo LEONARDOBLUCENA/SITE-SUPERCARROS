@@ -43597,12 +43597,12 @@
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "531.00",
-      "numeroPedido": "22469",
+      "valorVenda": "683.00",
+      "numeroPedido": "22469 e 22475",
       "statusPagamento": "Pago",
       "observacao": "VOLTA10",
       "vendedora": "bruna",
-      "updatedAt": "2026-12-07T13:34:39.175Z"
+      "updatedAt": "2026-12-07T14:11:13.649Z"
     },
     {
       "id": "rmxdap96iv7k9p9",
@@ -44007,5 +44007,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T13:43:41.303Z"
+  "updatedAt": "2026-12-07T14:11:13.649Z"
 }
