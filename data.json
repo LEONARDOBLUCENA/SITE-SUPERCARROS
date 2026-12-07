@@ -43585,6 +43585,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxdamt527jmnwa",
+      "createdAt": "2026-12-07T13:15:47.846Z",
+      "dataAtendimento": "2026-12-07",
+      "nomeCliente": "Felipe Da Silva Araújo",
+      "contatoCliente": "(12) 99650-6023",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "531.00",
+      "numeroPedido": "22469",
+      "statusPagamento": "Pago",
+      "observacao": "VOLTA10",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43620,5 +43636,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T13:14:53.122Z"
+  "updatedAt": "2026-12-07T13:15:49.313Z"
 }
