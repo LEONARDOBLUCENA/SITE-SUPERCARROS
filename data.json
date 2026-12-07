@@ -44022,6 +44022,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxdllmh4koife9",
+      "createdAt": "2026-12-07T18:22:48.328Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "Rodrigo Sousa Paiva",
+      "contatoCliente": "(91) 99324-7164",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "297.00",
+      "numeroPedido": "22381",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -44057,5 +44073,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T18:14:32.520Z"
+  "updatedAt": "2026-12-07T18:22:49.686Z"
 }
