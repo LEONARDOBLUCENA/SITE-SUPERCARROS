@@ -43595,7 +43595,14 @@
       "valorTotal": "202177.72",
       "createdAt": "2026-11-03T14:42:08.433Z",
       "updatedAt": "2026-12-01T19:03:17.198Z"
+    },
+    {
+      "id": "rmxdackbk6gctgv",
+      "ano": "2026",
+      "mes": 12,
+      "valorTotal": "40352.87",
+      "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T13:06:21.901Z"
+  "updatedAt": "2026-12-07T13:07:51.468Z"
 }
