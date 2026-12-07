@@ -43618,6 +43618,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxdasuvvedfpan",
+      "createdAt": "2026-12-07T13:20:30.043Z",
+      "dataAtendimento": "2026-11-27",
+      "nomeCliente": "Eder Galhardo",
+      "contatoCliente": "(31) 99907-8870",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-06",
+      "valorVenda": "274.00",
+      "numeroPedido": "22459",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43653,5 +43669,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T13:17:43.548Z"
+  "updatedAt": "2026-12-07T13:20:31.790Z"
 }
