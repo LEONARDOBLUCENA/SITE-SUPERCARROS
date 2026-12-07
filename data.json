@@ -43892,6 +43892,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxdbleztf1051p",
+      "createdAt": "2026-12-07T13:42:42.473Z",
+      "dataAtendimento": "2026-12-07",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 31 9379-0010",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43927,5 +43943,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T13:42:24.856Z"
+  "updatedAt": "2026-12-07T13:42:43.940Z"
 }
