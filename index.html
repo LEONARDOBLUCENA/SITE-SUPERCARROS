@@ -679,7 +679,7 @@
     { key:"gisele",  name:"Gisele",  varc:"--gisele",  initials:"G" },
     { key:"thabata", name:"Thabata", varc:"--thabata", initials:"T" }
   ];
-  var ORIGENS = ["Prime Gourmet","Cara de Mau","Hard Rock","Carrinho Abandonado","Evento","Upgrade Site","WhatsApp","Voucher Porsche","Voucher Cotas","Outro"];
+  var ORIGENS = ["Prime Gourmet","Cara de Mau","Hard Rock","Carrinho Abandonado","Evento","Upgrade Site","WhatsApp","Voucher Porsche","Voucher Cotas","VOLTA10","Outro"];
   var STATUS_ATENDIMENTO = [
     "Primeiro atendimento",
     "Em negociação",
@@ -2573,6 +2573,8 @@
     return arr.sort();
   }
 
+  var kpiMonthTouched = false;
+
   function populateDashboardFilters(){
     var years = availableYears();
     var kpiYear = document.getElementById("kpiYear");
@@ -2588,9 +2590,10 @@
     }).join("");
 
     var thisYear = String(new Date().getFullYear());
+    var thisMonth = String(new Date().getMonth() + 1);
     kpiYear.value = years.indexOf(keepKpiYear) !== -1 ? keepKpiYear : (years.indexOf(thisYear) !== -1 ? thisYear : years[years.length-1]);
     chartYear.value = years.indexOf(keepChartYear) !== -1 ? keepChartYear : (years.indexOf(thisYear) !== -1 ? thisYear : years[years.length-1]);
-    kpiMonth.value = keepMonth || "";
+    kpiMonth.value = kpiMonthTouched ? (keepMonth || "") : (kpiYear.value === thisYear ? thisMonth : "");
   }
 
   function vendorTotals(year, month){
@@ -2897,8 +2900,8 @@
   }
 
   function attachDashboardHandlers(){
-    document.getElementById("kpiYear").addEventListener("change", renderKpis);
-    document.getElementById("kpiMonth").addEventListener("change", renderKpis);
+    document.getElementById("kpiYear").addEventListener("change", function(){ kpiMonthTouched = true; renderKpis(); });
+    document.getElementById("kpiMonth").addEventListener("change", function(){ kpiMonthTouched = true; renderKpis(); });
     document.getElementById("chartYear").addEventListener("change", function(){
       renderChart();
       renderCommissionTable();
