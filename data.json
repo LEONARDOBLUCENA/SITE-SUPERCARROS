@@ -43634,6 +43634,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxdax37kq66sqj",
+      "createdAt": "2026-12-07T13:23:47.456Z",
+      "dataAtendimento": "2026-12-06",
+      "nomeCliente": "Kênia Monique",
+      "contatoCliente": "+55 31 8791-2792 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "123.30",
+      "numeroPedido": "22447",
+      "statusPagamento": "Pago",
+      "observacao": "VOLTA10",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43669,5 +43685,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T13:20:31.790Z"
+  "updatedAt": "2026-12-07T13:23:48.769Z"
 }
