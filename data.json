@@ -43642,7 +43642,7 @@
       "dataAtendimento": "2026-12-06",
       "nomeCliente": "Kênia Monique",
       "contatoCliente": "+55 31 8791-2792 ",
-      "origem": "",
+      "origem": "VOLTA10",
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -43650,7 +43650,8 @@
       "numeroPedido": "22447",
       "statusPagamento": "Pago",
       "observacao": "VOLTA10",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-07T13:35:04.884Z"
     },
     {
       "id": "rmxdb7sv227tf46",
@@ -43702,5 +43703,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T13:34:39.175Z"
+  "updatedAt": "2026-12-07T13:35:04.884Z"
 }
