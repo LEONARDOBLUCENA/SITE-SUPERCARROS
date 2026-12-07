@@ -43732,6 +43732,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxdbibsemtktid",
+      "createdAt": "2026-12-07T13:40:18.350Z",
+      "dataAtendimento": "2026-12-07",
+      "nomeCliente": "Paty",
+      "contatoCliente": "+55 11 99957-9961 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43767,5 +43783,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T13:40:04.699Z"
+  "updatedAt": "2026-12-07T13:40:20.230Z"
 }
