@@ -43764,6 +43764,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxdbj20wk9ms1x",
+      "createdAt": "2026-12-07T13:40:52.352Z",
+      "dataAtendimento": "2026-12-07",
+      "nomeCliente": "David Sales",
+      "contatoCliente": "+55 88 9914-0010 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43799,5 +43815,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T13:40:38.340Z"
+  "updatedAt": "2026-12-07T13:40:53.523Z"
 }
