@@ -43446,17 +43446,18 @@
       "id": "rmxc3gl51bd3dum",
       "createdAt": "2026-12-06T17:07:14.053Z",
       "dataAtendimento": "2026-12-05",
-      "nomeCliente": "Sem nome ",
+      "nomeCliente": "Anelize Darcy",
       "contatoCliente": "+55 48 9694-8076",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-07",
+      "valorVenda": "902.50",
+      "numeroPedido": "22479",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-07T15:04:51.083Z"
     },
     {
       "id": "rmxc3gxoid52x5i",
@@ -44007,5 +44008,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T14:11:13.649Z"
+  "updatedAt": "2026-12-07T15:04:51.083Z"
 }
