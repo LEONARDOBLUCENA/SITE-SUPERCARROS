@@ -43581,10 +43581,11 @@
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "137.00",
-      "numeroPedido": "",
+      "numeroPedido": "22473",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-07T13:16:08.935Z"
     },
     {
       "id": "rmxdamt527jmnwa",
@@ -43636,5 +43637,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T13:15:49.313Z"
+  "updatedAt": "2026-12-07T13:16:08.935Z"
 }
