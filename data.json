@@ -43754,17 +43754,18 @@
       "id": "rmxdbiq7x4mppp2",
       "createdAt": "2026-12-07T13:40:37.053Z",
       "dataAtendimento": "2026-12-07",
-      "nomeCliente": "Sem nome ",
+      "nomeCliente": "André Faria De Oliveira Silva",
       "contatoCliente": "+55 11 99505-3582",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "valorVenda": "540.00",
+      "numeroPedido": "22487",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-07T17:26:04.450Z"
     },
     {
       "id": "rmxdbj20wk9ms1x",
@@ -44040,5 +44041,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T17:25:03.033Z"
+  "updatedAt": "2026-12-07T17:26:04.451Z"
 }
