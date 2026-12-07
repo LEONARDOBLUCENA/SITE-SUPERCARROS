@@ -44006,6 +44006,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxdlaynr7epzyn",
+      "createdAt": "2026-12-07T18:14:30.903Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "Dayane Alves",
+      "contatoCliente": "+55 41 9997-5327 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "307.32",
+      "numeroPedido": "22351 e 22354 ",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -44041,5 +44057,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T17:26:04.451Z"
+  "updatedAt": "2026-12-07T18:14:32.520Z"
 }
