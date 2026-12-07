@@ -43553,6 +43553,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxdaamwh1u922f",
+      "createdAt": "2026-12-07T13:06:19.889Z",
+      "dataAtendimento": "2026-12-07",
+      "nomeCliente": "Felipe Pontual De Medeiros",
+      "contatoCliente": "+55 82 99417-5517",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43581,5 +43597,5 @@
       "updatedAt": "2026-12-01T19:03:17.198Z"
     }
   ],
-  "updatedAt": "2026-12-06T19:12:15.343Z"
+  "updatedAt": "2026-12-07T13:06:21.901Z"
 }
