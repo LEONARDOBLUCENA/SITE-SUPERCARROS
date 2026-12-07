@@ -43700,6 +43700,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxdbgw6q8rj7j0",
+      "createdAt": "2026-12-07T13:39:11.474Z",
+      "dataAtendimento": "2026-12-07",
+      "nomeCliente": "Milena Oliveira",
+      "contatoCliente": "+55 41 9177-7532 ",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43735,5 +43751,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T13:38:11.027Z"
+  "updatedAt": "2026-12-07T13:39:12.760Z"
 }
