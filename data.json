@@ -43668,6 +43668,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxdbd1l2vyey4w",
+      "createdAt": "2026-12-07T13:36:11.847Z",
+      "dataAtendimento": "2026-12-07",
+      "nomeCliente": "João Michel",
+      "contatoCliente": "+55 65 9963-2677 ",
+      "origem": "VOLTA10",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -43703,5 +43719,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T13:35:04.884Z"
+  "updatedAt": "2026-12-07T13:36:13.370Z"
 }
