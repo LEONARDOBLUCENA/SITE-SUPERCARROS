@@ -43989,6 +43989,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxdjjbhj9t7kzd",
+      "createdAt": "2026-12-07T17:25:01.543Z",
+      "dataAtendimento": "2026-12-07",
+      "nomeCliente": "João Marcelo Malaquias",
+      "contatoCliente": "+55 31 9768-2268",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "594.00",
+      "numeroPedido": "22489",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -44024,5 +44040,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T15:27:55.846Z"
+  "updatedAt": "2026-12-07T17:25:03.033Z"
 }
