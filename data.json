@@ -43593,7 +43593,7 @@
       "dataAtendimento": "2026-12-07",
       "nomeCliente": "Felipe Da Silva Araújo",
       "contatoCliente": "(12) 99650-6023",
-      "origem": "",
+      "origem": "VOLTA10",
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -43601,7 +43601,8 @@
       "numeroPedido": "22469",
       "statusPagamento": "Pago",
       "observacao": "VOLTA10",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-07T13:34:39.175Z"
     },
     {
       "id": "rmxdap96iv7k9p9",
@@ -43701,5 +43702,5 @@
       "createdAt": "2026-12-07T13:07:49.856Z"
     }
   ],
-  "updatedAt": "2026-12-07T13:32:08.715Z"
+  "updatedAt": "2026-12-07T13:34:39.175Z"
 }
