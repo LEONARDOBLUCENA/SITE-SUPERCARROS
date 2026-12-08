@@ -44118,6 +44118,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxeoctbzr6u68x",
+      "createdAt": "2026-12-08T12:27:42.336Z",
+      "dataAtendimento": "2026-12-08",
+      "nomeCliente": "ana",
+      "contatoCliente": "+55 84 8752-8344",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44154,5 +44170,5 @@
       "updatedAt": "2026-12-07T19:23:36.645Z"
     }
   ],
-  "updatedAt": "2026-12-08T11:44:45.600Z"
+  "updatedAt": "2026-12-08T12:27:43.926Z"
 }
