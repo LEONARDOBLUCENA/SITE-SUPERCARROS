@@ -44169,6 +44169,22 @@
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
       "compartilhado": true
+    },
+    {
+      "id": "rmxeswbmmuxxf3k",
+      "createdAt": "2026-12-08T14:34:50.974Z",
+      "dataAtendimento": "2026-12-08",
+      "nomeCliente": "Dr. Arthur Brito",
+      "contatoCliente": "+55 77 8116-3645 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "980.00",
+      "numeroPedido": "22531",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -44205,5 +44221,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-08T14:27:54.475Z"
+  "updatedAt": "2026-12-08T14:34:53.232Z"
 }
