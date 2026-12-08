@@ -44225,14 +44225,15 @@
       "nomeCliente": "Lorena ",
       "contatoCliente": "+55 41 9917-7990",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "valorVenda": "2375.00",
+      "numeroPedido": "22533",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-08T14:44:21.602Z"
     },
     {
       "id": "rmxet2n0rzsgcmd",
@@ -44285,5 +44286,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-08T14:39:47.227Z"
+  "updatedAt": "2026-12-08T14:44:21.602Z"
 }
