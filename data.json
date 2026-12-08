@@ -44141,7 +44141,7 @@
       "dataAtendimento": "2026-12-08",
       "nomeCliente": "tatiane",
       "contatoCliente": "+55 84 9818-0172",
-      "origem": "Upgrade Site",
+      "origem": "Prime Gourmet",
       "statusAtendimento": "Em negociação",
       "produtoInteresse": "camaro amarelo janeiro",
       "dataVenda": "",
@@ -44149,7 +44149,8 @@
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-08T12:37:48.120Z"
     }
   ],
   "siteVendas": [
@@ -44186,5 +44187,5 @@
       "updatedAt": "2026-12-07T19:23:36.645Z"
     }
   ],
-  "updatedAt": "2026-12-08T12:35:32.170Z"
+  "updatedAt": "2026-12-08T12:37:48.120Z"
 }
