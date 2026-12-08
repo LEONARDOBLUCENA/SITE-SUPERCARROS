@@ -44307,14 +44307,15 @@
       "nomeCliente": "ivan filho",
       "contatoCliente": "+55 71 9120-6172",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Em negociação",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
+      "dataVenda": "2026-12-08",
+      "valorVenda": "1170.00",
       "numeroPedido": "",
-      "statusPagamento": "",
+      "statusPagamento": "Pendente",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-08T16:55:24.580Z"
     }
   ],
   "siteVendas": [
@@ -44351,5 +44352,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-08T16:54:58.505Z"
+  "updatedAt": "2026-12-08T16:55:24.580Z"
 }
