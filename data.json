@@ -44233,6 +44233,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxet2n0rzsgcmd",
+      "createdAt": "2026-12-08T14:39:45.675Z",
+      "dataAtendimento": "2026-12-08",
+      "nomeCliente": "Naiara Oliveira",
+      "contatoCliente": "+55 91 8442-4154 ",
+      "origem": "VOLTA10",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -44269,5 +44285,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-08T14:39:31.461Z"
+  "updatedAt": "2026-12-08T14:39:47.227Z"
 }
