@@ -44102,6 +44102,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxemtjunp2yv0s",
+      "createdAt": "2026-12-08T11:44:43.967Z",
+      "dataAtendimento": "2026-12-08",
+      "nomeCliente": "Bueno",
+      "contatoCliente": "+55 51 8061-0312",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44138,5 +44154,5 @@
       "updatedAt": "2026-12-07T19:23:36.645Z"
     }
   ],
-  "updatedAt": "2026-12-08T11:43:14.712Z"
+  "updatedAt": "2026-12-08T11:44:45.600Z"
 }
