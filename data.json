@@ -44070,6 +44070,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxemr3bhcgy49q",
+      "createdAt": "2026-12-08T11:42:49.229Z",
+      "dataAtendimento": "2026-12-08",
+      "nomeCliente": "~Vinicius Vilker",
+      "contatoCliente": "+55 85 9618-0851",
+      "origem": "",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44106,5 +44122,5 @@
       "updatedAt": "2026-12-07T19:23:36.645Z"
     }
   ],
-  "updatedAt": "2026-12-08T11:42:25.028Z"
+  "updatedAt": "2026-12-08T11:42:50.423Z"
 }
