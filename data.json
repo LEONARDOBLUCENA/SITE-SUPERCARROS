@@ -44151,6 +44151,24 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-12-08T12:37:48.120Z"
+    },
+    {
+      "id": "rmxeqc0t3f57oy8",
+      "createdAt": "2026-12-08T13:23:04.599Z",
+      "dataAtendimento": "2026-12-08",
+      "nomeCliente": "tallyta",
+      "contatoCliente": "+55 81 8912-7110",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Link enviado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-08",
+      "valorVenda": "580.00",
+      "numeroPedido": "22525",
+      "statusPagamento": "Pendente",
+      "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
+      "vendedora": "gisele",
+      "vendedoraFinalizou": "bruna",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -44187,5 +44205,5 @@
       "updatedAt": "2026-12-07T19:23:36.645Z"
     }
   ],
-  "updatedAt": "2026-12-08T12:37:48.120Z"
+  "updatedAt": "2026-12-08T13:23:06.835Z"
 }
