@@ -44185,6 +44185,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxet0geafyry6n",
+      "createdAt": "2026-12-08T14:38:03.778Z",
+      "dataAtendimento": "2026-12-07",
+      "nomeCliente": "Giovan Chiarello",
+      "contatoCliente": "(51) 99113-4828",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "396.00",
+      "numeroPedido": "22513",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -44221,5 +44237,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-08T14:34:53.232Z"
+  "updatedAt": "2026-12-08T14:38:06.336Z"
 }
