@@ -44054,6 +44054,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxemqjoms8fxl2",
+      "createdAt": "2026-12-08T11:42:23.782Z",
+      "dataAtendimento": "2026-12-08",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 51 9976-6306",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44090,5 +44106,5 @@
       "updatedAt": "2026-12-07T19:23:36.645Z"
     }
   ],
-  "updatedAt": "2026-12-08T11:40:04.911Z"
+  "updatedAt": "2026-12-08T11:42:25.028Z"
 }
