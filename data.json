@@ -44086,6 +44086,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxemrm3hw6izlc",
+      "createdAt": "2026-12-08T11:43:13.565Z",
+      "dataAtendimento": "2026-12-08",
+      "nomeCliente": "Heitor",
+      "contatoCliente": "+55 31 8398-9717",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44122,5 +44138,5 @@
       "updatedAt": "2026-12-07T19:23:36.645Z"
     }
   ],
-  "updatedAt": "2026-12-08T11:42:50.423Z"
+  "updatedAt": "2026-12-08T11:43:14.712Z"
 }
