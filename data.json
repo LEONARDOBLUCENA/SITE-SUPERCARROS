@@ -44217,6 +44217,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxet2abenrjj4k",
+      "createdAt": "2026-12-08T14:39:29.210Z",
+      "dataAtendimento": "2026-12-08",
+      "nomeCliente": "Lorena ",
+      "contatoCliente": "+55 41 9917-7990",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -44253,5 +44269,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-08T14:39:12.202Z"
+  "updatedAt": "2026-12-08T14:39:31.461Z"
 }
