@@ -44266,6 +44266,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxevoqoijtsvze",
+      "createdAt": "2026-12-08T15:52:56.082Z",
+      "dataAtendimento": "2026-12-08",
+      "nomeCliente": "Ruan Victor Brito Carvalho",
+      "contatoCliente": "+55 94 99112-6203",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -44302,5 +44318,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-08T15:36:38.592Z"
+  "updatedAt": "2026-12-08T15:52:59.272Z"
 }
