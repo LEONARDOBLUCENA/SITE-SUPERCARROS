@@ -44201,6 +44201,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxet1vmp9pc1xw",
+      "createdAt": "2026-12-08T14:39:10.177Z",
+      "dataAtendimento": "2026-12-08",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 11 95466-8691",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -44237,5 +44253,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-08T14:38:06.336Z"
+  "updatedAt": "2026-12-08T14:39:12.202Z"
 }
