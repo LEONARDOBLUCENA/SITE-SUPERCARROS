@@ -44250,6 +44250,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxev3rhg329idy",
+      "createdAt": "2026-12-08T15:36:37.348Z",
+      "dataAtendimento": "2026-12-08",
+      "nomeCliente": "Ruan",
+      "contatoCliente": "+55 45 9987-1565",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-08",
+      "valorVenda": "297.00",
+      "numeroPedido": "22537",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44286,5 +44302,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-08T14:44:21.602Z"
+  "updatedAt": "2026-12-08T15:36:38.592Z"
 }
