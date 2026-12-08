@@ -44134,6 +44134,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxeomuzxxrwqln",
+      "createdAt": "2026-12-08T12:35:31.053Z",
+      "dataAtendimento": "2026-12-08",
+      "nomeCliente": "tatiane",
+      "contatoCliente": "+55 84 9818-0172",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "camaro amarelo janeiro",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44170,5 +44186,5 @@
       "updatedAt": "2026-12-07T19:23:36.645Z"
     }
   ],
-  "updatedAt": "2026-12-08T12:27:43.926Z"
+  "updatedAt": "2026-12-08T12:35:32.170Z"
 }
