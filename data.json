@@ -44299,6 +44299,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxexw2kmcm92sr",
+      "createdAt": "2026-12-08T16:54:37.318Z",
+      "dataAtendimento": "2026-12-08",
+      "nomeCliente": "ivan filho",
+      "contatoCliente": "+55 71 9120-6172",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44335,5 +44351,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-08T16:42:03.184Z"
+  "updatedAt": "2026-12-08T16:54:38.841Z"
 }
