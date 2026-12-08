@@ -42733,16 +42733,17 @@
       "nomeCliente": "Otávio",
       "contatoCliente": "+55 31 8329-0327",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Pedido finalizado",
+      "statusAtendimento": "Cliente desistiu",
       "produtoInteresse": "Master",
       "dataVenda": "2026-12-05",
       "valorVenda": "650.00",
       "numeroPedido": "22291",
-      "statusPagamento": "Pago",
-      "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
+      "statusPagamento": "Cancelado",
+      "observacao": "Solicitou o estorno pois teve sua viagem cancelada ",
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
-      "compartilhado": true
+      "compartilhado": true,
+      "updatedAt": "2026-12-08T16:12:34.200Z"
     },
     {
       "id": "rmxaay63moetur5",
@@ -44318,5 +44319,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-08T15:52:59.272Z"
+  "updatedAt": "2026-12-08T16:12:34.200Z"
 }
