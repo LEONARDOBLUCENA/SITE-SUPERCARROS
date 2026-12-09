@@ -44418,6 +44418,22 @@
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
       "compartilhado": true
+    },
+    {
+      "id": "rmxghi9oj5687hr",
+      "createdAt": "2026-12-09T18:51:31.843Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "renato rubio",
+      "contatoCliente": "+55 17 99116-7221",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-09",
+      "valorVenda": "1700.00",
+      "numeroPedido": "212613",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44454,5 +44470,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-09T18:49:25.589Z"
+  "updatedAt": "2026-12-09T18:51:32.935Z"
 }
