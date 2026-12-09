@@ -43515,15 +43515,15 @@
       "nomeCliente": "SAMUEL",
       "contatoCliente": "+55 31 8974-0491 ",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "513.00",
       "numeroPedido": "22567",
-      "statusPagamento": "",
+      "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna",
-      "updatedAt": "2026-12-09T13:44:10.160Z"
+      "updatedAt": "2026-12-09T13:44:28.187Z"
     },
     {
       "id": "rmxc6krnat27l9w",
@@ -44434,5 +44434,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-09T13:44:10.160Z"
+  "updatedAt": "2026-12-09T13:44:28.187Z"
 }
