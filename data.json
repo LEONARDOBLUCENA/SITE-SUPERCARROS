@@ -44381,6 +44381,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxg6hpanf1ewv2",
+      "createdAt": "2026-12-09T13:43:09.647Z",
+      "dataAtendimento": "2026-12-08",
+      "nomeCliente": "Ricardo Mateus Marcomini",
+      "contatoCliente": "(11) 98874-1648",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "480.00",
+      "numeroPedido": "22563",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -44417,5 +44433,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-09T12:40:49.105Z"
+  "updatedAt": "2026-12-09T13:43:11.143Z"
 }
