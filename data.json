@@ -44365,6 +44365,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxg49ia8k36whq",
+      "createdAt": "2026-12-09T12:40:48.080Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "cleyton",
+      "contatoCliente": "+55 47 9911-2688",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44401,5 +44417,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-09T12:38:11.921Z"
+  "updatedAt": "2026-12-09T12:40:49.105Z"
 }
