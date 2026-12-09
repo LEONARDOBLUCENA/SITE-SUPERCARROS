@@ -44488,7 +44488,7 @@
       "createdAt": "2026-12-09T19:04:17.811Z",
       "dataAtendimento": "2026-12-09",
       "nomeCliente": "vitor",
-      "contatoCliente": "+55 62 9179-3358",
+      "contatoCliente": "+55 62 9120-5335",
       "origem": "",
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
@@ -44497,7 +44497,8 @@
       "numeroPedido": "22599",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-09T19:04:46.708Z"
     }
   ],
   "siteVendas": [
@@ -44534,5 +44535,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-09T19:04:19.612Z"
+  "updatedAt": "2026-12-09T19:04:46.708Z"
 }
