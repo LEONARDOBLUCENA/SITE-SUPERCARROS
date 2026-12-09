@@ -44333,6 +44333,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-12-08T20:03:20.455Z"
+    },
+    {
+      "id": "rmxg45ookrireg3",
+      "createdAt": "2026-12-09T12:37:49.748Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "~Franciele Cicillini",
+      "contatoCliente": "+55 16 99638-1311",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44369,5 +44385,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-08T20:03:20.455Z"
+  "updatedAt": "2026-12-09T12:37:50.986Z"
 }
