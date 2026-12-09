@@ -44162,16 +44162,17 @@
       "nomeCliente": "tallyta",
       "contatoCliente": "+55 81 8912-7110",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Link enviado",
-      "produtoInteresse": "",
+      "statusAtendimento": "Cliente desistiu",
+      "produtoInteresse": "nao sobrou agenda para fazer",
       "dataVenda": "2026-12-08",
       "valorVenda": "580.00",
       "numeroPedido": "22525",
-      "statusPagamento": "Pendente",
+      "statusPagamento": "",
       "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
-      "compartilhado": true
+      "compartilhado": true,
+      "updatedAt": "2026-12-09T18:49:25.589Z"
     },
     {
       "id": "rmxeswbmmuxxf3k",
@@ -44453,5 +44454,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-09T18:48:30.332Z"
+  "updatedAt": "2026-12-09T18:49:25.589Z"
 }
