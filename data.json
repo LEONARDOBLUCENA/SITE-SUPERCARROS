@@ -44349,6 +44349,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxg464216ton9a",
+      "createdAt": "2026-12-09T12:38:09.673Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "gg",
+      "contatoCliente": "+55 84 8805-1722",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44385,5 +44401,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-09T12:37:50.986Z"
+  "updatedAt": "2026-12-09T12:38:11.921Z"
 }
