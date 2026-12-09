@@ -43551,11 +43551,12 @@
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "902.50",
-      "numeroPedido": "22443 e 22441",
+      "valorVenda": "285.00",
+      "numeroPedido": "22443 ",
       "statusPagamento": "Pago",
-      "observacao": "",
-      "vendedora": "bruna"
+      "observacao": " 22441 foi solicitado o estorno pelo cliente. ",
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-09T17:38:43.509Z"
     },
     {
       "id": "rmxdaamwh1u922f",
@@ -44434,5 +44435,5 @@
       "updatedAt": "2026-12-09T14:27:00.887Z"
     }
   ],
-  "updatedAt": "2026-12-09T14:27:00.887Z"
+  "updatedAt": "2026-12-09T17:38:43.509Z"
 }
