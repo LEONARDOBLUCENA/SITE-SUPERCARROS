@@ -43518,11 +43518,12 @@
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
+      "valorVenda": "513.00",
+      "numeroPedido": "22567",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-09T13:44:10.160Z"
     },
     {
       "id": "rmxc6krnat27l9w",
@@ -44433,5 +44434,5 @@
       "updatedAt": "2026-12-08T14:27:54.474Z"
     }
   ],
-  "updatedAt": "2026-12-09T13:43:11.143Z"
+  "updatedAt": "2026-12-09T13:44:10.160Z"
 }
