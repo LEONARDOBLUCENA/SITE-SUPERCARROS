@@ -45389,6 +45389,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhizi8pw4t2b3",
+      "createdAt": "2026-12-10T12:20:41.881Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "vanessa",
+      "contatoCliente": "+55 79 9858-5745",
+      "origem": "Outro",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "cancelamento doença",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45425,5 +45441,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T12:18:48.555Z"
+  "updatedAt": "2026-12-10T12:20:43.230Z"
 }
