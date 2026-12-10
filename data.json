@@ -45803,6 +45803,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhvosw0ptxu1j",
+      "createdAt": "2026-12-10T18:16:17.472Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "ferraz",
+      "contatoCliente": "+55 69 9344-5248",
+      "origem": "Voucher Cotas",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45839,5 +45855,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T18:15:44.919Z"
+  "updatedAt": "2026-12-10T18:16:18.933Z"
 }
