@@ -44661,6 +44661,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgsrc1t5rm7ed",
+      "createdAt": "2026-12-10T00:06:30.593Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "taylor",
+      "contatoCliente": "+55 33 9925-3863",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Outros",
+      "produtoInteresse": "videos",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44697,5 +44713,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:06:02.433Z"
+  "updatedAt": "2026-12-10T00:06:32.396Z"
 }
