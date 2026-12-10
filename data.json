@@ -44517,6 +44517,22 @@
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
       "compartilhado": true
+    },
+    {
+      "id": "rmxgsjn2mx0rh3b",
+      "createdAt": "2026-12-10T00:00:31.630Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "~Isague Barreto",
+      "contatoCliente": "+55 67 9147-4820",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44553,5 +44569,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-09T19:08:36.204Z"
+  "updatedAt": "2026-12-10T00:00:33.909Z"
 }
