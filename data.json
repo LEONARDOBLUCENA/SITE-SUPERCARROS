@@ -45244,6 +45244,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgtx48xwql3rt",
+      "createdAt": "2026-12-10T00:39:00.033Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "adriano",
+      "contatoCliente": "+55 15 97401-4905",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45280,5 +45296,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:38:44.020Z"
+  "updatedAt": "2026-12-10T00:39:01.962Z"
 }
