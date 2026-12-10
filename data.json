@@ -44968,6 +44968,24 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgtfry8jan7v3",
+      "createdAt": "2026-12-10T00:25:30.944Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "~Alessandro Scomparim",
+      "contatoCliente": "+55 11 98360-0429",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
+      "vendedora": "bruna",
+      "vendedoraFinalizou": "gisele",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -45004,5 +45022,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:21:31.322Z"
+  "updatedAt": "2026-12-10T00:25:32.707Z"
 }
