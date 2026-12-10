@@ -45754,6 +45754,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhugm4bq3zge9",
+      "createdAt": "2026-12-10T17:41:55.835Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "victor moura",
+      "contatoCliente": "+55 41 9862-9894",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45790,5 +45806,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T17:39:06.973Z"
+  "updatedAt": "2026-12-10T17:41:57.068Z"
 }
