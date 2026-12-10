@@ -45228,6 +45228,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgtwqjphoxy5f",
+      "createdAt": "2026-12-10T00:38:42.277Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "iza",
+      "contatoCliente": "+55 96 9120-1892",
+      "origem": "",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "220.00",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45264,5 +45280,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:38:19.698Z"
+  "updatedAt": "2026-12-10T00:38:44.020Z"
 }
