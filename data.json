@@ -45761,7 +45761,7 @@
       "dataAtendimento": "2026-12-10",
       "nomeCliente": "victor moura",
       "contatoCliente": "+55 41 9862-9894",
-      "origem": "WhatsApp",
+      "origem": "Prime Gourmet",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -45769,7 +45769,8 @@
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T17:45:41.331Z"
     }
   ],
   "siteVendas": [
@@ -45806,5 +45807,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T17:41:57.068Z"
+  "updatedAt": "2026-12-10T17:45:41.332Z"
 }
