@@ -44376,14 +44376,15 @@
       "nomeCliente": "cleyton",
       "contatoCliente": "+55 47 9911-2688",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Em negociação",
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T00:09:30.657Z"
     },
     {
       "id": "rmxg6hpanf1ewv2",
@@ -44761,5 +44762,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:08:55.252Z"
+  "updatedAt": "2026-12-10T00:09:30.657Z"
 }
