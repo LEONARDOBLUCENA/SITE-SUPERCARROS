@@ -45084,6 +45084,22 @@
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
       "compartilhado": true
+    },
+    {
+      "id": "rmxgtn76hbx8sve",
+      "createdAt": "2026-12-10T00:31:17.273Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "micaella",
+      "contatoCliente": "+598 94 020 024",
+      "origem": "",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "estrangeira",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45120,5 +45136,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:30:44.043Z"
+  "updatedAt": "2026-12-10T00:31:18.664Z"
 }
