@@ -44613,6 +44613,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgsoyvbgh2mb1",
+      "createdAt": "2026-12-10T00:04:40.199Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "bhianca",
+      "contatoCliente": "+55 51 8198-3253",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "orçamento 14 drives",
+      "dataVenda": "",
+      "valorVenda": "6650.00",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44649,5 +44665,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:03:21.428Z"
+  "updatedAt": "2026-12-10T00:04:41.852Z"
 }
