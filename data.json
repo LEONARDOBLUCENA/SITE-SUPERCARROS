@@ -45520,6 +45520,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhln5le3cg685",
+      "createdAt": "2026-12-10T13:35:04.466Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "Luana Athie",
+      "contatoCliente": "(62) 99414 0239",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Recuperação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45556,5 +45572,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T13:14:34.929Z"
+  "updatedAt": "2026-12-10T13:35:05.942Z"
 }
