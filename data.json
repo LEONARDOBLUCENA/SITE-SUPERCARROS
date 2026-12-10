@@ -45116,6 +45116,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgts34af6lyjm",
+      "createdAt": "2026-12-10T00:35:05.290Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "arnaldo",
+      "contatoCliente": "+55 55 9734-1343",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Outros",
+      "produtoInteresse": "master",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45152,5 +45168,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:34:06.986Z"
+  "updatedAt": "2026-12-10T00:35:07.012Z"
 }
