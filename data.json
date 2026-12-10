@@ -45405,6 +45405,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhjcvutzg5s42",
+      "createdAt": "2026-12-10T12:31:06.053Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "~Perfumaria e Beleza",
+      "contatoCliente": "+55 98 8604-1825",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45441,5 +45457,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T12:20:43.230Z"
+  "updatedAt": "2026-12-10T12:31:07.262Z"
 }
