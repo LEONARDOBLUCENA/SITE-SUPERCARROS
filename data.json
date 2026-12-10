@@ -45034,6 +45034,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgtj3bgsybbaj",
+      "createdAt": "2026-12-10T00:28:05.644Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "~Sacr@drone Férias",
+      "contatoCliente": "+55 71 9145-7362",
+      "origem": "",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45070,5 +45086,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:27:45.863Z"
+  "updatedAt": "2026-12-10T00:28:07.326Z"
 }
