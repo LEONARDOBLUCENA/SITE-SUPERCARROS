@@ -44549,6 +44549,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgslvh6gi3nq2",
+      "createdAt": "2026-12-10T00:02:15.834Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "davi",
+      "contatoCliente": "+55 33 8423-1421",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "gtr",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44585,5 +44601,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:01:21.034Z"
+  "updatedAt": "2026-12-10T00:02:17.227Z"
 }
