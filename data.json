@@ -45367,11 +45367,12 @@
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-09",
-      "valorVenda": "1000.00",
-      "numeroPedido": "22625",
+      "valorVenda": "1297.00",
+      "numeroPedido": "22625 e 22627",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T01:37:59.242Z"
     }
   ],
   "siteVendas": [
@@ -45408,5 +45409,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T01:26:11.236Z"
+  "updatedAt": "2026-12-10T01:37:59.242Z"
 }
