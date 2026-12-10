@@ -44478,14 +44478,15 @@
       "nomeCliente": "laura",
       "contatoCliente": "3799194-1103",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Pedido finalizado",
+      "statusAtendimento": "Cliente desistiu",
       "produtoInteresse": "",
       "dataVenda": "2026-12-09",
       "valorVenda": "440.00",
       "numeroPedido": "22603",
-      "statusPagamento": "Pago",
-      "observacao": "",
-      "vendedora": "gisele"
+      "statusPagamento": "Cancelado",
+      "observacao": "Cliente solicitou o estorno para trocar pelo combo master",
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T14:23:58.460Z"
     },
     {
       "id": "rmxghyopfxu56l8",
@@ -45636,5 +45637,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T14:22:59.770Z"
+  "updatedAt": "2026-12-10T14:23:58.460Z"
 }
