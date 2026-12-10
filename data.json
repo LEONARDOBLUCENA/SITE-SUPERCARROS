@@ -30603,14 +30603,15 @@
       "nomeCliente": "liz",
       "contatoCliente": "+55 27 99688-7591",
       "origem": "Cara de Mau",
-      "statusAtendimento": "Em negociação",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T16:27:04.292Z"
     },
     {
       "id": "rmw5sa4ln7lkov7",
@@ -45738,5 +45739,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T16:25:44.261Z"
+  "updatedAt": "2026-12-10T16:27:04.292Z"
 }
