@@ -44709,6 +44709,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgsueosomvjrs",
+      "createdAt": "2026-12-10T00:08:53.980Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "vini",
+      "contatoCliente": "+55 31 9336-5323",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44745,5 +44761,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:08:33.872Z"
+  "updatedAt": "2026-12-10T00:08:55.252Z"
 }
