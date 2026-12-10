@@ -40210,14 +40210,15 @@
       "nomeCliente": "fran",
       "contatoCliente": "+55 51 9736-3415",
       "origem": "",
-      "statusAtendimento": "Em negociação",
+      "statusAtendimento": "Dúvidas",
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T18:57:46.114Z"
     },
     {
       "id": "rmx2d2x875nau8b",
@@ -45905,5 +45906,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T18:49:28.598Z"
+  "updatedAt": "2026-12-10T18:57:46.114Z"
 }
