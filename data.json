@@ -45504,6 +45504,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhkwreonn37c9",
+      "createdAt": "2026-12-10T13:14:33.024Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "iara",
+      "contatoCliente": "+55 31 9320-4767",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45540,5 +45556,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T13:13:28.994Z"
+  "updatedAt": "2026-12-10T13:14:34.929Z"
 }
