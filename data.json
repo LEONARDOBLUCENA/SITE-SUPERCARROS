@@ -45260,6 +45260,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgtxrpazdgt7o",
+      "createdAt": "2026-12-10T00:39:30.430Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "cristian",
+      "contatoCliente": "+55 51 8506-1359",
+      "origem": "",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "está agendado e nao tem voucher",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45296,5 +45312,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:39:01.962Z"
+  "updatedAt": "2026-12-10T00:39:31.878Z"
 }
