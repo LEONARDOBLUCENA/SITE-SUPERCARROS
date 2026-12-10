@@ -32709,14 +32709,15 @@
       "nomeCliente": "Paulo",
       "contatoCliente": "+55 41 8421-9378",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Em negociação",
+      "statusAtendimento": "Dúvidas",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "1277.00",
+      "valorVenda": "",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T16:31:28.341Z"
     },
     {
       "id": "rmwdv70n0nbszdw",
@@ -45739,5 +45740,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T16:28:53.541Z"
+  "updatedAt": "2026-12-10T16:31:28.341Z"
 }
