@@ -44920,6 +44920,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgt91msa2cigp",
+      "createdAt": "2026-12-10T00:20:16.900Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "maria fernanda",
+      "contatoCliente": "+55 35 9200-6609",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44956,5 +44972,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:20:00.949Z"
+  "updatedAt": "2026-12-10T00:20:18.734Z"
 }
