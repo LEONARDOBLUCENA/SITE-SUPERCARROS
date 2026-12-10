@@ -44904,6 +44904,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgt8o4rd6dsyh",
+      "createdAt": "2026-12-10T00:19:59.403Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "kewin",
+      "contatoCliente": "+593 99 344 3448",
+      "origem": "",
+      "statusAtendimento": "Outros",
+      "produtoInteresse": "videos",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44940,5 +44956,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:19:39.112Z"
+  "updatedAt": "2026-12-10T00:20:00.949Z"
 }
