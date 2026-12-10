@@ -44775,6 +44775,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgt061vmtwi7n",
+      "createdAt": "2026-12-10T00:13:22.723Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "Fabiola",
+      "contatoCliente": "+55 88 9222-1957",
+      "origem": "",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "50 carros ",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44811,5 +44827,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:12:04.338Z"
+  "updatedAt": "2026-12-10T00:13:24.367Z"
 }
