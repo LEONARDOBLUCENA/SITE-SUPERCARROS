@@ -44533,6 +44533,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgsknpiz4yjfc",
+      "createdAt": "2026-12-10T00:01:19.110Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "ricardo godoy",
+      "contatoCliente": "+55 11 98108-0726",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44569,5 +44585,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:00:33.909Z"
+  "updatedAt": "2026-12-10T00:01:21.034Z"
 }
