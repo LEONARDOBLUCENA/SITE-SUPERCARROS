@@ -45722,6 +45722,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhtt1xsxpjkb8",
+      "createdAt": "2026-12-10T17:23:36.592Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "Lua",
+      "contatoCliente": "+55 84 8775-1999",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45758,5 +45774,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T17:19:36.485Z"
+  "updatedAt": "2026-12-10T17:23:38.751Z"
 }
