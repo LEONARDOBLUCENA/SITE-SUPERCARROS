@@ -45100,6 +45100,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgtqsuow1xec3",
+      "createdAt": "2026-12-10T00:34:05.328Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "gabriela matsunada - tiago moreira ",
+      "contatoCliente": "+55 61 8159-4567",
+      "origem": "",
+      "statusAtendimento": "Link enviado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-09",
+      "valorVenda": "1199.00",
+      "numeroPedido": "22529",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45136,5 +45152,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:31:18.664Z"
+  "updatedAt": "2026-12-10T00:34:06.986Z"
 }
