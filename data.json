@@ -45746,14 +45746,15 @@
       "nomeCliente": "leandro",
       "contatoCliente": "+55 16 98239-2740",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Link enviado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-10",
+      "valorVenda": "1170.00",
+      "numeroPedido": "22655",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T18:27:28.449Z"
     },
     {
       "id": "rmxhugm4bq3zge9",
@@ -45855,5 +45856,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T18:16:18.933Z"
+  "updatedAt": "2026-12-10T18:27:28.449Z"
 }
