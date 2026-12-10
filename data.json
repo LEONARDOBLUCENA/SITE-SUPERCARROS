@@ -39057,14 +39057,15 @@
       "nomeCliente": "Laura",
       "contatoCliente": "+55 37 9194-1103",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "valorVenda": "297.00",
+      "numeroPedido": "22645",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T15:41:16.723Z"
     },
     {
       "id": "rmwz843qmgpu93n",
@@ -45717,5 +45718,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T15:24:40.626Z"
+  "updatedAt": "2026-12-10T15:41:16.724Z"
 }
