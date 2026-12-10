@@ -45094,12 +45094,13 @@
       "origem": "",
       "statusAtendimento": "Em negociação",
       "produtoInteresse": "estrangeira",
-      "dataVenda": "",
-      "valorVenda": "",
+      "dataVenda": "2026-12-10",
+      "valorVenda": "137.00",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T12:44:09.955Z"
     },
     {
       "id": "rmxgtqsuow1xec3",
@@ -45473,5 +45474,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T12:32:23.971Z"
+  "updatedAt": "2026-12-10T12:44:09.956Z"
 }
