@@ -44758,6 +44758,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgsxpf8sy9zws",
+      "createdAt": "2026-12-10T00:11:27.860Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "wellington",
+      "contatoCliente": "+55 17 99766-3543",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44794,5 +44810,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:10:52.566Z"
+  "updatedAt": "2026-12-10T00:11:29.593Z"
 }
