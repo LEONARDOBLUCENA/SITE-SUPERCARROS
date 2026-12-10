@@ -45164,6 +45164,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgtultqmqsygf",
+      "createdAt": "2026-12-10T00:37:02.846Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "remmedi",
+      "contatoCliente": "+55 51 9934-6699",
+      "origem": "Outro",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "fecharvenda",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45200,5 +45216,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:36:19.215Z"
+  "updatedAt": "2026-12-10T00:37:04.850Z"
 }
