@@ -45689,15 +45689,16 @@
       "dataAtendimento": "2026-12-10",
       "nomeCliente": "~RONALDBRANDAO",
       "contatoCliente": "+55 21 99975-8475",
-      "origem": "Voucher Cotas",
+      "origem": "Outro",
       "statusAtendimento": "Dúvidas",
-      "produtoInteresse": "",
+      "produtoInteresse": "largo",
       "dataVenda": "",
       "valorVenda": "",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T15:58:39.619Z"
     }
   ],
   "siteVendas": [
@@ -45734,5 +45735,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T15:55:05.562Z"
+  "updatedAt": "2026-12-10T15:58:39.619Z"
 }
