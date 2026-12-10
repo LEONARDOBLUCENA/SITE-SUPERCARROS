@@ -44597,6 +44597,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgsn8vw03kaje",
+      "createdAt": "2026-12-10T00:03:19.868Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "apolllo",
+      "contatoCliente": "+1 (307) 424-2139",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44633,5 +44649,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:03:02.948Z"
+  "updatedAt": "2026-12-10T00:03:21.428Z"
 }
