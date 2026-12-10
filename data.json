@@ -45771,6 +45771,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-12-10T17:45:41.331Z"
+    },
+    {
+      "id": "rmxhunx1cn20mes",
+      "createdAt": "2026-12-10T17:47:36.576Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "amanda",
+      "contatoCliente": "+55 18 98144-4596",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "5.0",
+      "dataVenda": "",
+      "valorVenda": "600.00",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45807,5 +45823,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T17:45:41.332Z"
+  "updatedAt": "2026-12-10T17:47:38.349Z"
 }
