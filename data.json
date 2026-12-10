@@ -32692,7 +32692,7 @@
       "nomeCliente": "ligia",
       "contatoCliente": "+55 87 9608-4005",
       "origem": "Prime Gourmet",
-      "statusAtendimento": "Em negociação",
+      "statusAtendimento": "Dúvidas",
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "",
@@ -32700,7 +32700,7 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-11-12T19:56:14.648Z"
+      "updatedAt": "2026-12-10T16:28:53.541Z"
     },
     {
       "id": "rmwduxrrlysa8um",
@@ -45739,5 +45739,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T16:27:04.292Z"
+  "updatedAt": "2026-12-10T16:28:53.541Z"
 }
