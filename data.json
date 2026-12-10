@@ -44344,14 +44344,15 @@
       "nomeCliente": "~Franciele Cicillini",
       "contatoCliente": "+55 16 99638-1311",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Em negociação",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
+      "valorVenda": "1300.00",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T00:12:04.338Z"
     },
     {
       "id": "rmxg464216ton9a",
@@ -44810,5 +44811,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:11:29.593Z"
+  "updatedAt": "2026-12-10T00:12:04.338Z"
 }
