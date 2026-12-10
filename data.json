@@ -45665,6 +45665,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhpk2rlg36s2q",
+      "createdAt": "2026-12-10T15:24:39.297Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "vanessa",
+      "contatoCliente": "+55 34 9191-3611",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45701,5 +45717,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T15:16:11.223Z"
+  "updatedAt": "2026-12-10T15:24:40.626Z"
 }
