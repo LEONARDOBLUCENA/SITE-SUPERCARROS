@@ -39226,15 +39226,15 @@
       "nomeCliente": "~Luis Eduardo Provenzano",
       "contatoCliente": "+55 11 98326-3003",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Em negociação",
-      "produtoInteresse": "",
+      "statusAtendimento": "Sem retorno/perdido",
+      "produtoInteresse": "veio direto",
       "dataVenda": "2026-02-01",
       "valorVenda": "",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-01T18:06:39.654Z"
+      "updatedAt": "2026-12-10T16:21:26.009Z"
     },
     {
       "id": "rmwzg77xg2h8f8a",
@@ -45735,5 +45735,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T16:12:00.207Z"
+  "updatedAt": "2026-12-10T16:21:26.009Z"
 }
