@@ -32712,12 +32712,12 @@
       "statusAtendimento": "Dúvidas",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
+      "valorVenda": "1277.00",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-10T16:31:28.341Z"
+      "updatedAt": "2026-12-10T16:31:44.574Z"
     },
     {
       "id": "rmwdv70n0nbszdw",
@@ -45740,5 +45740,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T16:31:28.341Z"
+  "updatedAt": "2026-12-10T16:31:44.574Z"
 }
