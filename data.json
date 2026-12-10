@@ -45787,6 +45787,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhvo2s24uuaz2",
+      "createdAt": "2026-12-10T18:15:43.634Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "ruan",
+      "contatoCliente": "+55 21 97983-3739",
+      "origem": "Voucher Cotas",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45823,5 +45839,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T17:47:38.349Z"
+  "updatedAt": "2026-12-10T18:15:44.919Z"
 }
