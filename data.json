@@ -45002,6 +45002,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgti7rn52x1c3",
+      "createdAt": "2026-12-10T00:27:24.755Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "renan",
+      "contatoCliente": "+55 62 9236-3031",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-09",
+      "valorVenda": "327.00",
+      "numeroPedido": "22597",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45038,5 +45054,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:26:02.451Z"
+  "updatedAt": "2026-12-10T00:27:26.584Z"
 }
