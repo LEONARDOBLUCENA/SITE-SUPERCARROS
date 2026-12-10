@@ -36975,15 +36975,15 @@
       "nomeCliente": "elenice",
       "contatoCliente": "+55 21 97224-5589",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "Carona lambo + 1 ingresso",
       "dataVenda": "",
       "valorVenda": "689.00",
       "numeroPedido": "22649",
-      "statusPagamento": "Pendente",
+      "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-10T15:46:02.617Z"
+      "updatedAt": "2026-12-10T16:12:00.207Z"
     },
     {
       "id": "rmws19cxxd3b028",
@@ -45735,5 +45735,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T15:58:39.619Z"
+  "updatedAt": "2026-12-10T16:12:00.207Z"
 }
