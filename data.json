@@ -44581,6 +44581,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgsmulkkgwcxv",
+      "createdAt": "2026-12-10T00:03:01.352Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "chakir",
+      "contatoCliente": "+212 709-796396",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44617,5 +44633,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:02:39.836Z"
+  "updatedAt": "2026-12-10T00:03:02.948Z"
 }
