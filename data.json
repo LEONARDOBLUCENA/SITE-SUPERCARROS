@@ -45617,6 +45617,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxho9thhp42ivx",
+      "createdAt": "2026-12-10T14:48:41.093Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "~Natalí Ramirez Cassimiro",
+      "contatoCliente": "+55 15 99792-8070",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45653,5 +45669,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T14:48:26.949Z"
+  "updatedAt": "2026-12-10T14:48:42.210Z"
 }
