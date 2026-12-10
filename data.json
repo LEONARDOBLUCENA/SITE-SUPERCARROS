@@ -45472,6 +45472,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhktlwmv2casm",
+      "createdAt": "2026-12-10T13:12:05.926Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "~cleomar Braga",
+      "contatoCliente": "+55 54 9139-9221",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45508,5 +45524,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T13:10:09.451Z"
+  "updatedAt": "2026-12-10T13:12:07.473Z"
 }
