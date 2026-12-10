@@ -30554,13 +30554,14 @@
       "contatoCliente": "+55 34 9174-6209",
       "origem": "",
       "statusAtendimento": "Em negociação",
-      "produtoInteresse": "",
+      "produtoInteresse": "chamado novamente em 10/12",
       "dataVenda": "",
       "valorVenda": "",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T16:25:04.890Z"
     },
     {
       "id": "rmw5s5ny1e39bm7",
@@ -45736,5 +45737,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T16:23:42.192Z"
+  "updatedAt": "2026-12-10T16:25:04.890Z"
 }
