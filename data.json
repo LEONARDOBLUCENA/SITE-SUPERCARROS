@@ -40975,15 +40975,16 @@
       "dataAtendimento": "2026-12-01",
       "nomeCliente": "adalberto",
       "contatoCliente": "+55 63 8447-9744",
-      "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
-      "produtoInteresse": "",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "Nesse valor de 1004,,00 vai ter 1 drive de mustang + 2 caronas + 1 entrada cortesia 4 ingressos de visitação 2 fotos digitais  4 simuladores",
       "dataVenda": "",
-      "valorVenda": "",
+      "valorVenda": "1004.00",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T00:19:00.572Z"
     },
     {
       "id": "rmx504hrlt6n9uj",
@@ -44907,5 +44908,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:18:21.643Z"
+  "updatedAt": "2026-12-10T00:19:00.572Z"
 }
