@@ -45132,6 +45132,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgttbl86kw6tu",
+      "createdAt": "2026-12-10T00:36:02.924Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "~Adria Meyer",
+      "contatoCliente": "+55 48 8840-6812",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "influencer - 6k seguidores",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45168,5 +45184,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:35:07.012Z"
+  "updatedAt": "2026-12-10T00:36:04.852Z"
 }
