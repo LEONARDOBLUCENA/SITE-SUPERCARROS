@@ -45584,6 +45584,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhmegyzwqzmph",
+      "createdAt": "2026-12-10T13:56:18.923Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "~Laís Valdevite",
+      "contatoCliente": "+55 16 99242-7176",
+      "origem": "Voucher Cotas",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45620,5 +45636,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T13:54:08.469Z"
+  "updatedAt": "2026-12-10T13:56:20.386Z"
 }
