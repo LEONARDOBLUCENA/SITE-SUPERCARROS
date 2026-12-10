@@ -45780,14 +45780,15 @@
       "nomeCliente": "amanda",
       "contatoCliente": "+55 18 98144-4596",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Em negociação",
+      "statusAtendimento": "Outros",
       "produtoInteresse": "5.0",
       "dataVenda": "",
-      "valorVenda": "600.00",
+      "valorVenda": "",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T18:49:28.598Z"
     },
     {
       "id": "rmxhvo2s24uuaz2",
@@ -45904,5 +45905,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T18:37:30.600Z"
+  "updatedAt": "2026-12-10T18:49:28.598Z"
 }
