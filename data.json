@@ -34720,7 +34720,7 @@
       "id": "rmwmh1th0haqnfi",
       "createdAt": "2026-11-18T18:45:39.060Z",
       "dataAtendimento": "2026-11-18",
-      "nomeCliente": "Liana",
+      "nomeCliente": "Liane",
       "contatoCliente": "+55 21 96481-1341",
       "origem": "",
       "statusAtendimento": "Pedido finalizado",
@@ -34730,7 +34730,8 @@
       "numeroPedido": "21537",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T12:52:30.089Z"
     },
     {
       "id": "rmwmh4ikmukw8jo",
@@ -45474,5 +45475,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T12:44:09.956Z"
+  "updatedAt": "2026-12-10T12:52:30.089Z"
 }
