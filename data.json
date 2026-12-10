@@ -45536,6 +45536,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhltqr63lnwu0",
+      "createdAt": "2026-12-10T13:40:11.826Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "caroline",
+      "contatoCliente": "+55 54 9216-7669",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "senna",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45572,5 +45588,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T13:35:05.942Z"
+  "updatedAt": "2026-12-10T13:40:13.929Z"
 }
