@@ -45870,6 +45870,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhxtwdc5qxdgq",
+      "createdAt": "2026-12-10T19:16:14.496Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "simone",
+      "contatoCliente": "+55 19 98810-8486",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45906,5 +45922,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T18:57:46.114Z"
+  "updatedAt": "2026-12-10T19:16:16.234Z"
 }
