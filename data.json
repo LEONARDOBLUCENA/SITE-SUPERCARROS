@@ -44510,9 +44510,9 @@
       "dataAtendimento": "2026-12-09",
       "nomeCliente": "~Gabriel Caravieri",
       "contatoCliente": "+55 77 9904-6920",
-      "origem": "",
+      "origem": "WhatsApp",
       "statusAtendimento": "Pedido finalizado",
-      "produtoInteresse": "",
+      "produtoInteresse": "paypal ",
       "dataVenda": "2026-12-09",
       "valorVenda": "1050.00",
       "numeroPedido": "22621",
@@ -44520,7 +44520,8 @@
       "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
-      "compartilhado": true
+      "compartilhado": true,
+      "updatedAt": "2026-12-10T13:03:32.067Z"
     },
     {
       "id": "rmxgsjn2mx0rh3b",
@@ -45475,5 +45476,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T12:52:30.089Z"
+  "updatedAt": "2026-12-10T13:03:32.067Z"
 }
