@@ -45440,6 +45440,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhkmgbhp4k53a",
+      "createdAt": "2026-12-10T13:06:32.093Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "~Bruno Lima",
+      "contatoCliente": "+55 11 98825-6345",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45476,5 +45492,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T13:03:32.067Z"
+  "updatedAt": "2026-12-10T13:06:33.394Z"
 }
