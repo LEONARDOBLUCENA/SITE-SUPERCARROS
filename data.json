@@ -45095,15 +45095,15 @@
       "nomeCliente": "micaella",
       "contatoCliente": "+598 94 020 024",
       "origem": "",
-      "statusAtendimento": "Em negociação",
-      "produtoInteresse": "estrangeira",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "estrangeira - compra paypal",
       "dataVenda": "2026-12-10",
-      "valorVenda": "137.00",
+      "valorVenda": "236.00",
       "numeroPedido": "",
-      "statusPagamento": "",
+      "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-10T12:44:09.955Z"
+      "updatedAt": "2026-12-10T14:27:42.611Z"
     },
     {
       "id": "rmxgtqsuow1xec3",
@@ -45637,5 +45637,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T14:23:58.460Z"
+  "updatedAt": "2026-12-10T14:27:42.611Z"
 }
