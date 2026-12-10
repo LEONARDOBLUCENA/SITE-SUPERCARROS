@@ -44823,6 +44823,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgt4wkrlqnb93",
+      "createdAt": "2026-12-10T00:17:03.723Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "aline ",
+      "contatoCliente": "+55 21 97914-4955",
+      "origem": "",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "1470.00",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44859,5 +44875,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:16:37.390Z"
+  "updatedAt": "2026-12-10T00:17:05.341Z"
 }
