@@ -45820,6 +45820,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhw8otwmhkavl",
+      "createdAt": "2026-12-10T18:31:45.332Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "alane",
+      "contatoCliente": "+55 85 8897-3677",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45856,5 +45872,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T18:27:28.449Z"
+  "updatedAt": "2026-12-10T18:31:47.005Z"
 }
