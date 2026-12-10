@@ -45934,6 +45934,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxi0qbnvir6ooo",
+      "createdAt": "2026-12-10T20:37:26.539Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "~Fabiano Abreu",
+      "contatoCliente": "+55 73 9119-8156",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "agendamento",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45970,5 +45986,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T20:03:10.078Z"
+  "updatedAt": "2026-12-10T20:37:27.861Z"
 }
