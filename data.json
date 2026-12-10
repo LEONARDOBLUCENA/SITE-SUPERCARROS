@@ -45568,6 +45568,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxhmbngyq01dz4",
+      "createdAt": "2026-12-10T13:54:07.378Z",
+      "dataAtendimento": "2026-12-10",
+      "nomeCliente": "boni",
+      "contatoCliente": "+55 75 9934-6733",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -45604,5 +45620,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T13:49:23.717Z"
+  "updatedAt": "2026-12-10T13:54:08.469Z"
 }
