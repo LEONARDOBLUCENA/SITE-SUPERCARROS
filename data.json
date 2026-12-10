@@ -45746,7 +45746,7 @@
       "nomeCliente": "leandro",
       "contatoCliente": "+55 16 98239-2740",
       "origem": "WhatsApp",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-10",
       "valorVenda": "1170.00",
@@ -45754,7 +45754,7 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-10T18:27:28.449Z"
+      "updatedAt": "2026-12-10T18:37:30.600Z"
     },
     {
       "id": "rmxhugm4bq3zge9",
@@ -45904,5 +45904,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T18:32:33.112Z"
+  "updatedAt": "2026-12-10T18:37:30.600Z"
 }
