@@ -30487,14 +30487,15 @@
       "nomeCliente": "rubia",
       "contatoCliente": "+55 11 97423-5238",
       "origem": "",
-      "statusAtendimento": "Em negociação",
+      "statusAtendimento": "Dúvidas",
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-10T16:23:42.192Z"
     },
     {
       "id": "rmw5s2zket9m73y",
@@ -45735,5 +45736,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-10T16:21:26.009Z"
+  "updatedAt": "2026-12-10T16:23:42.192Z"
 }
