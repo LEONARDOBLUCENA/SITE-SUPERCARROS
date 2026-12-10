@@ -44677,6 +44677,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxgsrngyczrcdz",
+      "createdAt": "2026-12-10T00:06:45.394Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "rayane",
+      "contatoCliente": "+55 14 99801-3330",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -44713,5 +44729,5 @@
       "updatedAt": "2026-12-09T17:50:15.716Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:06:32.396Z"
+  "updatedAt": "2026-12-10T00:06:47.184Z"
 }
