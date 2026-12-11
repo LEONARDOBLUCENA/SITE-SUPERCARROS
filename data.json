@@ -46641,14 +46641,15 @@
       "nomeCliente": "duarte",
       "contatoCliente": "+55 71 9706-3422",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-11",
+      "valorVenda": "567.00",
+      "numeroPedido": "22699",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-11T20:59:31.152Z"
     },
     {
       "id": "rmxjfyomlykp6q7",
@@ -46733,5 +46734,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T20:44:46.746Z"
+  "updatedAt": "2026-12-11T20:59:31.152Z"
 }
