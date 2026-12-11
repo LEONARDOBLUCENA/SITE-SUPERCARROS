@@ -46071,14 +46071,15 @@
       "nomeCliente": "aline",
       "contatoCliente": "+55 21 98016-6037",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-11",
+      "valorVenda": "503.50",
+      "numeroPedido": "22675",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-11T16:23:07.211Z"
     },
     {
       "id": "rmxiyxpaq56ocrs",
@@ -46438,5 +46439,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T16:21:41.446Z"
+  "updatedAt": "2026-12-11T16:23:07.211Z"
 }
