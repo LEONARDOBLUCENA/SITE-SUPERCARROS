@@ -46046,6 +46046,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxiyvdmuusamu1",
+      "createdAt": "2026-12-11T12:33:09.318Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Rafael Mazzarino Costa",
+      "contatoCliente": "+55 19 99183-0114",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "dodge",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46082,5 +46098,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T12:32:27.866Z"
+  "updatedAt": "2026-12-11T12:33:11.363Z"
 }
