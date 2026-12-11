@@ -46222,6 +46222,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxj05pkt7sg8h0",
+      "createdAt": "2026-12-11T13:09:10.973Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "Anete",
+      "contatoCliente": "+55 11 99906-1471",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46258,5 +46274,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T13:06:04.782Z"
+  "updatedAt": "2026-12-11T13:09:12.307Z"
 }
