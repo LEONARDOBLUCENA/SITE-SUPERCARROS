@@ -46351,6 +46351,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxj6ocjkazhw1z",
+      "createdAt": "2026-12-11T16:11:38.240Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "sabrina",
+      "contatoCliente": "+55 47 9733-4652",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46387,5 +46403,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T15:42:45.363Z"
+  "updatedAt": "2026-12-11T16:11:39.802Z"
 }
