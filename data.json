@@ -45998,6 +45998,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxiycyu51c3u3k",
+      "createdAt": "2026-12-11T12:18:50.333Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Vê Fischer",
+      "contatoCliente": "+55 11 95333-5443",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46034,5 +46050,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T12:18:13.475Z"
+  "updatedAt": "2026-12-11T12:18:51.463Z"
 }
