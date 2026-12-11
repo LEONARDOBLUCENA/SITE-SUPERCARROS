@@ -46383,6 +46383,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxj6u80aohokdq",
+      "createdAt": "2026-12-11T16:16:12.298Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Raul Fukunaga",
+      "contatoCliente": "+55 11 95743-0180",
+      "origem": "Evento",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46419,5 +46435,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T16:15:47.033Z"
+  "updatedAt": "2026-12-11T16:16:13.581Z"
 }
