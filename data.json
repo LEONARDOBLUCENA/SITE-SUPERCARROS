@@ -46569,6 +46569,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxjea5aa8sagjm",
+      "createdAt": "2026-12-11T19:44:32.578Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Jão",
+      "contatoCliente": "+55 71 9617-8937",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46605,5 +46621,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T19:44:12.762Z"
+  "updatedAt": "2026-12-11T19:44:34.250Z"
 }
