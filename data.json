@@ -46206,6 +46206,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxj01owh8j0nvd",
+      "createdAt": "2026-12-11T13:06:03.473Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Érica Vasconcelos",
+      "contatoCliente": "+55 88 9966-0282",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46242,5 +46258,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T12:56:59.837Z"
+  "updatedAt": "2026-12-11T13:06:04.782Z"
 }
