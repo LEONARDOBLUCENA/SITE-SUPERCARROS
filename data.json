@@ -46638,7 +46638,7 @@
       "id": "rmxjfxnolv9zr64",
       "createdAt": "2026-12-11T20:30:49.125Z",
       "dataAtendimento": "2026-12-11",
-      "nomeCliente": "duarte",
+      "nomeCliente": "roque",
       "contatoCliente": "+55 71 9706-3422",
       "origem": "WhatsApp",
       "statusAtendimento": "Pedido finalizado",
@@ -46649,7 +46649,7 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-11T20:59:31.152Z"
+      "updatedAt": "2026-12-11T21:12:24.730Z"
     },
     {
       "id": "rmxjfyomlykp6q7",
@@ -46766,5 +46766,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T21:11:55.831Z"
+  "updatedAt": "2026-12-11T21:12:24.731Z"
 }
