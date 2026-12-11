@@ -46126,6 +46126,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxizk4w1wc9re0",
+      "createdAt": "2026-12-11T12:52:24.385Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "atlantis",
+      "contatoCliente": "+55 21 98864-5846",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46162,5 +46178,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T12:49:39.739Z"
+  "updatedAt": "2026-12-11T12:52:25.899Z"
 }
