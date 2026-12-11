@@ -46254,6 +46254,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxj0qhytn6m8nw",
+      "createdAt": "2026-12-11T13:25:20.885Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Maycon W.",
+      "contatoCliente": "+55 19 99191-7456",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46290,5 +46306,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T13:24:21.134Z"
+  "updatedAt": "2026-12-11T13:25:22.214Z"
 }
