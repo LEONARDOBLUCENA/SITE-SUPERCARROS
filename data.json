@@ -46585,6 +46585,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxjebgq2zpd56l",
+      "createdAt": "2026-12-11T19:45:34.058Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Marcio Lemos",
+      "contatoCliente": "+55 98 8411-1132",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46621,5 +46637,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T19:44:34.250Z"
+  "updatedAt": "2026-12-11T19:45:35.210Z"
 }
