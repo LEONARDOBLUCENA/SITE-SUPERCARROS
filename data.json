@@ -46334,6 +46334,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxj5bo3jdz22gn",
+      "createdAt": "2026-12-11T15:33:47.071Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Vinícius Louzada⬛⬜🟨",
+      "contatoCliente": " 96726",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46370,5 +46386,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T15:22:53.891Z"
+  "updatedAt": "2026-12-11T15:33:48.641Z"
 }
