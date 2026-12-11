@@ -46778,6 +46778,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxjkmj7zm2uhqa",
+      "createdAt": "2026-12-11T22:42:08.207Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "debora",
+      "contatoCliente": "+55 41 9712-8209",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46814,5 +46830,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T22:40:56.217Z"
+  "updatedAt": "2026-12-11T22:42:09.935Z"
 }
