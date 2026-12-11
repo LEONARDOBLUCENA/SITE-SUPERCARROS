@@ -45966,6 +45966,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxiy9qxe7y9v2h",
+      "createdAt": "2026-12-11T12:16:20.114Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Sheylla Criss",
+      "contatoCliente": "+55 12 99228-1391",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46002,5 +46018,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T12:14:00.748Z"
+  "updatedAt": "2026-12-11T12:16:21.476Z"
 }
