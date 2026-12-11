@@ -46201,12 +46201,13 @@
       "origem": "WhatsApp",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-11",
+      "valorVenda": "1770.00",
+      "numeroPedido": "22671",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-11T16:19:46.212Z"
     },
     {
       "id": "rmxj01owh8j0nvd",
@@ -46436,5 +46437,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T16:18:42.322Z"
+  "updatedAt": "2026-12-11T16:19:46.212Z"
 }
