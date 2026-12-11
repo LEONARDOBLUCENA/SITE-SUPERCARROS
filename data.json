@@ -46122,14 +46122,15 @@
       "nomeCliente": "Cristian",
       "contatoCliente": "+55 51 9564-2703",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
-      "produtoInteresse": "",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "chamar na terça 15/12",
       "dataVenda": "",
       "valorVenda": "",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-11T23:16:24.278Z"
     },
     {
       "id": "rmxizk4w1wc9re0",
@@ -46878,5 +46879,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T23:11:23.155Z"
+  "updatedAt": "2026-12-11T23:16:24.278Z"
 }
