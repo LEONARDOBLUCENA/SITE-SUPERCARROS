@@ -46445,15 +46445,15 @@
       "nomeCliente": "~Franco Morette",
       "contatoCliente": "+55 86 9934-4253",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Link enviado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-11",
+      "valorVenda": "137.00",
+      "numeroPedido": "22687",
+      "statusPagamento": "Pendente",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-11T17:18:39.884Z"
+      "updatedAt": "2026-12-11T19:10:43.064Z"
     },
     {
       "id": "rmxj9abip2w3kmh",
@@ -46588,5 +46588,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T19:04:57.447Z"
+  "updatedAt": "2026-12-11T19:10:43.064Z"
 }
