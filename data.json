@@ -46087,14 +46087,15 @@
       "nomeCliente": "fernanda",
       "contatoCliente": "+55 51 9266-7489",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-11",
+      "valorVenda": "434.00",
+      "numeroPedido": "22673",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-11T16:21:41.445Z"
     },
     {
       "id": "rmxize4s2s69u4r",
@@ -46437,5 +46438,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T16:20:51.536Z"
+  "updatedAt": "2026-12-11T16:21:41.446Z"
 }
