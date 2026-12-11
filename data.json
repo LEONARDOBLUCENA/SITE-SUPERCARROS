@@ -46443,7 +46443,7 @@
       "dataAtendimento": "2026-12-11",
       "nomeCliente": "~Franco Morette",
       "contatoCliente": "+55 86 9934-4253",
-      "origem": "",
+      "origem": "WhatsApp",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -46451,7 +46451,8 @@
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-11T17:18:39.884Z"
     }
   ],
   "siteVendas": [
@@ -46488,5 +46489,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T17:18:14.102Z"
+  "updatedAt": "2026-12-11T17:18:39.884Z"
 }
