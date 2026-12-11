@@ -46142,6 +46142,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxizml9d8yi0uq",
+      "createdAt": "2026-12-11T12:54:18.913Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Rafael Minchio",
+      "contatoCliente": "+55 17 98135-0117",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46178,5 +46194,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T12:52:25.899Z"
+  "updatedAt": "2026-12-11T12:54:20.343Z"
 }
