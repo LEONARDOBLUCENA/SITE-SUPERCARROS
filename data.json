@@ -45955,17 +45955,18 @@
       "id": "rmxiy6qgl4b3z7o",
       "createdAt": "2026-12-11T12:13:59.541Z",
       "dataAtendimento": "2026-12-10",
-      "nomeCliente": "Sem nome",
+      "nomeCliente": "islas",
       "contatoCliente": "+55 31 9860-0203",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Em negociação",
-      "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "980.00",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "paypal",
+      "dataVenda": "2026-12-11",
+      "valorVenda": "1049.85",
+      "numeroPedido": "22669",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-11T16:18:42.322Z"
     },
     {
       "id": "rmxiy9qxe7y9v2h",
@@ -46435,5 +46436,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T16:16:13.581Z"
+  "updatedAt": "2026-12-11T16:18:42.322Z"
 }
