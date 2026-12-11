@@ -46420,6 +46420,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxj8gv0zvra07s",
+      "createdAt": "2026-12-11T17:01:48.179Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Guilherme Marra",
+      "contatoCliente": "+55 61 8158-6258",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46456,5 +46472,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T16:36:39.242Z"
+  "updatedAt": "2026-12-11T17:01:49.834Z"
 }
