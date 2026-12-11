@@ -46436,6 +46436,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxj91ymd68jyay",
+      "createdAt": "2026-12-11T17:18:12.613Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Franco Morette",
+      "contatoCliente": "+55 86 9934-4253",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46472,5 +46488,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T17:01:49.834Z"
+  "updatedAt": "2026-12-11T17:18:14.102Z"
 }
