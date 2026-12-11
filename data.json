@@ -46485,6 +46485,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxjapdavxwhig2",
+      "createdAt": "2026-12-11T18:04:24.343Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "douglas",
+      "contatoCliente": "+55 51 9185-7115",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "sm",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46521,5 +46537,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T17:51:33.934Z"
+  "updatedAt": "2026-12-11T18:04:25.503Z"
 }
