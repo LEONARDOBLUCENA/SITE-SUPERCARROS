@@ -46553,6 +46553,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxje9ogzwgbx8z",
+      "createdAt": "2026-12-11T19:44:10.787Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~MAW Representações",
+      "contatoCliente": "+55 62 9141-5990",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46589,5 +46605,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T19:19:17.079Z"
+  "updatedAt": "2026-12-11T19:44:12.762Z"
 }
