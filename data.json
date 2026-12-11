@@ -45982,6 +45982,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxiyc5e8oe7thy",
+      "createdAt": "2026-12-11T12:18:12.176Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "leticia",
+      "contatoCliente": "+55 11 97023-8150",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "interlagos",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46018,5 +46034,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T12:16:21.476Z"
+  "updatedAt": "2026-12-11T12:18:13.475Z"
 }
