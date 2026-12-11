@@ -46502,6 +46502,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxjbmjmvsyf3lk",
+      "createdAt": "2026-12-11T18:30:12.199Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "ana leticia",
+      "contatoCliente": "+55 48 9920-9120",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46538,5 +46554,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T18:29:59.887Z"
+  "updatedAt": "2026-12-11T18:30:13.539Z"
 }
