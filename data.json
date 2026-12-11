@@ -46698,6 +46698,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxjhcbouz7s54i",
+      "createdAt": "2026-12-11T21:10:13.038Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Keven Joseph",
+      "contatoCliente": "+55 37 9822-7352",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46734,5 +46750,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T20:59:31.152Z"
+  "updatedAt": "2026-12-11T21:10:14.590Z"
 }
