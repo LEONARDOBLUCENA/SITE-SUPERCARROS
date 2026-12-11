@@ -46267,14 +46267,15 @@
       "nomeCliente": "~Maycon W.",
       "contatoCliente": "+55 19 99191-7456",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
-      "produtoInteresse": "",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "chamar no inicio de janeiro",
       "dataVenda": "",
       "valorVenda": "",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-11T19:14:43.334Z"
     },
     {
       "id": "rmxj3dbjwprpcl8",
@@ -46588,5 +46589,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T19:10:43.064Z"
+  "updatedAt": "2026-12-11T19:14:43.334Z"
 }
