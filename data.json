@@ -46315,15 +46315,15 @@
       "nomeCliente": "Joao",
       "contatoCliente": "+55 53 9932-5189",
       "origem": "VOLTA10",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-11",
+      "valorVenda": "570.00",
+      "numeroPedido": "22683",
+      "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-11T15:42:45.363Z"
+      "updatedAt": "2026-12-11T16:32:56.325Z"
     },
     {
       "id": "rmxj4xmuywmma8o",
@@ -46440,5 +46440,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T16:27:20.540Z"
+  "updatedAt": "2026-12-11T16:32:56.325Z"
 }
