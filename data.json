@@ -46746,6 +46746,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxji3k9h26wmyu",
+      "createdAt": "2026-12-11T21:31:23.861Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "Kauan Luiz De Andrade",
+      "contatoCliente": "+55 49 9161-7370",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46782,5 +46798,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T21:25:16.971Z"
+  "updatedAt": "2026-12-11T21:31:25.666Z"
 }
