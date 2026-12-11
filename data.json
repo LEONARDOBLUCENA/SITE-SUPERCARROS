@@ -46826,6 +46826,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxjlo402fc4eg4",
+      "createdAt": "2026-12-11T23:11:21.410Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Rodrigo Furuta Shishito",
+      "contatoCliente": "+55 19 98923-9572",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46862,5 +46878,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T23:09:59.628Z"
+  "updatedAt": "2026-12-11T23:11:23.155Z"
 }
