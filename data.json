@@ -46367,6 +46367,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxj6tn0ua9szx9",
+      "createdAt": "2026-12-11T16:15:45.102Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Juliano Piassi",
+      "contatoCliente": "+55 37 8853-1033",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46403,5 +46419,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T16:11:39.802Z"
+  "updatedAt": "2026-12-11T16:15:47.033Z"
 }
