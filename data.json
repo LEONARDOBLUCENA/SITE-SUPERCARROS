@@ -46518,6 +46518,24 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxjbodznqu93f8",
+      "createdAt": "2026-12-11T18:31:38.195Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "Márcia ",
+      "contatoCliente": "+55 37 9150-7094",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
+      "vendedora": "bruna",
+      "vendedoraFinalizou": "gisele",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -46554,5 +46572,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T18:30:13.539Z"
+  "updatedAt": "2026-12-11T18:31:40.080Z"
 }
