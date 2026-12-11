@@ -46536,6 +46536,22 @@
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
       "compartilhado": true
+    },
+    {
+      "id": "rmxjc7fpa9lqpwa",
+      "createdAt": "2026-12-11T18:46:26.878Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Jefferson Souto",
+      "contatoCliente": "+55 83 9168-5008",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46572,5 +46588,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T18:31:40.080Z"
+  "updatedAt": "2026-12-11T18:46:28.301Z"
 }
