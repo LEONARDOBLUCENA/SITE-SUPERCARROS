@@ -46843,6 +46843,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxjmqz75d651ho",
+      "createdAt": "2026-12-11T23:41:34.769Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "Deis",
+      "contatoCliente": "+55 64 9229-3072",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46879,5 +46895,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T23:16:24.278Z"
+  "updatedAt": "2026-12-11T23:41:36.340Z"
 }
