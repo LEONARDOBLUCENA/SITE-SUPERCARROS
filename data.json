@@ -46469,6 +46469,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxja8t6kp064ap",
+      "createdAt": "2026-12-11T17:51:31.772Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "Jeremias Dutra - Kerr",
+      "contatoCliente": "+55 48 9126-8157",
+      "origem": "Outro",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "video",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46505,5 +46521,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T17:24:47.300Z"
+  "updatedAt": "2026-12-11T17:51:33.934Z"
 }
