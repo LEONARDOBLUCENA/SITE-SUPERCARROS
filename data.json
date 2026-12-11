@@ -46730,6 +46730,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxjhvo4837ycr0",
+      "createdAt": "2026-12-11T21:25:15.608Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~MFG",
+      "contatoCliente": "+55 48 9170-9311",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46766,5 +46782,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T21:12:24.731Z"
+  "updatedAt": "2026-12-11T21:25:16.971Z"
 }
