@@ -45123,13 +45123,13 @@
       "origem": "",
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "2026-12-11",
+      "dataVenda": "2026-12-10",
       "valorVenda": "1199.00",
       "numeroPedido": "22529",
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-11T23:53:00.558Z"
+      "updatedAt": "2026-12-11T23:53:53.904Z"
     },
     {
       "id": "rmxgts34af6lyjm",
@@ -46897,5 +46897,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T23:53:00.558Z"
+  "updatedAt": "2026-12-11T23:53:53.904Z"
 }
