@@ -46318,6 +46318,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxj4xmuywmma8o",
+      "createdAt": "2026-12-11T15:22:52.282Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "Carolina",
+      "contatoCliente": "+55 11 98187-7010",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46354,5 +46370,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T15:05:11.364Z"
+  "updatedAt": "2026-12-11T15:22:53.891Z"
 }
