@@ -46665,6 +46665,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxjg0vf0qm7n64",
+      "createdAt": "2026-12-11T20:33:19.116Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "aagus",
+      "contatoCliente": "+595 981 347460",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46701,5 +46717,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T20:31:38.204Z"
+  "updatedAt": "2026-12-11T20:33:20.707Z"
 }
