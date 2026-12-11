@@ -46023,14 +46023,15 @@
       "nomeCliente": "~Kathellyn Rodrigues",
       "contatoCliente": "+55 21 99842-3141",
       "origem": "Prime Gourmet",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-11",
+      "valorVenda": "589.00",
+      "numeroPedido": "22681",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-11T16:27:20.540Z"
     },
     {
       "id": "rmxiyug1dhn69qf",
@@ -46439,5 +46440,5 @@
       "updatedAt": "2026-12-10T14:22:59.770Z"
     }
   ],
-  "updatedAt": "2026-12-11T16:23:07.211Z"
+  "updatedAt": "2026-12-11T16:27:20.540Z"
 }
