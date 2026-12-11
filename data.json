@@ -46819,14 +46819,15 @@
       "nomeCliente": "davi",
       "contatoCliente": "+55 31 9846-9498",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-11",
+      "valorVenda": "837.00",
+      "numeroPedido": "22701",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-11T23:47:05.629Z"
     },
     {
       "id": "rmxjlo402fc4eg4",
@@ -46895,5 +46896,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-11T23:41:36.340Z"
+  "updatedAt": "2026-12-11T23:47:05.629Z"
 }
