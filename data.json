@@ -47400,6 +47400,22 @@
       "vendedoraFinalizou": "gisele",
       "compartilhado": true,
       "updatedAt": "2026-12-12T23:04:38.192Z"
+    },
+    {
+      "id": "rmxl0yfc0pjbx6z",
+      "createdAt": "2026-12-12T23:07:03.072Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "fabricio",
+      "contatoCliente": "+55 45 9934-9428",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47436,5 +47452,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T23:04:38.192Z"
+  "updatedAt": "2026-12-12T23:07:05.178Z"
 }
