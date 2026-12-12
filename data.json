@@ -47041,6 +47041,22 @@
       "vendedoraFinalizou": "gisele",
       "compartilhado": true,
       "updatedAt": "2026-12-12T14:37:42.285Z"
+    },
+    {
+      "id": "rmxkis0rue1e8qm",
+      "createdAt": "2026-12-12T14:38:11.178Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "thaís",
+      "contatoCliente": "+55 55 9735-4987",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47077,5 +47093,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T14:37:42.285Z"
+  "updatedAt": "2026-12-12T14:38:12.399Z"
 }
