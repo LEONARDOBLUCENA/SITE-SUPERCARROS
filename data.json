@@ -47331,6 +47331,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxkuz8tufmal6k",
+      "createdAt": "2026-12-12T20:19:43.602Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "~Joseana Rodrigues",
+      "contatoCliente": "+55 85 9993-4881",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47367,5 +47383,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T19:52:47.383Z"
+  "updatedAt": "2026-12-12T20:19:45.453Z"
 }
