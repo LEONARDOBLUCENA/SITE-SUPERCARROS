@@ -46988,6 +46988,24 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxkg6fifbty4f6",
+      "createdAt": "2026-12-12T13:25:24.615Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "Cybelle",
+      "contatoCliente": "+55 98 8164-4656",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
+      "vendedora": "bruna",
+      "vendedoraFinalizou": "gisele",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -47024,5 +47042,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T13:24:26.540Z"
+  "updatedAt": "2026-12-12T13:25:25.877Z"
 }
