@@ -46940,6 +46940,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxkdpwwrmdcw6y",
+      "createdAt": "2026-12-12T12:16:34.779Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "~Sancler Novaes",
+      "contatoCliente": "+55 21 97607-2959",
+      "origem": "Outro",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "video",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46976,5 +46992,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T12:13:15.939Z"
+  "updatedAt": "2026-12-12T12:16:35.774Z"
 }
