@@ -47299,6 +47299,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxktppyv2rxol3",
+      "createdAt": "2026-12-12T19:44:19.639Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "~Jucielly Martins",
+      "contatoCliente": "+55 94 9287-6563",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47335,5 +47351,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T19:43:38.526Z"
+  "updatedAt": "2026-12-12T19:44:20.715Z"
 }
