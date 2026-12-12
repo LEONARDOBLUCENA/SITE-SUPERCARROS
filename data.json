@@ -47080,7 +47080,7 @@
       "dataAtendimento": "2026-12-12",
       "nomeCliente": "~Marco Leão",
       "contatoCliente": "+55 47 9921-2379",
-      "origem": "",
+      "origem": "Upgrade Site",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -47088,7 +47088,8 @@
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-12T18:05:12.355Z"
     }
   ],
   "siteVendas": [
@@ -47125,5 +47126,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T18:04:58.575Z"
+  "updatedAt": "2026-12-12T18:05:12.355Z"
 }
