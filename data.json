@@ -47315,6 +47315,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxku0koajhlleq",
+      "createdAt": "2026-12-12T19:52:45.994Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "katielen",
+      "contatoCliente": "+55 12 99603-7045",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47351,5 +47367,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T19:44:20.715Z"
+  "updatedAt": "2026-12-12T19:52:47.383Z"
 }
