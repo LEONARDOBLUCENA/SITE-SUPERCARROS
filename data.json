@@ -44425,10 +44425,11 @@
       "produtoInteresse": "",
       "dataVenda": "2026-12-09",
       "valorVenda": "1700.00",
-      "numeroPedido": "212613",
+      "numeroPedido": "22613",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-12T01:21:53.919Z"
     },
     {
       "id": "rmxghkf74iv6u44",
@@ -46895,5 +46896,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T01:14:42.645Z"
+  "updatedAt": "2026-12-12T01:21:53.920Z"
 }
