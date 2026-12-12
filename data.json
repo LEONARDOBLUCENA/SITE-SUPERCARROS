@@ -47030,17 +47030,17 @@
       "nomeCliente": "Bhianca - Zanatta e Lovatto Com Tintas LTDA",
       "contatoCliente": "+55 51 8198-3253",
       "origem": "Evento",
-      "statusAtendimento": "Pedido finalizado",
+      "statusAtendimento": "Link enviado",
       "produtoInteresse": "14 drives: Mustang 5. drive R$ 490,00  718 Rosa R$ 540,00 718 Prata R$ 540,00 Mustang V6 R$ 590,00 Mustang V6 R$ 590,00 Camaro Bordô R$ 590,00 M4 R$ 590,00 ",
       "dataVenda": "2026-12-12",
       "valorVenda": "6550.00",
       "numeroPedido": "paypal",
-      "statusPagamento": "Pago",
+      "statusPagamento": "Pendente",
       "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
       "compartilhado": true,
-      "updatedAt": "2026-12-12T14:37:26.361Z"
+      "updatedAt": "2026-12-12T14:37:42.285Z"
     }
   ],
   "siteVendas": [
@@ -47077,5 +47077,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T14:37:26.361Z"
+  "updatedAt": "2026-12-12T14:37:42.285Z"
 }
