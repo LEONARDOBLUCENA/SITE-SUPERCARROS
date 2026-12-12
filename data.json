@@ -47347,6 +47347,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxkv11qm3ugu1y",
+      "createdAt": "2026-12-12T20:21:07.726Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "~Iuri Sartor",
+      "contatoCliente": "+49 1525 7682583",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47383,5 +47399,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T20:19:45.453Z"
+  "updatedAt": "2026-12-12T20:21:11.744Z"
 }
