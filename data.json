@@ -47363,6 +47363,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxkv20fndugiuf",
+      "createdAt": "2026-12-12T20:21:52.691Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "~Juliana Biscassi",
+      "contatoCliente": "+55 19 99914-8054",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47399,5 +47415,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T20:21:11.744Z"
+  "updatedAt": "2026-12-12T20:21:54.090Z"
 }
