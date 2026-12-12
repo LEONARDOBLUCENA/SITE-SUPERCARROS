@@ -47212,12 +47212,13 @@
       "origem": "WhatsApp",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-12",
+      "valorVenda": "1200.00",
+      "numeroPedido": "22737",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-12T21:04:46.066Z"
     },
     {
       "id": "rmxksl3w9ghp3ns",
@@ -47415,5 +47416,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T20:21:54.090Z"
+  "updatedAt": "2026-12-12T21:04:46.067Z"
 }
