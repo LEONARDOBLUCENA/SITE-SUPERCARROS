@@ -47466,6 +47466,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxl17xfhgdtgco",
+      "createdAt": "2026-12-12T23:14:26.429Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "~Edenilde Bomfim ☺️",
+      "contatoCliente": "+55 73 8106-4087",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47502,5 +47518,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T23:14:04.411Z"
+  "updatedAt": "2026-12-12T23:14:28.018Z"
 }
