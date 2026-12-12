@@ -44415,24 +44415,6 @@
       "vendedora": "bruna"
     },
     {
-      "id": "rmxghecmu7d7657",
-      "createdAt": "2026-12-09T18:48:29.046Z",
-      "dataAtendimento": "2026-12-09",
-      "nomeCliente": "Gabriel",
-      "contatoCliente": "~Gabriel Caravieri",
-      "origem": "",
-      "statusAtendimento": "Link enviado",
-      "produtoInteresse": "",
-      "dataVenda": "2026-12-09",
-      "valorVenda": "1050.0",
-      "numeroPedido": "22621",
-      "statusPagamento": "Pendente",
-      "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
-      "vendedora": "bruna",
-      "vendedoraFinalizou": "gisele",
-      "compartilhado": true
-    },
-    {
       "id": "rmxghi9oj5687hr",
       "createdAt": "2026-12-09T18:51:31.843Z",
       "dataAtendimento": "2026-12-09",
@@ -46913,5 +46895,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T00:17:37.710Z"
+  "updatedAt": "2026-12-12T01:14:42.645Z"
 }
