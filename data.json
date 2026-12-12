@@ -45859,17 +45859,18 @@
       "id": "rmxhyrwqs3q8mmc",
       "createdAt": "2026-12-10T19:42:41.284Z",
       "dataAtendimento": "2026-12-10",
-      "nomeCliente": "Sem nome",
+      "nomeCliente": "danny",
       "contatoCliente": "+55 85 8694-9661",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-12",
+      "valorVenda": "396.00",
+      "numeroPedido": "22743",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-12T22:04:31.955Z"
     },
     {
       "id": "rmxhzhxwwv4zpuu",
@@ -47416,5 +47417,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T21:05:04.765Z"
+  "updatedAt": "2026-12-12T22:04:31.955Z"
 }
