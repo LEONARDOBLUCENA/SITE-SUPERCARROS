@@ -47416,6 +47416,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxl0yxpl44d6g2",
+      "createdAt": "2026-12-12T23:07:26.889Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "marcos roberto",
+      "contatoCliente": "+55 11 96422-8217",
+      "origem": "VOLTA10",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47452,5 +47468,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T23:07:05.178Z"
+  "updatedAt": "2026-12-12T23:07:28.403Z"
 }
