@@ -47073,6 +47073,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxkq5x1j2xfdbq",
+      "createdAt": "2026-12-12T18:04:56.839Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "~Marco Leão",
+      "contatoCliente": "+55 47 9921-2379",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47109,5 +47125,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T18:03:42.830Z"
+  "updatedAt": "2026-12-12T18:04:58.575Z"
 }
