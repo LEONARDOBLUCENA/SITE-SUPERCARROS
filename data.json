@@ -47210,7 +47210,7 @@
       "nomeCliente": "~Luanna Lago",
       "contatoCliente": "+55 98 9145-7933",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-12",
       "valorVenda": "1200.00",
@@ -47218,7 +47218,7 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-12T21:04:46.066Z"
+      "updatedAt": "2026-12-12T21:05:04.765Z"
     },
     {
       "id": "rmxksl3w9ghp3ns",
@@ -47416,5 +47416,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T21:04:46.067Z"
+  "updatedAt": "2026-12-12T21:05:04.765Z"
 }
