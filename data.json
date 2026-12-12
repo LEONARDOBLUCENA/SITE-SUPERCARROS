@@ -47388,17 +47388,18 @@
       "dataAtendimento": "2026-12-12",
       "nomeCliente": "@jeremy_elcrack - estrangeiro",
       "contatoCliente": "@jeremy_elcrack",
-      "origem": "",
-      "statusAtendimento": "Link enviado",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "paypal ",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "Pendente",
+      "dataVenda": "2026-12-12",
+      "valorVenda": "1076.00",
+      "numeroPedido": "#1608",
+      "statusPagamento": "Pago",
       "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
-      "compartilhado": true
+      "compartilhado": true,
+      "updatedAt": "2026-12-12T23:04:38.192Z"
     }
   ],
   "siteVendas": [
@@ -47435,5 +47436,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T22:17:28.597Z"
+  "updatedAt": "2026-12-12T23:04:38.192Z"
 }
