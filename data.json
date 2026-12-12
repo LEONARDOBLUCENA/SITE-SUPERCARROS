@@ -46972,6 +46972,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxkg55pktp0ujs",
+      "createdAt": "2026-12-12T13:24:25.256Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 73 9845-0317",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47008,5 +47024,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T13:21:29.699Z"
+  "updatedAt": "2026-12-12T13:24:26.540Z"
 }
