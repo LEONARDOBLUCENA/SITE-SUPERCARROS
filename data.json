@@ -47038,6 +47038,24 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxkiadypmz2cbc",
+      "createdAt": "2026-12-12T14:24:28.465Z",
+      "dataAtendimento": "2026-12-09",
+      "nomeCliente": "Bhianca - Zanatta e Lovatto Com Tintas LTDA",
+      "contatoCliente": "+55 51 8198-3253",
+      "origem": "Evento",
+      "statusAtendimento": "Link enviado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-12",
+      "valorVenda": "6550.00",
+      "numeroPedido": "paypal",
+      "statusPagamento": "Pago",
+      "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
+      "vendedora": "bruna",
+      "vendedoraFinalizou": "gisele",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -47074,5 +47092,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T13:58:43.989Z"
+  "updatedAt": "2026-12-12T14:24:29.589Z"
 }
