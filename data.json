@@ -47409,15 +47409,15 @@
       "nomeCliente": "fabricio",
       "contatoCliente": "+55 45 9934-9428",
       "origem": "WhatsApp",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-12",
-      "valorVenda": "285.00",
+      "valorVenda": "285.50",
       "numeroPedido": "22747",
-      "statusPagamento": "Pendente",
+      "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-12T23:13:41.302Z"
+      "updatedAt": "2026-12-12T23:16:52.804Z"
     },
     {
       "id": "rmxl0yxpl44d6g2",
@@ -47518,5 +47518,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T23:14:28.018Z"
+  "updatedAt": "2026-12-12T23:16:52.804Z"
 }
