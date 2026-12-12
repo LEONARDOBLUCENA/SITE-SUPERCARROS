@@ -47482,6 +47482,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxl1df0szlzhoh",
+      "createdAt": "2026-12-12T23:18:42.508Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "~Thainá Fratane",
+      "contatoCliente": "+55 21 98276-1071",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47518,5 +47534,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T23:16:52.804Z"
+  "updatedAt": "2026-12-12T23:18:44.088Z"
 }
