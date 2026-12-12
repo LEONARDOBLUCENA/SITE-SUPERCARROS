@@ -46861,6 +46861,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxjo1atax32s7b",
+      "createdAt": "2026-12-12T00:17:35.998Z",
+      "dataAtendimento": "2026-12-11",
+      "nomeCliente": "~Gabriela Uruçu",
+      "contatoCliente": "+55 63 9238-2181",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46897,5 +46913,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T00:03:45.816Z"
+  "updatedAt": "2026-12-12T00:17:37.710Z"
 }
