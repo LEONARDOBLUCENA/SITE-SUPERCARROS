@@ -46908,6 +46908,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxkdim9rx5ppmq",
+      "createdAt": "2026-12-12T12:10:54.399Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 14 99688-8591",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -46944,5 +46960,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T12:10:04.588Z"
+  "updatedAt": "2026-12-12T12:10:55.669Z"
 }
