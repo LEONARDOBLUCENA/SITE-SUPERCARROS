@@ -47022,6 +47022,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxkhd8z9tsbvcf",
+      "createdAt": "2026-12-12T13:58:42.357Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "Abraão",
+      "contatoCliente": "+55 11 97759-3186",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-12",
+      "valorVenda": "190.00",
+      "numeroPedido": "22717",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47058,5 +47074,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T13:45:37.691Z"
+  "updatedAt": "2026-12-12T13:58:43.989Z"
 }
