@@ -47381,6 +47381,24 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxkz6n3usycnry",
+      "createdAt": "2026-12-12T22:17:27.162Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "@jeremy_elcrack - estrangeiro",
+      "contatoCliente": "@jeremy_elcrack",
+      "origem": "",
+      "statusAtendimento": "Link enviado",
+      "produtoInteresse": "paypal ",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "Pendente",
+      "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
+      "vendedora": "bruna",
+      "vendedoraFinalizou": "gisele",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -47417,5 +47435,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T22:04:31.955Z"
+  "updatedAt": "2026-12-12T22:17:28.597Z"
 }
