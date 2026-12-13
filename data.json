@@ -47604,14 +47604,15 @@
       "nomeCliente": "Lúcio",
       "contatoCliente": "+55 83 9140-5959",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
-      "produtoInteresse": "",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "video",
       "dataVenda": "",
       "valorVenda": "",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-13T14:05:02.699Z"
     },
     {
       "id": "rmxlx0m37shwevu",
@@ -47664,5 +47665,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T14:04:34.626Z"
+  "updatedAt": "2026-12-13T14:05:02.699Z"
 }
