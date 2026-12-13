@@ -47741,6 +47741,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm30jysrq0fi6",
+      "createdAt": "2026-12-13T16:52:27.796Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "~Ademar Neto",
+      "contatoCliente": "+55 83 8140-2699",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47777,5 +47793,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T16:52:05.771Z"
+  "updatedAt": "2026-12-13T16:52:29.338Z"
 }
