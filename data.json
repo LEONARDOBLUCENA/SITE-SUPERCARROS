@@ -47902,6 +47902,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm7j8ud27l0j2",
+      "createdAt": "2026-12-13T18:58:58.309Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "danubia",
+      "contatoCliente": "+55 33 9985-1133",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47938,5 +47954,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T18:48:44.273Z"
+  "updatedAt": "2026-12-13T18:58:59.593Z"
 }
