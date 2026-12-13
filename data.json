@@ -45492,14 +45492,15 @@
       "nomeCliente": "iara",
       "contatoCliente": "+55 31 9320-4767",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-13",
+      "valorVenda": "236.00",
+      "numeroPedido": "22647",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-13T19:16:48.920Z"
     },
     {
       "id": "rmxhln5le3cg685",
@@ -47971,5 +47972,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T19:15:04.909Z"
+  "updatedAt": "2026-12-13T19:16:48.920Z"
 }
