@@ -47661,6 +47661,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm2y6h29q7w6h",
+      "createdAt": "2026-12-13T16:50:36.998Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "~Yuri Moura",
+      "contatoCliente": "+55 86 9917-3534",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47697,5 +47713,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T16:50:20.923Z"
+  "updatedAt": "2026-12-13T16:50:38.183Z"
 }
