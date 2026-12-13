@@ -47918,6 +47918,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm7zew7ubr8h0",
+      "createdAt": "2026-12-13T19:11:32.647Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "lilian",
+      "contatoCliente": "+55 64 9901-1986",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47954,5 +47970,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T18:58:59.593Z"
+  "updatedAt": "2026-12-13T19:11:34.982Z"
 }
