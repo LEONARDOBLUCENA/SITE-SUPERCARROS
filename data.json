@@ -47806,6 +47806,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm5rd3zjwly24",
+      "createdAt": "2026-12-13T18:09:17.855Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "~André Gostinski",
+      "contatoCliente": "+55 54 9923-1058",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47842,5 +47858,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T17:12:31.002Z"
+  "updatedAt": "2026-12-13T18:09:19.274Z"
 }
