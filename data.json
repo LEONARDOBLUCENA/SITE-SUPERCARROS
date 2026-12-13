@@ -47870,6 +47870,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm6tylarz6581",
+      "createdAt": "2026-12-13T18:39:18.622Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "~Gabriel Sousa",
+      "contatoCliente": "+55 11 93398-4476",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47906,5 +47922,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T18:38:32.699Z"
+  "updatedAt": "2026-12-13T18:39:19.793Z"
 }
