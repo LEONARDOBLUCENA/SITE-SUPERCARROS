@@ -47878,14 +47878,15 @@
       "nomeCliente": "~Gabriel Sousa",
       "contatoCliente": "+55 11 93398-4476",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-13",
+      "valorVenda": "270.00",
+      "numeroPedido": "22787",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-13T19:15:04.909Z"
     },
     {
       "id": "rmxm761zlwk7dky",
@@ -47970,5 +47971,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T19:11:34.982Z"
+  "updatedAt": "2026-12-13T19:15:04.909Z"
 }
