@@ -47985,6 +47985,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm9suzqgi1o56",
+      "createdAt": "2026-12-13T20:02:26.150Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "Adriano Kiel",
+      "contatoCliente": "(11) 95164 8197",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48021,5 +48037,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T19:59:53.565Z"
+  "updatedAt": "2026-12-13T20:02:27.889Z"
 }
