@@ -47645,6 +47645,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm2xsgtfr0avw",
+      "createdAt": "2026-12-13T16:50:18.845Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "lolo",
+      "contatoCliente": "+598 97 823 123",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47681,5 +47697,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T16:45:53.751Z"
+  "updatedAt": "2026-12-13T16:50:20.923Z"
 }
