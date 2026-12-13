@@ -47944,15 +47944,15 @@
       "nomeCliente": "venancio",
       "contatoCliente": "+55 87 8127-1835",
       "origem": "WhatsApp",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "20026-12-13",
-      "valorVenda": "170.00",
-      "numeroPedido": "22789",
-      "statusPagamento": "Pendente",
+      "valorVenda": "290.00",
+      "numeroPedido": "22791",
+      "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-13T19:33:45.768Z"
+      "updatedAt": "2026-12-13T19:59:53.565Z"
     },
     {
       "id": "rmxm8xy0vrgyfuy",
@@ -48021,5 +48021,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T19:38:38.264Z"
+  "updatedAt": "2026-12-13T19:59:53.565Z"
 }
