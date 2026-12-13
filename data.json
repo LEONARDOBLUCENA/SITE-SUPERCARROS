@@ -47547,6 +47547,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxlug5xatjcbtu",
+      "createdAt": "2026-12-13T12:52:39.550Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "Volpe",
+      "contatoCliente": "+55 11 96927-0372",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47583,5 +47599,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-13T02:43:10.330Z"
+  "updatedAt": "2026-12-13T12:52:41.375Z"
 }
