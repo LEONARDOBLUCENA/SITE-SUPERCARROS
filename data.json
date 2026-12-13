@@ -47789,6 +47789,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm3jlsprfvyf6",
+      "createdAt": "2026-12-13T17:07:16.633Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "Maicon",
+      "contatoCliente": "+55 61 9200-5262",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47825,5 +47841,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T17:06:57.755Z"
+  "updatedAt": "2026-12-13T17:07:17.849Z"
 }
