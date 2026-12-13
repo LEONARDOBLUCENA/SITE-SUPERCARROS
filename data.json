@@ -47854,6 +47854,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm6sy4zrw1xhf",
+      "createdAt": "2026-12-13T18:38:31.379Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "~Robert Farrell",
+      "contatoCliente": "+44 7894 523826",
+      "origem": "Outro",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47890,5 +47906,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T18:38:06.283Z"
+  "updatedAt": "2026-12-13T18:38:32.699Z"
 }
