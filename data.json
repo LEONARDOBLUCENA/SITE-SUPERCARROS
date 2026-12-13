@@ -44618,7 +44618,7 @@
       "dataAtendimento": "2026-12-09",
       "nomeCliente": "Maria clara",
       "contatoCliente": "+55 31 9786-9026",
-      "origem": "WhatsApp",
+      "origem": "Prime Gourmet",
       "statusAtendimento": "Dúvidas",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -44626,7 +44626,8 @@
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-13T02:41:18.241Z"
     },
     {
       "id": "rmxgsqpecc3cvof",
@@ -47550,5 +47551,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-13T02:40:07.184Z"
+  "updatedAt": "2026-12-13T02:41:18.241Z"
 }
