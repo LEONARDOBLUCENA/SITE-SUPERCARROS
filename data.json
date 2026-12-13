@@ -47969,6 +47969,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm8y87mcbsljy",
+      "createdAt": "2026-12-13T19:38:36.946Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "aline",
+      "contatoCliente": "+55 48 8428-6410",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48005,5 +48021,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T19:38:25.061Z"
+  "updatedAt": "2026-12-13T19:38:38.264Z"
 }
