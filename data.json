@@ -40903,17 +40903,18 @@
       "id": "rmx502cczgso5f8",
       "createdAt": "2026-12-01T17:57:47.411Z",
       "dataAtendimento": "2026-12-01",
-      "nomeCliente": "Sem nome",
+      "nomeCliente": "Simone",
       "contatoCliente": "+55 73 9966-9751",
-      "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Link enviado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-13",
+      "valorVenda": "739.00",
+      "numeroPedido": "22773",
+      "statusPagamento": "Pendente",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-13T13:53:33.383Z"
     },
     {
       "id": "rmx502ov7vfver9",
@@ -47615,5 +47616,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T13:25:43.386Z"
+  "updatedAt": "2026-12-13T13:53:33.383Z"
 }
