@@ -47650,17 +47650,18 @@
       "id": "rmxm2xsgtfr0avw",
       "createdAt": "2026-12-13T16:50:18.845Z",
       "dataAtendimento": "2026-12-13",
-      "nomeCliente": "lolo",
+      "nomeCliente": "RODRIGO MUÑOZ",
       "contatoCliente": "+598 97 823 123",
-      "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
-      "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "paypal",
+      "dataVenda": "2026-12-13",
+      "valorVenda": "727.00",
       "numeroPedido": "",
-      "statusPagamento": "",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-13T17:12:31.002Z"
     },
     {
       "id": "rmxm2y6h29q7w6h",
@@ -47841,5 +47842,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T17:07:17.849Z"
+  "updatedAt": "2026-12-13T17:12:31.002Z"
 }
