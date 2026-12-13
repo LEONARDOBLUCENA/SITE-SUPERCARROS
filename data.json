@@ -48001,6 +48001,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm9th0jumih0f",
+      "createdAt": "2026-12-13T20:02:54.691Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "Anilson Neto",
+      "contatoCliente": "(94) 99132 5937",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48037,5 +48053,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T20:02:27.889Z"
+  "updatedAt": "2026-12-13T20:02:55.717Z"
 }
