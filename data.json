@@ -47757,6 +47757,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm33i3wkiu8nn",
+      "createdAt": "2026-12-13T16:54:45.356Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "~Rafaella Zancaner Passoni",
+      "contatoCliente": "+55 17 99757-8686",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47793,5 +47809,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T16:52:29.338Z"
+  "updatedAt": "2026-12-13T16:54:46.626Z"
 }
