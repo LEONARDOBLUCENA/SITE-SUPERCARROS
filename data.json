@@ -47838,6 +47838,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm6sdvdu5p8qp",
+      "createdAt": "2026-12-13T18:38:05.113Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "sumaia",
+      "contatoCliente": "+55 63 9305-8999",
+      "origem": "Outro",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "video",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47874,5 +47890,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T18:25:31.668Z"
+  "updatedAt": "2026-12-13T18:38:06.283Z"
 }
