@@ -47531,6 +47531,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxl8oc7mm4bl4e",
+      "createdAt": "2026-12-13T02:43:09.394Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "~Luan Junior ⚓️",
+      "contatoCliente": "+55 45 9997-3581",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47567,5 +47583,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-13T02:42:34.093Z"
+  "updatedAt": "2026-12-13T02:43:10.330Z"
 }
