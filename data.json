@@ -47822,6 +47822,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm6c77rsf8vui",
+      "createdAt": "2026-12-13T18:25:29.991Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "ricardo augusto",
+      "contatoCliente": "+55 12 98879-1272",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-13",
+      "valorVenda": "1110.00",
+      "numeroPedido": "22779",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47858,5 +47874,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T18:09:19.274Z"
+  "updatedAt": "2026-12-13T18:25:31.668Z"
 }
