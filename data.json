@@ -47936,6 +47936,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxm8hwm4s1pdfo",
+      "createdAt": "2026-12-13T19:25:55.420Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "venancio",
+      "contatoCliente": "+55 87 8127-1835",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47972,5 +47988,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-13T19:16:48.920Z"
+  "updatedAt": "2026-12-13T19:25:56.995Z"
 }
