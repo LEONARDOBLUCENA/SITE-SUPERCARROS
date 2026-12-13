@@ -47498,6 +47498,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxl8kewliyb01a",
+      "createdAt": "2026-12-13T02:40:06.261Z",
+      "dataAtendimento": "2026-12-12",
+      "nomeCliente": "~Familiar Maior Prioridade",
+      "contatoCliente": "+55 11 91090-1295",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -47534,5 +47550,5 @@
       "updatedAt": "2026-12-11T19:04:57.447Z"
     }
   ],
-  "updatedAt": "2026-12-12T23:18:44.088Z"
+  "updatedAt": "2026-12-13T02:40:07.184Z"
 }
