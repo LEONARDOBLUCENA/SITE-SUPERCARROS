@@ -48387,6 +48387,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxnnxmu0eeu0ak",
+      "createdAt": "2026-12-14T19:25:49.656Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "MarcoOliveira",
+      "contatoCliente": "+55 11 99394-9617 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48423,5 +48439,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-14T19:24:34.359Z"
+  "updatedAt": "2026-12-14T19:25:52.782Z"
 }
