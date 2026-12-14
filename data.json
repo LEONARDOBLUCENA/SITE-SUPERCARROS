@@ -48210,6 +48210,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxnbsyhsc7l1am",
+      "createdAt": "2026-12-14T13:46:16.096Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Vitor Dos Santos De Almeida",
+      "contatoCliente": "+55 51 99252-8730",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48246,5 +48262,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-14T12:46:19.912Z"
+  "updatedAt": "2026-12-14T13:46:17.852Z"
 }
