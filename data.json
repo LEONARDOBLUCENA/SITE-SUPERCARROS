@@ -48371,6 +48371,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxnnvzojq4rd84",
+      "createdAt": "2026-12-14T19:24:32.995Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Jefs Costa",
+      "contatoCliente": "+55 19 98769-7035 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48407,5 +48423,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-14T19:24:07.573Z"
+  "updatedAt": "2026-12-14T19:24:34.359Z"
 }
