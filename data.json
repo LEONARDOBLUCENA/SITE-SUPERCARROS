@@ -48451,6 +48451,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxnnzncfcpk1xp",
+      "createdAt": "2026-12-14T19:27:23.631Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 44 9961-1981",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48487,5 +48503,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-14T19:27:07.863Z"
+  "updatedAt": "2026-12-14T19:27:25.523Z"
 }
