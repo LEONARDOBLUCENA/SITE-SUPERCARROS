@@ -48097,6 +48097,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxmn0sxn9yijfy",
+      "createdAt": "2026-12-14T02:12:31.739Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "isa",
+      "contatoCliente": "+55 11 98815-7711",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48133,5 +48149,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-14T02:11:26.301Z"
+  "updatedAt": "2026-12-14T02:12:33.403Z"
 }
