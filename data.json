@@ -48259,6 +48259,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxnnsrzld3wg1k",
+      "createdAt": "2026-12-14T19:22:03.057Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Polito",
+      "contatoCliente": "+55 19 99828-2292 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48295,5 +48311,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-14T19:06:24.975Z"
+  "updatedAt": "2026-12-14T19:22:05.022Z"
 }
