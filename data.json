@@ -40548,14 +40548,15 @@
       "nomeCliente": "Duda",
       "contatoCliente": "+55 47 9784-6393 ",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-09",
+      "valorVenda": "440.00",
+      "numeroPedido": "22609",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-14T18:49:39.639Z"
     },
     {
       "id": "rmx3nc3smnjolt9",
@@ -48294,5 +48295,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-14T18:37:20.934Z"
+  "updatedAt": "2026-12-14T18:49:39.640Z"
 }
