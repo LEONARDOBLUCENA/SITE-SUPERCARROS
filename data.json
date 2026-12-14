@@ -33979,14 +33979,15 @@
       "nomeCliente": "ALISSON SOARES",
       "contatoCliente": "+55 83 9927-8358 ",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-14",
+      "valorVenda": "617.50",
+      "numeroPedido": "22807",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-14T12:46:19.912Z"
     },
     {
       "id": "rmwjqzul6mgfefs",
@@ -48245,5 +48246,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-14T12:44:37.886Z"
+  "updatedAt": "2026-12-14T12:46:19.912Z"
 }
