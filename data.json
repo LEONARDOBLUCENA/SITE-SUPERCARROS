@@ -48307,6 +48307,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxnntss2m023hm",
+      "createdAt": "2026-12-14T19:22:50.738Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Roger Jesus",
+      "contatoCliente": "+55 24 98871-7090 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48343,5 +48359,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-14T19:22:36.379Z"
+  "updatedAt": "2026-12-14T19:22:52.532Z"
 }
