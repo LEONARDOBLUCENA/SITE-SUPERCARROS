@@ -48113,6 +48113,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxmnd4r0jpa77d",
+      "createdAt": "2026-12-14T02:22:06.924Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "~Théo Corvello Soares",
+      "contatoCliente": "+55 53 9165-5688",
+      "origem": "VOLTA10",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48149,5 +48165,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-14T02:12:33.403Z"
+  "updatedAt": "2026-12-14T02:22:07.966Z"
 }
