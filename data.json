@@ -48339,6 +48339,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxnnut1sqn7f2l",
+      "createdAt": "2026-12-14T19:23:37.744Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Leonardo Floering",
+      "contatoCliente": "+55 82 8233-5043 ",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48375,5 +48391,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-14T19:23:16.882Z"
+  "updatedAt": "2026-12-14T19:23:39.785Z"
 }
