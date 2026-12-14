@@ -48081,6 +48081,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxmmzdonph60g9",
+      "createdAt": "2026-12-14T02:11:25.319Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "~MAGNO GUERRA👨🏽‍🍳🍽️🍷",
+      "contatoCliente": "+55 21 98112-6467",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48117,5 +48133,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-14T02:09:04.231Z"
+  "updatedAt": "2026-12-14T02:11:26.301Z"
 }
