@@ -48483,6 +48483,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxno1udtmt2lca",
+      "createdAt": "2026-12-14T19:29:06.065Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Dr. Diego López Giménez",
+      "contatoCliente": "+595 982 184304 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48519,5 +48535,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-14T19:28:45.736Z"
+  "updatedAt": "2026-12-14T19:29:09.733Z"
 }
