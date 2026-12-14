@@ -48033,6 +48033,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxmmuz6lbaq4sj",
+      "createdAt": "2026-12-14T02:07:59.901Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "iury",
+      "contatoCliente": "+55 98 9190-6680",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-13",
+      "valorVenda": "297.00",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48069,5 +48085,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-14T02:06:35.981Z"
+  "updatedAt": "2026-12-14T02:08:01.141Z"
 }
