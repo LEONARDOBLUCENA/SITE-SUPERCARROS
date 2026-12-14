@@ -48291,6 +48291,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxnntfzdc5lt6p",
+      "createdAt": "2026-12-14T19:22:34.153Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Sabroso Burger",
+      "contatoCliente": "+55 51 9127-7254 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48327,5 +48343,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-14T19:22:22.760Z"
+  "updatedAt": "2026-12-14T19:22:36.379Z"
 }
