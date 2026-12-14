@@ -48177,6 +48177,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxn9jdlw2tx8me",
+      "createdAt": "2026-12-14T12:42:49.892Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Isabella Melo",
+      "contatoCliente": "+55 81 9654-2947 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "297.00",
+      "numeroPedido": "22805",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48213,5 +48229,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-14T02:28:41.094Z"
+  "updatedAt": "2026-12-14T12:42:51.625Z"
 }
