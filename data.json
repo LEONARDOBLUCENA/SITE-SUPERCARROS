@@ -48129,6 +48129,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxmniqmf7rc9tg",
+      "createdAt": "2026-12-14T02:26:28.551Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "~Marize Portes Amaral",
+      "contatoCliente": "+55 31 8359-7993",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48165,5 +48181,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-14T02:22:07.966Z"
+  "updatedAt": "2026-12-14T02:26:30.104Z"
 }
