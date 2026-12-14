@@ -48515,6 +48515,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxnqg2ja7kc68s",
+      "createdAt": "2026-12-14T20:36:09.046Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": " Wagner Servino",
+      "contatoCliente": "+55 19 98174-4184",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "85.50",
+      "numeroPedido": "22837",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48551,5 +48567,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-14T20:06:20.305Z"
+  "updatedAt": "2026-12-14T20:36:10.810Z"
 }
