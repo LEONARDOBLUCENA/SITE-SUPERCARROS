@@ -48499,6 +48499,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxno28o7vlenkz",
+      "createdAt": "2026-12-14T19:29:24.583Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Vinicius Lopes",
+      "contatoCliente": "+55 27 99962-7840",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48535,5 +48551,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-14T19:29:09.733Z"
+  "updatedAt": "2026-12-14T19:29:26.890Z"
 }
