@@ -48161,6 +48161,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxmnljfotb4r8y",
+      "createdAt": "2026-12-14T02:28:39.204Z",
+      "dataAtendimento": "2026-12-13",
+      "nomeCliente": "Maicon Dos Passos Souza",
+      "contatoCliente": "+55 71 9609-4862",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Recuperação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48197,5 +48213,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-14T02:27:26.268Z"
+  "updatedAt": "2026-12-14T02:28:41.094Z"
 }
