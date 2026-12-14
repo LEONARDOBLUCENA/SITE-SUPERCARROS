@@ -48226,6 +48226,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxndxlrjx9pxio",
+      "createdAt": "2026-12-14T14:45:52.111Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Juliane Perotoni",
+      "contatoCliente": "+55 49 9993-6660 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-14",
+      "valorVenda": "499.22",
+      "numeroPedido": "22813",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48262,5 +48278,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-14T14:21:35.875Z"
+  "updatedAt": "2026-12-14T14:45:55.065Z"
 }
