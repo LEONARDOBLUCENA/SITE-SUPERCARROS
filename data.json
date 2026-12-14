@@ -48419,6 +48419,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxnnyjczjbuqka",
+      "createdAt": "2026-12-14T19:26:31.811Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Luazinha",
+      "contatoCliente": "+55 81 8998-9205 ",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48455,5 +48471,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-14T19:26:10.478Z"
+  "updatedAt": "2026-12-14T19:26:33.626Z"
 }
