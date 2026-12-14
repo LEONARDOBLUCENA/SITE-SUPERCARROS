@@ -48242,6 +48242,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxnl6st4ektdxv",
+      "createdAt": "2026-12-14T18:08:58.456Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Roger Jesus Tojado Rocha",
+      "contatoCliente": " (24) 98871-7090",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "190.00",
+      "numeroPedido": "22829",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48278,5 +48294,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-14T14:45:55.065Z"
+  "updatedAt": "2026-12-14T18:09:02.470Z"
 }
