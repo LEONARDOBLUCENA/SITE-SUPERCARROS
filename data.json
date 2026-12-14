@@ -48193,6 +48193,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxn9lnte49dqxq",
+      "createdAt": "2026-12-14T12:44:36.434Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Julio Cesar Moreno Ramírez",
+      "contatoCliente": "(21) 981835244",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "90.00",
+      "numeroPedido": "22801",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48229,5 +48245,5 @@
       "updatedAt": "2026-12-13T13:25:43.386Z"
     }
   ],
-  "updatedAt": "2026-12-14T12:42:51.625Z"
+  "updatedAt": "2026-12-14T12:44:37.886Z"
 }
