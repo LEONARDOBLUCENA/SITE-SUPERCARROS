@@ -48403,6 +48403,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxnny10dfp4taw",
+      "createdAt": "2026-12-14T19:26:08.029Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 51 9363-4862",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48439,5 +48455,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-14T19:25:52.782Z"
+  "updatedAt": "2026-12-14T19:26:10.478Z"
 }
