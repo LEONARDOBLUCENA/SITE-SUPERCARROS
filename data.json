@@ -48275,6 +48275,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxnnt586yf1y3t",
+      "createdAt": "2026-12-14T19:22:20.214Z",
+      "dataAtendimento": "2026-12-14",
+      "nomeCliente": "Rivanildo Júnior",
+      "contatoCliente": "+55 96 9184-5534 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -48311,5 +48327,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-14T19:22:05.022Z"
+  "updatedAt": "2026-12-14T19:22:22.760Z"
 }
