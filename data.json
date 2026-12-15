@@ -48739,6 +48739,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxoq7ulou5pcdi",
+      "createdAt": "2026-12-15T13:17:31.692Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "alana",
+      "contatoCliente": "+55 98 8155-6162",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48775,5 +48791,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-15T13:14:15.365Z"
+  "updatedAt": "2026-12-15T13:17:32.754Z"
 }
