@@ -49101,14 +49101,15 @@
       "nomeCliente": "FisioRelax_Velas",
       "contatoCliente": "+598 96 023 275",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
+      "dataVenda": "2026-12-15",
+      "valorVenda": "980.00",
       "numeroPedido": "",
-      "statusPagamento": "",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-15T20:15:04.346Z"
     }
   ],
   "siteVendas": [
@@ -49145,5 +49146,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-15T20:07:51.049Z"
+  "updatedAt": "2026-12-15T20:15:04.346Z"
 }
