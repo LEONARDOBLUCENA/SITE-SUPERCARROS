@@ -48964,6 +48964,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxozd2fnz8doq7",
+      "createdAt": "2026-12-15T17:33:31.667Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "Andréia Strutz",
+      "contatoCliente": "+55 27 99949-1099",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49000,5 +49016,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-15T17:33:09.415Z"
+  "updatedAt": "2026-12-15T17:33:33.648Z"
 }
