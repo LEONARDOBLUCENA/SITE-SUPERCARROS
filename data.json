@@ -49093,6 +49093,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxp4vi3m5i9aj9",
+      "createdAt": "2026-12-15T20:07:49.858Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "FisioRelax_Velas",
+      "contatoCliente": "+598 96 023 275",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49129,5 +49145,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-15T20:04:19.048Z"
+  "updatedAt": "2026-12-15T20:07:51.049Z"
 }
