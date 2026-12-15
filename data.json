@@ -48651,14 +48651,15 @@
       "nomeCliente": "franciele",
       "contatoCliente": "+55 51 9371-8453",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-15",
+      "valorVenda": "526.32",
+      "numeroPedido": "22857",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-15T16:49:46.540Z"
     },
     {
       "id": "rmxop6i2ry4nmjf",
@@ -48951,5 +48952,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-15T16:48:40.930Z"
+  "updatedAt": "2026-12-15T16:49:46.540Z"
 }
