@@ -48851,6 +48851,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxowi2jgz6oq3b",
+      "createdAt": "2026-12-15T16:13:26.236Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "~Joao Martins",
+      "contatoCliente": "+55 43 8805-4091",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Outros",
+      "produtoInteresse": "agendamento ",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48887,5 +48903,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-15T15:45:49.472Z"
+  "updatedAt": "2026-12-15T16:13:27.555Z"
 }
