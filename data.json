@@ -48627,6 +48627,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxoou1ofjx1b8g",
+      "createdAt": "2026-12-15T12:38:48.063Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "sirley",
+      "contatoCliente": "+55 62 8421-4648",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48663,5 +48679,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-15T12:32:39.503Z"
+  "updatedAt": "2026-12-15T12:38:49.301Z"
 }
