@@ -48771,6 +48771,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxouiovpllrfmk",
+      "createdAt": "2026-12-15T15:17:55.957Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "~Helamã Vasconcelos",
+      "contatoCliente": "+55 11 96366-1325",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48807,5 +48823,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-15T13:19:03.245Z"
+  "updatedAt": "2026-12-15T15:17:56.976Z"
 }
