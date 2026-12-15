@@ -48531,6 +48531,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxoo3mjpwf4v06",
+      "createdAt": "2026-12-15T12:18:15.397Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "~Thiago Mendes",
+      "contatoCliente": "+55 68 9244-7557",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48567,5 +48583,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-14T20:36:10.810Z"
+  "updatedAt": "2026-12-15T12:18:16.598Z"
 }
