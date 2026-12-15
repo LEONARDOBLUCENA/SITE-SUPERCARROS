@@ -48691,6 +48691,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxopjc4jj07u20",
+      "createdAt": "2026-12-15T12:58:28.003Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "cidão",
+      "contatoCliente": "+55 61 9248-6508",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48727,5 +48743,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-15T12:50:05.559Z"
+  "updatedAt": "2026-12-15T12:58:29.083Z"
 }
