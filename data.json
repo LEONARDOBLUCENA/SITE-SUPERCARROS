@@ -49045,6 +49045,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-12-15T19:16:23.473Z"
+    },
+    {
+      "id": "rmxp3qwpd7py0w1",
+      "createdAt": "2026-12-15T19:36:15.889Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "luana miranda",
+      "contatoCliente": "+55 13 97802-5643",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49081,5 +49097,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-15T19:16:23.473Z"
+  "updatedAt": "2026-12-15T19:36:17.408Z"
 }
