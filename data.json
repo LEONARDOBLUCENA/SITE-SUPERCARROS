@@ -48787,6 +48787,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxoup95p2alq19",
+      "createdAt": "2026-12-15T15:23:02.173Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "maine",
+      "contatoCliente": "+55 75 9252-3905",
+      "origem": "Outro",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "senna",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48823,5 +48839,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-15T15:17:56.976Z"
+  "updatedAt": "2026-12-15T15:23:03.488Z"
 }
