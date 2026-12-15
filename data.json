@@ -48996,6 +48996,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxp0seqfyun59o",
+      "createdAt": "2026-12-15T18:13:27.064Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "ingrid peres",
+      "contatoCliente": "+55 21 98235-7912",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49032,5 +49048,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-15T18:07:13.674Z"
+  "updatedAt": "2026-12-15T18:13:28.555Z"
 }
