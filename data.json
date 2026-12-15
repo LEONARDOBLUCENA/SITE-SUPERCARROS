@@ -49028,6 +49028,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxp2cxsckh7yc4",
+      "createdAt": "2026-12-15T18:57:24.492Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "Priscila",
+      "contatoCliente": "+55 47 8854-5896",
+      "origem": "",
+      "statusAtendimento": "Recuperação",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-15",
+      "valorVenda": "297.00",
+      "numeroPedido": "22869",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49064,5 +49080,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-15T18:28:46.945Z"
+  "updatedAt": "2026-12-15T18:57:25.622Z"
 }
