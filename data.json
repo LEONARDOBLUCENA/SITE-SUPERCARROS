@@ -48867,6 +48867,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxowihnkgkvvvi",
+      "createdAt": "2026-12-15T16:13:45.824Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "davi baioto",
+      "contatoCliente": "+55 55 9718-0346",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48903,5 +48919,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-15T16:13:27.555Z"
+  "updatedAt": "2026-12-15T16:13:46.905Z"
 }
