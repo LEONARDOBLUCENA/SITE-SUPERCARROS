@@ -48659,6 +48659,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxop6i2ry4nmjf",
+      "createdAt": "2026-12-15T12:48:29.187Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "~Leandro Lops",
+      "contatoCliente": "+55 98 8261-1499",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48695,5 +48711,5 @@
       "updatedAt": "2026-12-14T18:37:20.934Z"
     }
   ],
-  "updatedAt": "2026-12-15T12:42:37.055Z"
+  "updatedAt": "2026-12-15T12:48:30.763Z"
 }
