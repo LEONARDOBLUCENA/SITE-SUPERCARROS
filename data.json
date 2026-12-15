@@ -49036,14 +49036,15 @@
       "nomeCliente": "Priscila",
       "contatoCliente": "+55 47 8854-5896",
       "origem": "",
-      "statusAtendimento": "Recuperação",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-15",
       "valorVenda": "297.00",
       "numeroPedido": "22869",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-15T19:16:23.473Z"
     }
   ],
   "siteVendas": [
@@ -49080,5 +49081,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-15T18:57:25.622Z"
+  "updatedAt": "2026-12-15T19:16:23.473Z"
 }
