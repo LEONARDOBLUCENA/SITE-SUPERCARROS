@@ -48723,6 +48723,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxoq3lm920n133",
+      "createdAt": "2026-12-15T13:14:13.425Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 41 9687-4874",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -48759,5 +48775,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-15T13:03:28.354Z"
+  "updatedAt": "2026-12-15T13:14:15.365Z"
 }
