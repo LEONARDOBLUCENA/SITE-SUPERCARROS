@@ -49370,6 +49370,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxq6aawb5s5e3e",
+      "createdAt": "2026-12-16T13:35:06.155Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "Werley Lapa",
+      "contatoCliente": "+55 31 7114-2340 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -49406,5 +49422,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T13:34:55.120Z"
+  "updatedAt": "2026-12-16T13:35:08.011Z"
 }
