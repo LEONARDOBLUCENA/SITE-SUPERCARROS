@@ -49466,6 +49466,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxqadh1b4ksa7s",
+      "createdAt": "2026-12-16T15:29:32.543Z",
+      "dataAtendimento": "2026-12-15",
+      "nomeCliente": "gabriel",
+      "contatoCliente": "+55 17 98811-7647",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49502,5 +49518,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T14:09:56.340Z"
+  "updatedAt": "2026-12-16T15:29:33.671Z"
 }
