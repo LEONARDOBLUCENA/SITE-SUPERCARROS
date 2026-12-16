@@ -49581,6 +49581,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxqfjmjphk4j02",
+      "createdAt": "2026-12-16T17:54:17.701Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "hudson",
+      "contatoCliente": "+55 11 94706-7430",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "upgrade",
+      "dataVenda": "2026-12-16",
+      "valorVenda": "236.55",
+      "numeroPedido": "+55 11 94706-7430",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49617,5 +49633,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T17:27:20.696Z"
+  "updatedAt": "2026-12-16T17:54:19.937Z"
 }
