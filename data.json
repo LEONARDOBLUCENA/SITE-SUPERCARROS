@@ -49110,6 +49110,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-12-15T20:15:04.346Z"
+    },
+    {
+      "id": "rmxq61psbgifrz3",
+      "createdAt": "2026-12-16T13:28:25.547Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 11 94118-9194",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -49146,5 +49162,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-15T20:15:04.346Z"
+  "updatedAt": "2026-12-16T13:28:27.189Z"
 }
