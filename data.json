@@ -49240,6 +49240,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxq66dejwus4xz",
+      "createdAt": "2026-12-16T13:32:02.779Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "Daniel Viana",
+      "contatoCliente": "+55 45 9849-7558 ",
+      "origem": "VOLTA10",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -49276,5 +49292,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T13:31:38.613Z"
+  "updatedAt": "2026-12-16T13:32:04.554Z"
 }
