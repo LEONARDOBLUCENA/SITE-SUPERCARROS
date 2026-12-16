@@ -49053,14 +49053,15 @@
       "nomeCliente": "luana miranda",
       "contatoCliente": "+55 13 97802-5643",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-16",
+      "valorVenda": "750.00",
+      "numeroPedido": "22919",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-16T19:07:41.756Z"
     },
     {
       "id": "rmxp4opp146l8e4",
@@ -49668,5 +49669,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T18:26:31.824Z"
+  "updatedAt": "2026-12-16T19:07:41.756Z"
 }
