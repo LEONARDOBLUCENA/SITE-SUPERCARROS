@@ -49530,6 +49530,24 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxqbrd1jpopz9l",
+      "createdAt": "2026-12-16T16:08:20.167Z",
+      "dataAtendimento": "2026-12-05",
+      "nomeCliente": "~Mauricio Tonolli",
+      "contatoCliente": "+55 47 8875-3014",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-16",
+      "valorVenda": "1270.00",
+      "numeroPedido": "22885",
+      "statusPagamento": "Pago",
+      "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
+      "vendedora": "gisele",
+      "vendedoraFinalizou": "bruna",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -49566,5 +49584,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T16:07:33.298Z"
+  "updatedAt": "2026-12-16T16:08:21.767Z"
 }
