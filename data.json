@@ -49684,6 +49684,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxqmdd871crupn",
+      "createdAt": "2026-12-16T21:05:22.999Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "~Aline",
+      "contatoCliente": "+55 21 96942-6634",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49720,5 +49736,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T20:53:32.226Z"
+  "updatedAt": "2026-12-16T21:05:24.924Z"
 }
