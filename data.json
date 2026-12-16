@@ -49450,6 +49450,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxq7j29hzovr0k",
+      "createdAt": "2026-12-16T14:09:54.485Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "Leo Marroig",
+      "contatoCliente": "+55 11 98164-1488 ",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "148.50",
+      "numeroPedido": "22891",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -49486,5 +49502,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T13:36:14.049Z"
+  "updatedAt": "2026-12-16T14:09:56.340Z"
 }
