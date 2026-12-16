@@ -49224,6 +49224,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxq65tf2qtzb3d",
+      "createdAt": "2026-12-16T13:31:36.878Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "Mariah Rammé Westarb",
+      "contatoCliente": "+55 47 9997-2224 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "836.00",
+      "numeroPedido": "22883",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -49260,5 +49276,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T13:31:04.367Z"
+  "updatedAt": "2026-12-16T13:31:38.613Z"
 }
