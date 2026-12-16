@@ -49338,6 +49338,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxq69nvyib3ulp",
+      "createdAt": "2026-12-16T13:34:36.334Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "Raquel Foerster",
+      "contatoCliente": "+55 51 9807-8149 ",
+      "origem": "VOLTA10",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -49374,5 +49390,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T13:34:15.696Z"
+  "updatedAt": "2026-12-16T13:34:37.870Z"
 }
