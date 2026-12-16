@@ -49426,14 +49426,15 @@
       "nomeCliente": "Gabrielly",
       "contatoCliente": "+55 82 9641-4077 ",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "valorVenda": "137.00",
+      "numeroPedido": "22905",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-16T16:27:26.890Z"
     },
     {
       "id": "rmxq6bpy9o8c8gx",
@@ -49600,5 +49601,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T16:17:50.187Z"
+  "updatedAt": "2026-12-16T16:27:26.890Z"
 }
