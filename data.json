@@ -49174,6 +49174,24 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxq63xgk2jj02a",
+      "createdAt": "2026-12-16T13:30:08.804Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "Pedro V",
+      "contatoCliente": "+55 37 9844-3084 ",
+      "origem": "",
+      "statusAtendimento": "Link enviado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "580.00",
+      "numeroPedido": "22889",
+      "statusPagamento": "Pendente",
+      "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
+      "vendedora": "gisele",
+      "vendedoraFinalizou": "bruna",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -49210,5 +49228,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T13:29:12.205Z"
+  "updatedAt": "2026-12-16T13:30:10.768Z"
 }
