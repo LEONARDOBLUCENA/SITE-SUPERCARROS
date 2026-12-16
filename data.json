@@ -49700,6 +49700,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxqn3qp2ehp3yt",
+      "createdAt": "2026-12-16T21:25:53.510Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "lisboa",
+      "contatoCliente": "+55 41 9506-6538",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49736,5 +49752,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T21:05:24.924Z"
+  "updatedAt": "2026-12-16T21:25:54.732Z"
 }
