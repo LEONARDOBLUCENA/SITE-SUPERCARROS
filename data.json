@@ -49716,6 +49716,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxqn445cyiujgd",
+      "createdAt": "2026-12-16T21:26:10.944Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "~Katy Nunes",
+      "contatoCliente": "+55 11 95599-0679",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49752,5 +49768,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T21:25:54.732Z"
+  "updatedAt": "2026-12-16T21:26:12.221Z"
 }
