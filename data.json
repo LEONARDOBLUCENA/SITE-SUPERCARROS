@@ -49668,6 +49668,22 @@
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
       "compartilhado": true
+    },
+    {
+      "id": "rmxqly3or8ianfh",
+      "createdAt": "2026-12-16T20:53:30.795Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "@evinhoelitemotos",
+      "contatoCliente": "+55 84 9402-0232",
+      "origem": "VOLTA10",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49704,5 +49720,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T20:28:50.103Z"
+  "updatedAt": "2026-12-16T20:53:32.226Z"
 }
