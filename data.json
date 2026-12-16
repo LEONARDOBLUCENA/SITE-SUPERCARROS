@@ -49306,6 +49306,22 @@
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
       "compartilhado": true
+    },
+    {
+      "id": "rmxq68sr3jfsoas",
+      "createdAt": "2026-12-16T13:33:55.983Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "Patrick Cidrão",
+      "contatoCliente": "+55 85 8709-9439 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -49342,5 +49358,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T13:33:23.955Z"
+  "updatedAt": "2026-12-16T13:33:57.493Z"
 }
