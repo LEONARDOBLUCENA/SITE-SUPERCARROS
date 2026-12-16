@@ -47656,7 +47656,7 @@
       "dataAtendimento": "2026-12-13",
       "nomeCliente": "RODRIGO MUÑOZ",
       "contatoCliente": "+598 97 823 123",
-      "origem": "Upgrade Site",
+      "origem": "Evento",
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "paypal",
       "dataVenda": "2026-12-13",
@@ -47665,7 +47665,7 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-13T17:12:31.002Z"
+      "updatedAt": "2026-12-16T23:51:17.165Z"
     },
     {
       "id": "rmxm2y6h29q7w6h",
@@ -49819,5 +49819,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T23:49:44.565Z"
+  "updatedAt": "2026-12-16T23:51:17.165Z"
 }
