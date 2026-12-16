@@ -45497,13 +45497,13 @@
       "origem": "WhatsApp",
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "2026-12-13",
+      "dataVenda": "2026-12-10",
       "valorVenda": "236.00",
       "numeroPedido": "22647",
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-13T19:16:48.920Z"
+      "updatedAt": "2026-12-16T23:30:17.598Z"
     },
     {
       "id": "rmxhln5le3cg685",
@@ -49819,5 +49819,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T23:00:34.529Z"
+  "updatedAt": "2026-12-16T23:30:17.598Z"
 }
