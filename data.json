@@ -49498,6 +49498,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxqb1vg02wk0tv",
+      "createdAt": "2026-12-16T15:48:30.960Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "Leticia ",
+      "contatoCliente": "+55 14 99889-4324",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49534,5 +49550,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T15:31:29.647Z"
+  "updatedAt": "2026-12-16T15:48:32.702Z"
 }
