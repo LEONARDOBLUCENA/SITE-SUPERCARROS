@@ -49288,6 +49288,24 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxq682qz9c6cfw",
+      "createdAt": "2026-12-16T13:33:22.283Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "iara",
+      "contatoCliente": "+55 31 9320-4767",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "274.00",
+      "numeroPedido": "22881",
+      "statusPagamento": "Pago",
+      "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
+      "vendedora": "gisele",
+      "vendedoraFinalizou": "bruna",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -49324,5 +49342,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T13:32:35.713Z"
+  "updatedAt": "2026-12-16T13:33:23.955Z"
 }
