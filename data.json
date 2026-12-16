@@ -49256,6 +49256,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxq66o1evkbi5x",
+      "createdAt": "2026-12-16T13:32:16.562Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "Mauricio Tonolli",
+      "contatoCliente": "+55 47 8875-3014 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -49292,5 +49308,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T13:32:04.554Z"
+  "updatedAt": "2026-12-16T13:32:18.260Z"
 }
