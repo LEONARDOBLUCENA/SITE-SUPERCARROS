@@ -49192,6 +49192,22 @@
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
       "compartilhado": true
+    },
+    {
+      "id": "rmxq64jbyr3z1fy",
+      "createdAt": "2026-12-16T13:30:37.150Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "Matheus Vanjura",
+      "contatoCliente": "+55 69 9211-9498 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -49228,5 +49244,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T13:30:10.768Z"
+  "updatedAt": "2026-12-16T13:30:38.650Z"
 }
