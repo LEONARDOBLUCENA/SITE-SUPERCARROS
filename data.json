@@ -41120,12 +41120,13 @@
       "origem": "Upgrade Site",
       "statusAtendimento": "Dúvidas",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
+      "dataVenda": "2026-12-16",
+      "valorVenda": "1481",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-16T20:26:33.710Z"
     },
     {
       "id": "rmx507zvjonnrlw",
@@ -49685,5 +49686,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T19:08:22.075Z"
+  "updatedAt": "2026-12-16T20:26:33.710Z"
 }
