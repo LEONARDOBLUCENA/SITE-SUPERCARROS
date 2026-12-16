@@ -49597,6 +49597,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxqfr3y10nd9ia",
+      "createdAt": "2026-12-16T18:00:06.841Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "Thayna Moura - Advogada",
+      "contatoCliente": "+55 98 8517-6270",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49633,5 +49649,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T17:54:19.937Z"
+  "updatedAt": "2026-12-16T18:00:08.108Z"
 }
