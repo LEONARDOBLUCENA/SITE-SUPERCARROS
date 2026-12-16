@@ -49322,6 +49322,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxq696hp3zp910",
+      "createdAt": "2026-12-16T13:34:13.789Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "Beatriz",
+      "contatoCliente": "+55 98 8340-2177 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -49358,5 +49374,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T13:33:57.493Z"
+  "updatedAt": "2026-12-16T13:34:15.696Z"
 }
