@@ -49605,14 +49605,15 @@
       "nomeCliente": "Thayna Moura - Advogada",
       "contatoCliente": "+55 98 8517-6270",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-16",
+      "valorVenda": "274.00",
+      "numeroPedido": "22911",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-16T18:26:31.824Z"
     },
     {
       "id": "rmxqgipjb0zw7kj",
@@ -49667,5 +49668,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T18:21:36.512Z"
+  "updatedAt": "2026-12-16T18:26:31.824Z"
 }
