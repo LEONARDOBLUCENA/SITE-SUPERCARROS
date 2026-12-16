@@ -49126,6 +49126,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxq6232c3c51j9",
+      "createdAt": "2026-12-16T13:28:42.756Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "Adriana Morelato",
+      "contatoCliente": "+55 15 99700-5858 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -49162,5 +49178,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T13:28:27.189Z"
+  "updatedAt": "2026-12-16T13:28:44.266Z"
 }
