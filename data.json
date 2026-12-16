@@ -49142,6 +49142,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxq62e8ozapqza",
+      "createdAt": "2026-12-16T13:28:57.240Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "patriciasantanacardosocus",
+      "contatoCliente": "+55 48 9933-4955 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -49178,5 +49194,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T13:28:44.266Z"
+  "updatedAt": "2026-12-16T13:28:58.871Z"
 }
