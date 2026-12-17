@@ -49944,6 +49944,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxrjq4pocn71ni",
+      "createdAt": "2026-12-17T12:39:05.820Z",
+      "dataAtendimento": "2026-12-17",
+      "nomeCliente": "grasiela",
+      "contatoCliente": "+55 54 9944-3910",
+      "origem": "Outro",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "videos",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49980,5 +49996,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-17T12:36:45.982Z"
+  "updatedAt": "2026-12-17T12:39:07.543Z"
 }
