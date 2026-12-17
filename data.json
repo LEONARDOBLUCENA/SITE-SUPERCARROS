@@ -49976,6 +49976,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxrjxl12twl1h9",
+      "createdAt": "2026-12-17T12:44:53.558Z",
+      "dataAtendimento": "2026-12-17",
+      "nomeCliente": "~Beatriz Faustino",
+      "contatoCliente": "+55 69 9366-2308",
+      "origem": "Outro",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "confirmar agendamento que foi feito presencialmente",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -50012,5 +50028,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-17T12:40:17.093Z"
+  "updatedAt": "2026-12-17T12:44:54.545Z"
 }
