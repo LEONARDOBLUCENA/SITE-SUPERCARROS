@@ -50024,6 +50024,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxrl0c6elw75kv",
+      "createdAt": "2026-12-17T13:15:01.670Z",
+      "dataAtendimento": "2026-12-17",
+      "nomeCliente": "esdras",
+      "contatoCliente": "+55 77 8829-7948",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -50060,5 +50076,5 @@
       "updatedAt": "2026-12-17T13:00:30.660Z"
     }
   ],
-  "updatedAt": "2026-12-17T13:00:30.660Z"
+  "updatedAt": "2026-12-17T13:15:03.413Z"
 }
