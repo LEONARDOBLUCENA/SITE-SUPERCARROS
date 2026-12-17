@@ -50109,7 +50109,7 @@
     {
       "id": "rmxrmhco7af6eb7",
       "createdAt": "2026-12-17T13:56:15.079Z",
-      "dataAtendimento": "2026-12-17",
+      "dataAtendimento": "2026-12-16",
       "nomeCliente": "Matheus De Oliveira Vanjura",
       "contatoCliente": "(69) 99211-9498",
       "origem": "",
@@ -50120,7 +50120,8 @@
       "numeroPedido": "22921",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-17T13:56:33.395Z"
     }
   ],
   "siteVendas": [
@@ -50157,5 +50158,5 @@
       "updatedAt": "2026-12-17T13:00:30.660Z"
     }
   ],
-  "updatedAt": "2026-12-17T13:56:17.030Z"
+  "updatedAt": "2026-12-17T13:56:33.395Z"
 }
