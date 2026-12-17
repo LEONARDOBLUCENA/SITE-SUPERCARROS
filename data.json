@@ -50098,14 +50098,15 @@
       "nomeCliente": "cinara",
       "contatoCliente": "+55 34 8402-8879",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Link enviado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-17",
+      "valorVenda": "594.00",
+      "numeroPedido": "22947",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-17T14:06:52.944Z"
     },
     {
       "id": "rmxrmhco7af6eb7",
@@ -50159,5 +50160,5 @@
       "updatedAt": "2026-12-17T13:00:30.660Z"
     }
   ],
-  "updatedAt": "2026-12-17T14:03:03.977Z"
+  "updatedAt": "2026-12-17T14:06:52.944Z"
 }
