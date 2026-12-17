@@ -49848,6 +49848,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxrhfehylwnw69",
+      "createdAt": "2026-12-17T11:34:46.054Z",
+      "dataAtendimento": "2026-12-17",
+      "nomeCliente": "paloma",
+      "contatoCliente": "+55 21 97565-6976",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49884,5 +49900,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-17T11:31:33.796Z"
+  "updatedAt": "2026-12-17T11:34:47.697Z"
 }
