@@ -49928,6 +49928,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxrjn3gt0cfgly",
+      "createdAt": "2026-12-17T12:36:44.237Z",
+      "dataAtendimento": "2026-12-17",
+      "nomeCliente": "roberta",
+      "contatoCliente": "+55 32 9951-6345",
+      "origem": "Voucher Cotas",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49964,5 +49980,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-17T12:26:51.958Z"
+  "updatedAt": "2026-12-17T12:36:45.982Z"
 }
