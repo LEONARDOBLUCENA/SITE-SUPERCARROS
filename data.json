@@ -50124,6 +50124,22 @@
       "observacao": "",
       "vendedora": "bruna",
       "updatedAt": "2026-12-17T13:56:33.395Z"
+    },
+    {
+      "id": "rmxrmwbcbsh5bd2",
+      "createdAt": "2026-12-17T14:07:53.195Z",
+      "dataAtendimento": "2026-12-17",
+      "nomeCliente": "~Will Jr -TP Oleo Veg. ⛽️🛢️🇧🇷",
+      "contatoCliente": "+55 67 9215-1374",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -50160,5 +50176,5 @@
       "updatedAt": "2026-12-17T13:00:30.660Z"
     }
   ],
-  "updatedAt": "2026-12-17T14:06:52.944Z"
+  "updatedAt": "2026-12-17T14:07:54.509Z"
 }
