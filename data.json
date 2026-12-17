@@ -50300,6 +50300,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxrzfjfgelry89",
+      "createdAt": "2026-12-17T19:58:45.532Z",
+      "dataAtendimento": "2026-12-17",
+      "nomeCliente": "Victoria Mariano",
+      "contatoCliente": "+55 11 97758-1801 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50336,5 +50352,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-17T19:58:34.271Z"
+  "updatedAt": "2026-12-17T19:58:47.327Z"
 }
