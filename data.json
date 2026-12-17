@@ -50088,6 +50088,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxrm874r9k8uzb",
+      "createdAt": "2026-12-17T13:49:07.995Z",
+      "dataAtendimento": "2026-12-17",
+      "nomeCliente": "cinara",
+      "contatoCliente": "+55 34 8402-8879",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -50124,5 +50140,5 @@
       "updatedAt": "2026-12-17T13:00:30.660Z"
     }
   ],
-  "updatedAt": "2026-12-17T13:48:27.549Z"
+  "updatedAt": "2026-12-17T13:49:09.082Z"
 }
