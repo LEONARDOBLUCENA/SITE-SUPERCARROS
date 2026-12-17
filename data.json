@@ -50268,6 +50268,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxrzewrm12arvp",
+      "createdAt": "2026-12-17T19:58:16.162Z",
+      "dataAtendimento": "2026-12-17",
+      "nomeCliente": "Larissa Mattos ",
+      "contatoCliente": "+55 15 98838-1012",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50304,5 +50320,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-17T19:55:45.283Z"
+  "updatedAt": "2026-12-17T19:58:18.419Z"
 }
