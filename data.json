@@ -49806,7 +49806,7 @@
       "dataAtendimento": "2026-12-16",
       "nomeCliente": "cleise",
       "contatoCliente": "+55 21 98096-6408",
-      "origem": "WhatsApp",
+      "origem": "Prime Gourmet",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -49814,7 +49814,8 @@
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-17T00:28:18.922Z"
     }
   ],
   "siteVendas": [
@@ -49851,5 +49852,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-17T00:24:50.669Z"
+  "updatedAt": "2026-12-17T00:28:18.922Z"
 }
