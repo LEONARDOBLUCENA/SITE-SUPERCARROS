@@ -49888,14 +49888,15 @@
       "nomeCliente": "Leandro",
       "contatoCliente": "+55 91 8356-7988",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-17",
+      "valorVenda": "797.00",
+      "numeroPedido": "22939",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-17T13:55:08.760Z"
     },
     {
       "id": "rmxrj5djnk5rsyo",
@@ -50140,5 +50141,5 @@
       "updatedAt": "2026-12-17T13:00:30.660Z"
     }
   ],
-  "updatedAt": "2026-12-17T13:49:09.082Z"
+  "updatedAt": "2026-12-17T13:55:08.760Z"
 }
