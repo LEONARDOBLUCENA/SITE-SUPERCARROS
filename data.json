@@ -50284,6 +50284,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxrzf9kypabq2h",
+      "createdAt": "2026-12-17T19:58:32.770Z",
+      "dataAtendimento": "2026-12-17",
+      "nomeCliente": "Erison Freitas",
+      "contatoCliente": "+55 85 8632-8962 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50320,5 +50336,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-17T19:58:18.419Z"
+  "updatedAt": "2026-12-17T19:58:34.271Z"
 }
