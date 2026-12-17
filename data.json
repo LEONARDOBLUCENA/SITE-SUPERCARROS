@@ -50019,12 +50019,13 @@
       "origem": "WhatsApp",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-17",
+      "valorVenda": "137.00",
+      "numeroPedido": "22941",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-17T14:03:03.976Z"
     },
     {
       "id": "rmxrl0c6elw75kv",
@@ -50158,5 +50159,5 @@
       "updatedAt": "2026-12-17T13:00:30.660Z"
     }
   ],
-  "updatedAt": "2026-12-17T13:56:33.395Z"
+  "updatedAt": "2026-12-17T14:03:03.977Z"
 }
