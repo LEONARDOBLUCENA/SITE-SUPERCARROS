@@ -49783,6 +49783,22 @@
       "vendedoraFinalizou": "bruna",
       "compartilhado": true,
       "updatedAt": "2026-12-16T23:00:34.529Z"
+    },
+    {
+      "id": "rmxqsm5catt4ipj",
+      "createdAt": "2026-12-17T00:00:10.378Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "tote",
+      "contatoCliente": "+54 9 11 6639-8037",
+      "origem": "Evento",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49819,5 +49835,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-16T23:51:17.165Z"
+  "updatedAt": "2026-12-17T00:00:12.759Z"
 }
