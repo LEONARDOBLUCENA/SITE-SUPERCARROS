@@ -50188,6 +50188,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxrsizzqu6u2y2",
+      "createdAt": "2026-12-17T16:45:29.654Z",
+      "dataAtendimento": "2026-12-17",
+      "nomeCliente": "~Larissa Costa 🌻",
+      "contatoCliente": "+55 38 9836-4045",
+      "origem": "Outro",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "video",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -50224,5 +50240,5 @@
       "updatedAt": "2026-12-17T13:00:30.660Z"
     }
   ],
-  "updatedAt": "2026-12-17T14:44:51.240Z"
+  "updatedAt": "2026-12-17T16:45:30.892Z"
 }
