@@ -49799,6 +49799,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxqsmfxggzkl4z",
+      "createdAt": "2026-12-17T00:00:24.100Z",
+      "dataAtendimento": "2026-12-16",
+      "nomeCliente": "cleise",
+      "contatoCliente": "+55 21 98096-6408",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -49835,5 +49851,5 @@
       "updatedAt": "2026-12-15T12:58:55.808Z"
     }
   ],
-  "updatedAt": "2026-12-17T00:00:12.759Z"
+  "updatedAt": "2026-12-17T00:00:25.405Z"
 }
