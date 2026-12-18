@@ -679,7 +679,8 @@
     { key:"gisele",  name:"Gisele",  varc:"--gisele",  initials:"G" },
     { key:"thabata", name:"Thabata", varc:"--thabata", initials:"T" }
   ];
-  var ORIGENS = ["Prime Gourmet","Cara de Mau","Hard Rock","Carrinho Abandonado","Evento","Upgrade Site","WhatsApp","Voucher Porsche","Voucher Cotas","VOLTA10","Outro"];
+  var ORIGENS = ["Prime Gourmet","Cara de Mau","Hard Rock","Carrinho Abandonado","Evento","Upgrade Site","WhatsApp","Voucher Porsche","Voucher Cotas","VOLTA10","Senna","Transformers","Agendamento","Vídeos","Patrocinados","Pontos externos","Outro"];
+  var ORIGEM_SEM_ORIGEM = "__SEM_ORIGEM__";
   var STATUS_ATENDIMENTO = [
     "Primeiro atendimento",
     "Em negociação",
@@ -1893,7 +1894,9 @@
         if(!d || d > f.dateTo) return false;
       }
       if(f.origem){
-        if((r.origem || "") !== f.origem) return false;
+        if(f.origem === ORIGEM_SEM_ORIGEM){
+          if(r.origem) return false;
+        } else if((r.origem || "") !== f.origem) return false;
       }
       if(f.statusPagamento){
         if((r.statusPagamento || "") !== f.statusPagamento) return false;
@@ -1965,9 +1968,11 @@
     monthSel.innerHTML = '<option value="">Todos os meses</option>' + MESES_LONG.map(function(m,i){
       return '<option value="'+(i+1)+'">'+m+'</option>';
     }).join("");
-    origemSel.innerHTML = '<option value="">Todas as origens</option>' + ORIGENS.map(function(o){
-      return '<option value="'+escapeHtml(o)+'">'+escapeHtml(o)+'</option>';
-    }).join("");
+    origemSel.innerHTML = '<option value="">Todas as origens</option>' +
+      '<option value="'+ORIGEM_SEM_ORIGEM+'">(sem origem)</option>' +
+      ORIGENS.map(function(o){
+        return '<option value="'+escapeHtml(o)+'">'+escapeHtml(o)+'</option>';
+      }).join("");
     statusSel.innerHTML = '<option value="">Todos os status</option>' + ["Pago","Pendente","Cancelado"].map(function(s){
       return '<option value="'+s+'">'+s+'</option>';
     }).join("");
