@@ -50460,6 +50460,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxt2t6zw8z04m2",
+      "createdAt": "2026-12-18T14:21:07.628Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "Pereira ",
+      "contatoCliente": "+55 31 9904-5028",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50496,5 +50512,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T14:20:47.561Z"
+  "updatedAt": "2026-12-18T14:21:09.308Z"
 }
