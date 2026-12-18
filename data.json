@@ -47235,14 +47235,15 @@
       "nomeCliente": "debora",
       "contatoCliente": "+55 21 99232-5121",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Sem retorno/perdido",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-12",
+      "valorVenda": "450",
+      "numeroPedido": "22733",
+      "statusPagamento": "Pendente",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-18T20:18:05.467Z"
     },
     {
       "id": "rmxktavybluhvzl",
@@ -50739,5 +50740,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T20:17:10.091Z"
+  "updatedAt": "2026-12-18T20:18:05.467Z"
 }
