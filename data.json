@@ -50364,6 +50364,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxt2nyv5vmarv5",
+      "createdAt": "2026-12-18T14:17:03.809Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "🌻 Lauren ",
+      "contatoCliente": "+55 63 8471-0707 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50400,5 +50416,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T14:16:31.781Z"
+  "updatedAt": "2026-12-18T14:17:05.445Z"
 }
