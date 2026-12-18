@@ -50412,6 +50412,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxt2rj7vnhatme",
+      "createdAt": "2026-12-18T14:19:50.155Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "Darliane Cordeiro",
+      "contatoCliente": "+55 31 8517-9554 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50448,5 +50464,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T14:19:34.109Z"
+  "updatedAt": "2026-12-18T14:19:51.847Z"
 }
