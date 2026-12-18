@@ -50476,6 +50476,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxt2tihfzjetqn",
+      "createdAt": "2026-12-18T14:21:22.515Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "Vitor Franco",
+      "contatoCliente": "+55 24 99812-0087 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50512,5 +50528,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T14:21:09.308Z"
+  "updatedAt": "2026-12-18T14:21:24.027Z"
 }
