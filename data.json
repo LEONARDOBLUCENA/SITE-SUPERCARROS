@@ -50332,6 +50332,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxt12fwe107c1s",
+      "createdAt": "2026-12-18T13:32:19.839Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "Felippe Veroneze",
+      "contatoCliente": "+55 21 96778-5894 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "750.50",
+      "numeroPedido": "22993",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50368,5 +50384,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T12:19:17.521Z"
+  "updatedAt": "2026-12-18T13:32:21.088Z"
 }
