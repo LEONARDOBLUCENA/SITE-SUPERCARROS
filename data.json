@@ -50754,6 +50754,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxti36l3e21nup",
+      "createdAt": "2026-12-18T21:28:47.895Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "joice",
+      "contatoCliente": "+55 31 9531-1203",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -50790,5 +50806,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T21:16:03.142Z"
+  "updatedAt": "2026-12-18T21:28:48.894Z"
 }
