@@ -50428,6 +50428,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxt2rur2mfu6sk",
+      "createdAt": "2026-12-18T14:20:05.102Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "Sofia",
+      "contatoCliente": "+55 91 8809-6403 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50464,5 +50480,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T14:19:51.847Z"
+  "updatedAt": "2026-12-18T14:20:06.440Z"
 }
