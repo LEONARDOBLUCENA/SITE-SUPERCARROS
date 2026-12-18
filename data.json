@@ -50348,6 +50348,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxt2n8qlibd7yp",
+      "createdAt": "2026-12-18T14:16:29.949Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "Jonatas Henrique",
+      "contatoCliente": "+55 21 99514-9194",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "130.15",
+      "numeroPedido": "22995",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50384,5 +50400,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T13:32:21.088Z"
+  "updatedAt": "2026-12-18T14:16:31.781Z"
 }
