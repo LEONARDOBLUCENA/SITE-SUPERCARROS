@@ -50524,6 +50524,22 @@
       "statusPagamento": "",
       "observacao": "Super Pass ",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxt2uxay0aou3f",
+      "createdAt": "2026-12-18T14:22:28.378Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 71 9378-1996",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50560,5 +50576,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T14:22:14.095Z"
+  "updatedAt": "2026-12-18T14:22:29.575Z"
 }
