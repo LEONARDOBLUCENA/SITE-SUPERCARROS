@@ -50492,6 +50492,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxt2tuxaearj8e",
+      "createdAt": "2026-12-18T14:21:38.638Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 54 9958-7125",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50528,5 +50544,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T14:21:24.027Z"
+  "updatedAt": "2026-12-18T14:21:39.844Z"
 }
