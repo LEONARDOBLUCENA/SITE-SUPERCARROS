@@ -48044,14 +48044,15 @@
       "nomeCliente": "iury",
       "contatoCliente": "+55 98 9190-6680",
       "origem": "WhatsApp",
-      "statusAtendimento": "Dúvidas",
+      "statusAtendimento": "Sem retorno/perdido",
       "produtoInteresse": "",
       "dataVenda": "2026-12-13",
       "valorVenda": "297.00",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-18T20:17:10.090Z"
     },
     {
       "id": "rmxmmvtld9s9kyc",
@@ -50738,5 +50739,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T18:45:38.007Z"
+  "updatedAt": "2026-12-18T20:17:10.091Z"
 }
