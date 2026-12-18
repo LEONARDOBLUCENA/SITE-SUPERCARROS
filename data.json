@@ -50380,6 +50380,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxt2q7umm2roh1",
+      "createdAt": "2026-12-18T14:18:48.766Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "Nicoly",
+      "contatoCliente": "(51) 9372-9119",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50416,5 +50432,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T14:17:05.445Z"
+  "updatedAt": "2026-12-18T14:18:50.486Z"
 }
