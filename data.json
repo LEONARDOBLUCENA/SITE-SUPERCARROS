@@ -50704,6 +50704,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxtfku52as9898",
+      "createdAt": "2026-12-18T20:18:32.726Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "maarilia",
+      "contatoCliente": "+55 83 8721-6843",
+      "origem": "Voucher Cotas",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -50740,5 +50756,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T20:18:05.467Z"
+  "updatedAt": "2026-12-18T20:18:33.665Z"
 }
