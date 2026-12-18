@@ -50652,6 +50652,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxt62v2iful1cn",
+      "createdAt": "2026-12-18T15:52:37.578Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "~Samá hazafi",
+      "contatoCliente": "+55 63 8119-0470",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -50688,5 +50704,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T15:51:50.513Z"
+  "updatedAt": "2026-12-18T15:52:39.290Z"
 }
