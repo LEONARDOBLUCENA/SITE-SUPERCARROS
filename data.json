@@ -50604,6 +50604,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxt4zjdda7ztuh",
+      "createdAt": "2026-12-18T15:22:02.833Z",
+      "dataAtendimento": "2026-12-17",
+      "nomeCliente": "alex",
+      "contatoCliente": "+55 51 8247-0774",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -50640,5 +50656,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T14:23:57.858Z"
+  "updatedAt": "2026-12-18T15:22:04.056Z"
 }
