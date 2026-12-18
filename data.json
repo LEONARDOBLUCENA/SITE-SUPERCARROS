@@ -48310,22 +48310,6 @@
       "vendedora": "bruna"
     },
     {
-      "id": "rmxnntss2m023hm",
-      "createdAt": "2026-12-14T19:22:50.738Z",
-      "dataAtendimento": "2026-12-14",
-      "nomeCliente": "Roger Jesus",
-      "contatoCliente": "+55 24 98871-7090 ",
-      "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
-      "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
-      "observacao": "",
-      "vendedora": "bruna"
-    },
-    {
       "id": "rmxnnubefwevclc",
       "createdAt": "2026-12-14T19:23:14.871Z",
       "dataAtendimento": "2026-12-14",
@@ -50738,5 +50722,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T16:33:32.088Z"
+  "updatedAt": "2026-12-18T18:16:08.067Z"
 }
