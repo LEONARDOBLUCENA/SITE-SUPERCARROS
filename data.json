@@ -41283,7 +41283,7 @@
       "nomeCliente": "~Matheus Giovanella",
       "contatoCliente": "+55 47 9121-8652",
       "origem": "",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Sem retorno/perdido",
       "produtoInteresse": "",
       "dataVenda": "2026-12-01",
       "valorVenda": "1070.00",
@@ -41291,7 +41291,7 @@
       "statusPagamento": "Pendente",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-01T20:52:35.908Z"
+      "updatedAt": "2026-12-18T21:16:03.142Z"
     },
     {
       "id": "rmx50je1btu7w0z",
@@ -50790,5 +50790,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T21:06:52.823Z"
+  "updatedAt": "2026-12-18T21:16:03.142Z"
 }
