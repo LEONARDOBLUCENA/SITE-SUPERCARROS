@@ -50620,6 +50620,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxt5l61fyiiy1m",
+      "createdAt": "2026-12-18T15:38:51.987Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "~Diovana Reinehr",
+      "contatoCliente": "+55 63 9261-6129",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -50656,5 +50672,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T15:22:04.056Z"
+  "updatedAt": "2026-12-18T15:38:52.868Z"
 }
