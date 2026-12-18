@@ -50588,6 +50588,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxt2wssozbf834",
+      "createdAt": "2026-12-18T14:23:55.848Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "Raviery",
+      "contatoCliente": "+55 65 9237-0222 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50624,5 +50640,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T14:23:28.227Z"
+  "updatedAt": "2026-12-18T14:23:57.858Z"
 }
