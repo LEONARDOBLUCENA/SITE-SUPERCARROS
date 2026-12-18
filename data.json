@@ -50572,6 +50572,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxt2w6c6fpqus0",
+      "createdAt": "2026-12-18T14:23:26.742Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "Jonathan",
+      "contatoCliente": "+55 31 9894-2612 ",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50608,5 +50624,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T14:23:00.955Z"
+  "updatedAt": "2026-12-18T14:23:28.227Z"
 }
