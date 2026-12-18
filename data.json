@@ -50556,6 +50556,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxt2vl3f1j8310",
+      "createdAt": "2026-12-18T14:22:59.211Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 62 8538-2150",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -50592,5 +50608,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T14:22:47.489Z"
+  "updatedAt": "2026-12-18T14:23:00.955Z"
 }
