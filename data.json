@@ -51046,6 +51046,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxuff0n7gz6v1l",
+      "createdAt": "2026-12-19T13:01:47.395Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "~Beatriz Missias",
+      "contatoCliente": "+55 11 94771-6037",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51082,5 +51098,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T12:10:01.723Z"
+  "updatedAt": "2026-12-19T13:01:49.274Z"
 }
