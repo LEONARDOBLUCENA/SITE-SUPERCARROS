@@ -50869,6 +50869,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-12-19T11:44:24.921Z"
+    },
+    {
+      "id": "rmxuco270nyc3hz",
+      "createdAt": "2026-12-19T11:44:50.460Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "~Michelle Secrieru",
+      "contatoCliente": "+55 54 9466-2424",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -50905,5 +50921,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T11:44:24.921Z"
+  "updatedAt": "2026-12-19T11:44:52.011Z"
 }
