@@ -51176,6 +51176,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxumk93vwek1z2",
+      "createdAt": "2026-12-19T16:21:48.955Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "Luciano Godoy",
+      "contatoCliente": "+55 51 9995-1246",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "480.00",
+      "numeroPedido": "23035",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -51212,5 +51228,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T15:36:37.290Z"
+  "updatedAt": "2026-12-19T16:21:50.064Z"
 }
