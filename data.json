@@ -50765,14 +50765,15 @@
       "nomeCliente": "joice",
       "contatoCliente": "+55 31 9531-1203",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-19",
+      "valorVenda": "274.00",
+      "numeroPedido": "23033",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-19T15:36:37.290Z"
     },
     {
       "id": "rmxtizvzvsythpl",
@@ -51211,5 +51212,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T15:13:52.519Z"
+  "updatedAt": "2026-12-19T15:36:37.290Z"
 }
