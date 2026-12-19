@@ -51126,6 +51126,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxuj5361go0cb4",
+      "createdAt": "2026-12-19T14:46:02.569Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "~Felipe Wobeto",
+      "contatoCliente": "+55 53 8142-4441",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-19",
+      "valorVenda": "800.00",
+      "numeroPedido": "23027",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51162,5 +51178,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T13:15:47.778Z"
+  "updatedAt": "2026-12-19T14:46:04.283Z"
 }
