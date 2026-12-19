@@ -50522,14 +50522,15 @@
       "nomeCliente": "Sem nome ",
       "contatoCliente": "+55 71 9378-1996",
       "origem": "Prime Gourmet",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-19",
+      "valorVenda": "508.50",
+      "numeroPedido": "23039",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-19T18:17:37.139Z"
     },
     {
       "id": "rmxt2vb1kmz25pv",
@@ -51292,5 +51293,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T18:01:24.101Z"
+  "updatedAt": "2026-12-19T18:17:37.139Z"
 }
