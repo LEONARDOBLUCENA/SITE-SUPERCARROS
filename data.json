@@ -50409,14 +50409,15 @@
       "nomeCliente": "Darliane Cordeiro",
       "contatoCliente": "+55 31 8517-9554 ",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "valorVenda": "130.15",
+      "numeroPedido": "23019",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-19T15:05:02.128Z"
     },
     {
       "id": "rmxt2rur2mfu6sk",
@@ -51194,5 +51195,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T14:46:55.617Z"
+  "updatedAt": "2026-12-19T15:05:02.128Z"
 }
