@@ -51240,6 +51240,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxuq4ajdh0xvgp",
+      "createdAt": "2026-12-19T18:01:22.777Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "~Arlete Candida",
+      "contatoCliente": "+55 33 9838-6171",
+      "origem": "VOLTA10",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51276,5 +51292,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T17:38:38.637Z"
+  "updatedAt": "2026-12-19T18:01:24.101Z"
 }
