@@ -49763,14 +49763,14 @@
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "paypal",
       "dataVenda": "2026-12-16",
-      "valorVenda": "2100.00",
+      "valorVenda": "2250.00",
       "numeroPedido": "#1619",
       "statusPagamento": "Pago",
       "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
       "compartilhado": true,
-      "updatedAt": "2026-12-16T23:00:34.529Z"
+      "updatedAt": "2026-12-19T17:20:58.190Z"
     },
     {
       "id": "rmxqsm5catt4ipj",
@@ -51244,5 +51244,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T17:01:28.638Z"
+  "updatedAt": "2026-12-19T17:20:58.190Z"
 }
