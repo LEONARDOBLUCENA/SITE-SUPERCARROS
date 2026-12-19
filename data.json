@@ -51110,6 +51110,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxufwzw26n4qt5",
+      "createdAt": "2026-12-19T13:15:46.226Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "~Guilherme Chiamulera",
+      "contatoCliente": "+55 13 98829-3136",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51146,5 +51162,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T13:15:28.808Z"
+  "updatedAt": "2026-12-19T13:15:47.778Z"
 }
