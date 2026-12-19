@@ -51208,6 +51208,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxup7gqkqtyo25",
+      "createdAt": "2026-12-19T17:35:51.164Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "~Rodrigo",
+      "contatoCliente": "+55 31 9989-3737",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51244,5 +51260,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T17:20:58.190Z"
+  "updatedAt": "2026-12-19T17:35:52.816Z"
 }
