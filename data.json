@@ -50786,6 +50786,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxtntpxo5w3sfc",
+      "createdAt": "2026-12-19T00:09:24.108Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "vitor",
+      "contatoCliente": "+55 51 9520-7175",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "morador",
+      "dataVenda": "2026-12-18",
+      "valorVenda": "448.00",
+      "numeroPedido": "23005",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -50822,5 +50838,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-18T21:54:15.142Z"
+  "updatedAt": "2026-12-19T00:09:25.951Z"
 }
