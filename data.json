@@ -50662,7 +50662,7 @@
       "id": "rmxt7kiykmsoy5l",
       "createdAt": "2026-12-18T16:34:21.308Z",
       "dataAtendimento": "2026-12-18",
-      "nomeCliente": "23001",
+      "nomeCliente": "Cristian Belusso",
       "contatoCliente": "+55 49 8808-7605",
       "origem": "Upgrade Site",
       "statusAtendimento": "Pedido finalizado",
@@ -50674,7 +50674,8 @@
       "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
-      "compartilhado": true
+      "compartilhado": true,
+      "updatedAt": "2026-12-19T00:20:53.912Z"
     },
     {
       "id": "rmxt7jfkwh2r5pl",
@@ -50839,5 +50840,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T00:16:55.921Z"
+  "updatedAt": "2026-12-19T00:20:53.912Z"
 }
