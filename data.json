@@ -50918,6 +50918,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxucv6p4jk4pyf",
+      "createdAt": "2026-12-19T11:50:22.888Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "thiago",
+      "contatoCliente": "+55 21 98905-7712",
+      "origem": "Voucher Cotas",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -50954,5 +50970,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T11:46:11.439Z"
+  "updatedAt": "2026-12-19T11:50:24.154Z"
 }
