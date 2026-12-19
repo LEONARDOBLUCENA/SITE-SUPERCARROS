@@ -50820,6 +50820,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxtout2ql0fx7l",
+      "createdAt": "2026-12-19T00:38:14.450Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "~Andre Ecco",
+      "contatoCliente": "+55 54 9949-0056",
+      "origem": "Senna",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -50856,5 +50872,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T00:36:24.117Z"
+  "updatedAt": "2026-12-19T00:38:16.105Z"
 }
