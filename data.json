@@ -50804,6 +50804,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxtose1almbhel",
+      "createdAt": "2026-12-19T00:36:21.646Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "junior",
+      "contatoCliente": "+55 12 98149-1986",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-18",
+      "valorVenda": "1770.00",
+      "numeroPedido": "23013",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -50840,5 +50856,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T00:20:53.912Z"
+  "updatedAt": "2026-12-19T00:36:24.117Z"
 }
