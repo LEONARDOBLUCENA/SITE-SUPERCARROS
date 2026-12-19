@@ -51142,6 +51142,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxuj6735yezm9u",
+      "createdAt": "2026-12-19T14:46:54.305Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "~Maria Alice Barros",
+      "contatoCliente": "+55 81 9915-5957",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-19",
+      "valorVenda": "1000.00",
+      "numeroPedido": "23025",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51178,5 +51194,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T14:46:04.283Z"
+  "updatedAt": "2026-12-19T14:46:55.617Z"
 }
