@@ -50087,15 +50087,15 @@
       "nomeCliente": "cinara",
       "contatoCliente": "+55 34 8402-8879",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Outros",
-      "produtoInteresse": "finalizou no site",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "finalizou no site carona cayman e trocou por ingresso",
       "dataVenda": "2026-12-17",
-      "valorVenda": "594.00",
-      "numeroPedido": "22947",
-      "statusPagamento": "Cancelado",
+      "valorVenda": "12.82",
+      "numeroPedido": "22963",
+      "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-17T14:18:51.266Z"
+      "updatedAt": "2026-12-19T00:16:55.921Z"
     },
     {
       "id": "rmxrmhco7af6eb7",
@@ -50839,5 +50839,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T00:14:43.687Z"
+  "updatedAt": "2026-12-19T00:16:55.921Z"
 }
