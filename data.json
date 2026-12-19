@@ -50876,7 +50876,7 @@
       "dataAtendimento": "2026-12-19",
       "nomeCliente": "~Michelle Secrieru",
       "contatoCliente": "+55 54 9466-2424",
-      "origem": "Patrocinados",
+      "origem": "Voucher Cotas",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -50884,7 +50884,8 @@
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-19T11:45:26.717Z"
     }
   ],
   "siteVendas": [
@@ -50921,5 +50922,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T11:44:52.011Z"
+  "updatedAt": "2026-12-19T11:45:26.717Z"
 }
