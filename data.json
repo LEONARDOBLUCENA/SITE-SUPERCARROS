@@ -50982,6 +50982,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxudhvvk2flxrd",
+      "createdAt": "2026-12-19T12:08:01.952Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "~Geraldo Gama",
+      "contatoCliente": "+55 84 8876-4612",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51018,5 +51034,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T12:07:25.465Z"
+  "updatedAt": "2026-12-19T12:08:03.568Z"
 }
