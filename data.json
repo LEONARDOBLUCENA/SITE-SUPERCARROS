@@ -51094,6 +51094,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxufwlaqum87s4",
+      "createdAt": "2026-12-19T13:15:27.314Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "~Quis ut Deus?",
+      "contatoCliente": "+55 24 99832-8779",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51130,5 +51146,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T13:03:33.121Z"
+  "updatedAt": "2026-12-19T13:15:28.808Z"
 }
