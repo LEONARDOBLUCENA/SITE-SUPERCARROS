@@ -51466,6 +51466,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxvsewlpd39wwo",
+      "createdAt": "2026-12-20T11:53:23.341Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "Matthews Vargas",
+      "contatoCliente": "+55 55 9607-9639",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -51502,5 +51518,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T11:53:04.633Z"
+  "updatedAt": "2026-12-20T11:53:26.953Z"
 }
