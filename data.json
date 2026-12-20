@@ -51988,6 +51988,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxweuqrfw7tjgl",
+      "createdAt": "2026-12-20T22:21:33.819Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "lara Letícia ",
+      "contatoCliente": "(99) 98536 3820",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Recuperação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52024,5 +52040,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T22:21:08.169Z"
+  "updatedAt": "2026-12-20T22:21:35.607Z"
 }
