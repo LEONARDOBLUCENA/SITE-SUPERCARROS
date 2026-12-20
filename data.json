@@ -51450,6 +51450,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxvseeuypdj24i",
+      "createdAt": "2026-12-20T11:53:00.346Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "João Almeida",
+      "contatoCliente": "+55 73 9113-2887 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -51486,5 +51502,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T11:52:47.806Z"
+  "updatedAt": "2026-12-20T11:53:04.633Z"
 }
