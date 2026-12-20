@@ -32692,15 +32692,15 @@
       "nomeCliente": "ligia",
       "contatoCliente": "+55 87 9608-4005",
       "origem": "Prime Gourmet",
-      "statusAtendimento": "Dúvidas",
-      "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "ingresso prime + master",
+      "dataVenda": "2026-12-20",
+      "valorVenda": "396.00",
+      "numeroPedido": "23091",
+      "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-10T16:28:53.541Z"
+      "updatedAt": "2026-12-20T18:29:31.310Z"
     },
     {
       "id": "rmwduxrrlysa8um",
@@ -51695,5 +51695,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T16:30:48.903Z"
+  "updatedAt": "2026-12-20T18:29:31.310Z"
 }
