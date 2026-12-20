@@ -51338,6 +51338,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxvsbu3njd4q5s",
+      "createdAt": "2026-12-20T11:51:00.131Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 31 9066-8315",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -51374,5 +51390,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T11:50:23.424Z"
+  "updatedAt": "2026-12-20T11:51:02.360Z"
 }
