@@ -51568,17 +51568,18 @@
       "id": "rmxw27bdp2a9h04",
       "createdAt": "2026-12-20T16:27:25.405Z",
       "dataAtendimento": "2026-12-20",
-      "nomeCliente": "Sem nome",
+      "nomeCliente": "Izabel ",
       "contatoCliente": "+55 62 8157-1179",
       "origem": "WhatsApp",
-      "statusAtendimento": "Dúvidas",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-20",
+      "valorVenda": "437.00",
+      "numeroPedido": "23085",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-20T18:34:08.529Z"
     },
     {
       "id": "rmxw27tjde0kck0",
@@ -51696,5 +51697,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T18:32:41.258Z"
+  "updatedAt": "2026-12-20T18:34:08.529Z"
 }
