@@ -51531,6 +51531,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxw22b4rmzjooq",
+      "createdAt": "2026-12-20T16:23:31.803Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "George Metz",
+      "contatoCliente": "+55 55 9118-4184",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51567,5 +51583,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T15:06:40.146Z"
+  "updatedAt": "2026-12-20T16:23:32.912Z"
 }
