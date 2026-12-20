@@ -51661,6 +51661,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxw7ibc50hmqtf",
+      "createdAt": "2026-12-20T18:55:56.645Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "~Júlia Régis",
+      "contatoCliente": "+55 22 98807-2128",
+      "origem": "Outro",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "laçador",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51697,5 +51713,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T18:34:08.529Z"
+  "updatedAt": "2026-12-20T18:55:57.924Z"
 }
