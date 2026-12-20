@@ -51635,7 +51635,7 @@
       "nomeCliente": "~Maximus",
       "contatoCliente": "+55 66 9991-2768",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Dúvidas",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-20",
       "valorVenda": "90.00",
@@ -51643,7 +51643,7 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-20T18:32:28.812Z"
+      "updatedAt": "2026-12-20T18:32:41.258Z"
     },
     {
       "id": "rmxw2bn1n2zd5hf",
@@ -51696,5 +51696,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T18:32:28.812Z"
+  "updatedAt": "2026-12-20T18:32:41.258Z"
 }
