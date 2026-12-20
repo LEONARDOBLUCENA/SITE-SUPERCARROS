@@ -38284,15 +38284,15 @@
       "nomeCliente": "Matheus",
       "contatoCliente": "+55 79 9806-5907",
       "origem": "Outro",
-      "statusAtendimento": "Recuperação",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "recuperação laçador",
       "dataVenda": "2026-11-25",
       "valorVenda": "649.00",
       "numeroPedido": "21867",
-      "statusPagamento": "Pendente",
+      "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-20T21:49:28.812Z"
+      "updatedAt": "2026-12-20T21:49:53.684Z"
     },
     {
       "id": "rmwwj162cye9kx7",
@@ -51960,5 +51960,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T21:49:28.812Z"
+  "updatedAt": "2026-12-20T21:49:53.684Z"
 }
