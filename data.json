@@ -51169,14 +51169,15 @@
       "nomeCliente": "José Silvestre Vieira",
       "contatoCliente": "+55 85 99990-3327",
       "origem": "Carrinho Abandonado",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "valorVenda": "316.00",
+      "numeroPedido": "23057",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-20T11:28:02.075Z"
     },
     {
       "id": "rmxumk93vwek1z2",
@@ -51293,5 +51294,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-19T18:17:37.139Z"
+  "updatedAt": "2026-12-20T11:28:02.075Z"
 }
