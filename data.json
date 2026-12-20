@@ -51880,7 +51880,7 @@
       "dataAtendimento": "2026-12-20",
       "nomeCliente": "~Leandro Arcanjo",
       "contatoCliente": "+55 88 9495-3553",
-      "origem": "Patrocinados",
+      "origem": "VOLTA10",
       "statusAtendimento": "Outros",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -51888,7 +51888,8 @@
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-20T20:26:19.602Z"
     }
   ],
   "siteVendas": [
@@ -51925,5 +51926,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T20:25:29.349Z"
+  "updatedAt": "2026-12-20T20:26:19.602Z"
 }
