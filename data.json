@@ -51726,6 +51726,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxw802l5la5kbi",
+      "createdAt": "2026-12-20T19:09:45.114Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "~Adriel Veronez",
+      "contatoCliente": "+55 16 99373-3993",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51762,5 +51778,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T19:00:28.833Z"
+  "updatedAt": "2026-12-20T19:09:46.454Z"
 }
