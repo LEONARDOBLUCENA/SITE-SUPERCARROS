@@ -51434,6 +51434,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxvse2lwjwnbt8",
+      "createdAt": "2026-12-20T11:52:44.468Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "Luana",
+      "contatoCliente": "+55 55 9923-8191 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -51470,5 +51486,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T11:52:27.576Z"
+  "updatedAt": "2026-12-20T11:52:47.806Z"
 }
