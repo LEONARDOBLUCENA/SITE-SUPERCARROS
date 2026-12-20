@@ -51774,6 +51774,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxw8d83z7ugjow",
+      "createdAt": "2026-12-20T19:19:58.799Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "luiz vasques",
+      "contatoCliente": "+55 61 8637-3902",
+      "origem": "Agendamento",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51810,5 +51826,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T19:10:37.118Z"
+  "updatedAt": "2026-12-20T19:20:00.979Z"
 }
