@@ -51873,6 +51873,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxwapfxtlaqo14",
+      "createdAt": "2026-12-20T20:25:28.049Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "~Leandro Arcanjo",
+      "contatoCliente": "+55 88 9495-3553",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Outros",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51909,5 +51925,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T20:22:27.098Z"
+  "updatedAt": "2026-12-20T20:25:29.349Z"
 }
