@@ -51258,6 +51258,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxvs94gysyhb4w",
+      "createdAt": "2026-12-20T11:48:53.602Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "Marcello Campos",
+      "contatoCliente": "+55 31 9444-8725 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -51294,5 +51310,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T11:28:02.075Z"
+  "updatedAt": "2026-12-20T11:48:56.596Z"
 }
