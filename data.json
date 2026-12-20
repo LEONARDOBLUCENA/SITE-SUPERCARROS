@@ -51290,6 +51290,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxvsa3aqb8jj7y",
+      "createdAt": "2026-12-20T11:49:38.738Z",
+      "dataAtendimento": "2026-12-19",
+      "nomeCliente": "William Vale",
+      "contatoCliente": "+55 95 9114-8154 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -51326,5 +51342,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T11:49:20.722Z"
+  "updatedAt": "2026-12-20T11:49:41.020Z"
 }
