@@ -51790,6 +51790,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxw9i4h810wy83",
+      "createdAt": "2026-12-20T19:51:46.988Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "Walid",
+      "contatoCliente": "+55 51 8301-0180",
+      "origem": "Agendamento",
+      "statusAtendimento": "Outros",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51826,5 +51842,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T19:20:00.979Z"
+  "updatedAt": "2026-12-20T19:51:48.546Z"
 }
