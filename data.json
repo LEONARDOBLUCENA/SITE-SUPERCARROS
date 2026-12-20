@@ -49122,14 +49122,15 @@
       "nomeCliente": "Adriana Morelato",
       "contatoCliente": "+55 15 99700-5858 ",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "valorVenda": "297.00",
+      "numeroPedido": "23059",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-20T15:06:40.145Z"
     },
     {
       "id": "rmxq62e8ozapqza",
@@ -51566,5 +51567,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T14:11:58.572Z"
+  "updatedAt": "2026-12-20T15:06:40.146Z"
 }
