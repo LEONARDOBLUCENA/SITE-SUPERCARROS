@@ -52043,7 +52043,7 @@
       "dataAtendimento": "2026-12-20",
       "nomeCliente": "julia",
       "contatoCliente": "+55 21 98268-8843",
-      "origem": "WhatsApp",
+      "origem": "Prime Gourmet",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -52051,7 +52051,8 @@
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-20T22:54:07.329Z"
     },
     {
       "id": "rmxwfzw95urd514",
@@ -52104,5 +52105,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T22:53:35.255Z"
+  "updatedAt": "2026-12-20T22:54:07.329Z"
 }
