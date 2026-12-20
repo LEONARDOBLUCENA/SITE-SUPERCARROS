@@ -51940,6 +51940,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxwessne42tgzn",
+      "createdAt": "2026-12-20T22:20:02.954Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "Gabriela Nunes",
+      "contatoCliente": "+55 21 97517-1092",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51976,5 +51992,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T22:07:17.176Z"
+  "updatedAt": "2026-12-20T22:20:05.078Z"
 }
