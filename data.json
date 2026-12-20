@@ -52020,6 +52020,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxwfidg0xpgn20",
+      "createdAt": "2026-12-20T22:39:56.304Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 44 9723-7080",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52056,5 +52072,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T22:22:05.781Z"
+  "updatedAt": "2026-12-20T22:39:59.262Z"
 }
