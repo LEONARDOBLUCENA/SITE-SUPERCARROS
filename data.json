@@ -52004,6 +52004,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxweve748fxoyl",
+      "createdAt": "2026-12-20T22:22:04.192Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "Lucas Oliveira",
+      "contatoCliente": "(33) 99801 4034",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Recuperação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52040,5 +52056,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T22:21:35.607Z"
+  "updatedAt": "2026-12-20T22:22:05.781Z"
 }
