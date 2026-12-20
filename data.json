@@ -52085,6 +52085,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxwgoh4c36v34b",
+      "createdAt": "2026-12-20T23:12:40.620Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "~Cassiano Morais",
+      "contatoCliente": "+55 54 8428-5983",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52121,5 +52137,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T22:58:36.560Z"
+  "updatedAt": "2026-12-20T23:12:42.572Z"
 }
