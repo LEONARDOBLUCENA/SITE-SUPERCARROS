@@ -51924,6 +51924,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxwecch88x8fqw",
+      "createdAt": "2026-12-20T22:07:15.500Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "isadora",
+      "contatoCliente": "+55 31 9794-1140",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -51960,5 +51976,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T21:49:53.684Z"
+  "updatedAt": "2026-12-20T22:07:17.176Z"
 }
