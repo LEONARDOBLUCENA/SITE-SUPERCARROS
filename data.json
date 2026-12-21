@@ -52167,6 +52167,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxxakclmyk7miy",
+      "createdAt": "2026-12-21T13:09:16.618Z",
+      "dataAtendimento": "2026-12-21",
+      "nomeCliente": "Gustavo Jose Padula De Souza",
+      "contatoCliente": "+55 31 99791-5157",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -52203,5 +52219,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-21T13:08:16.280Z"
+  "updatedAt": "2026-12-21T13:09:18.739Z"
 }
