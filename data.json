@@ -51463,11 +51463,12 @@
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
+      "valorVenda": "282.15",
+      "numeroPedido": "23143",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-21T12:28:48.456Z"
     },
     {
       "id": "rmxvsewlpd39wwo",
@@ -52170,5 +52171,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-21T02:43:54.279Z"
+  "updatedAt": "2026-12-21T12:28:48.456Z"
 }
