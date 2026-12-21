@@ -52101,6 +52101,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxwm8bgb1bsd85",
+      "createdAt": "2026-12-21T01:48:04.475Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "richard bastos",
+      "contatoCliente": "+55 31 9342-6355",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-20",
+      "valorVenda": "1550.00",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52137,5 +52153,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-20T23:12:42.572Z"
+  "updatedAt": "2026-12-21T01:48:06.940Z"
 }
