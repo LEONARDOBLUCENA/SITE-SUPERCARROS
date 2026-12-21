@@ -52108,15 +52108,16 @@
       "dataAtendimento": "2026-12-20",
       "nomeCliente": "richard bastos",
       "contatoCliente": "+55 31 9342-6355",
-      "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-20",
       "valorVenda": "1550.00",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "numeroPedido": "23127",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-21T02:13:20.870Z"
     },
     {
       "id": "rmxwmi9te1vvr48",
@@ -52169,5 +52170,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-21T01:55:52.038Z"
+  "updatedAt": "2026-12-21T02:13:20.871Z"
 }
