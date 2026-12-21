@@ -52215,6 +52215,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxxkii9smm90vj",
+      "createdAt": "2026-12-21T17:47:46.816Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "Natalia Nunes Lima",
+      "contatoCliente": "+55 31 8240-9270",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "130.15",
+      "numeroPedido": "23111",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -52251,5 +52267,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-21T16:22:42.355Z"
+  "updatedAt": "2026-12-21T17:47:48.157Z"
 }
