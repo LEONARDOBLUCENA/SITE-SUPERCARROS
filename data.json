@@ -52231,6 +52231,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxxnff5wonr1zg",
+      "createdAt": "2026-12-21T19:09:21.668Z",
+      "dataAtendimento": "2026-12-21",
+      "nomeCliente": "Lucas",
+      "contatoCliente": "+55 48 9619-2636 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "297.00",
+      "numeroPedido": "23163",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -52267,5 +52283,5 @@
       "updatedAt": "2026-12-21T18:35:53.714Z"
     }
   ],
-  "updatedAt": "2026-12-21T18:35:53.714Z"
+  "updatedAt": "2026-12-21T19:09:22.940Z"
 }
