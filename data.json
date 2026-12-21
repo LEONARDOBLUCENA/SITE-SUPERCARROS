@@ -52113,11 +52113,11 @@
       "produtoInteresse": "",
       "dataVenda": "2026-12-20",
       "valorVenda": "1550.00",
-      "numeroPedido": "23127",
+      "numeroPedido": "23129",
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-21T02:13:20.870Z"
+      "updatedAt": "2026-12-21T02:43:54.279Z"
     },
     {
       "id": "rmxwmi9te1vvr48",
@@ -52170,5 +52170,5 @@
       "updatedAt": "2026-12-17T16:46:09.061Z"
     }
   ],
-  "updatedAt": "2026-12-21T02:13:20.871Z"
+  "updatedAt": "2026-12-21T02:43:54.279Z"
 }
