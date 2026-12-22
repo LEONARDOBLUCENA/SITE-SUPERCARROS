@@ -52311,6 +52311,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxypvtvxaloi2q",
+      "createdAt": "2026-12-22T13:05:52.653Z",
+      "dataAtendimento": "2026-12-22",
+      "nomeCliente": "tinoquinho",
+      "contatoCliente": "+55 84 8795-5049",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52347,5 +52363,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-22T13:04:58.544Z"
+  "updatedAt": "2026-12-22T13:05:53.827Z"
 }
