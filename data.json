@@ -52362,6 +52362,24 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-12-22T16:12:23.698Z"
+    },
+    {
+      "id": "rmxz1cg4yjh5dzi",
+      "createdAt": "2026-12-22T18:26:43.762Z",
+      "dataAtendimento": "2026-12-22",
+      "nomeCliente": "Milena",
+      "contatoCliente": "+55 41 9177-7532",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-22",
+      "valorVenda": "80.00",
+      "numeroPedido": "+55 41 9177-7532",
+      "statusPagamento": "Pago",
+      "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
+      "vendedora": "bruna",
+      "vendedoraFinalizou": "gisele",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -52398,5 +52416,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-22T18:20:49.584Z"
+  "updatedAt": "2026-12-22T18:26:44.691Z"
 }
