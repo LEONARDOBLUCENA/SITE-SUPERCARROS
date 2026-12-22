@@ -52352,14 +52352,15 @@
       "nomeCliente": "~Daniel Delmonego Santos",
       "contatoCliente": "+55 47 9978-1013",
       "origem": "Senna",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-22",
       "valorVenda": "661.50",
       "numeroPedido": "#23181",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-22T16:12:04.890Z"
     }
   ],
   "siteVendas": [
@@ -52396,5 +52397,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-22T16:11:27.794Z"
+  "updatedAt": "2026-12-22T16:12:04.890Z"
 }
