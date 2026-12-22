@@ -52247,6 +52247,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmxyopelodsqdeh",
+      "createdAt": "2026-12-22T12:32:53.292Z",
+      "dataAtendimento": "2026-12-20",
+      "nomeCliente": "~Adriano Ferrarini",
+      "contatoCliente": "+55 41 8853-8713",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52283,5 +52299,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-22T12:12:42.583Z"
+  "updatedAt": "2026-12-22T12:32:54.181Z"
 }
