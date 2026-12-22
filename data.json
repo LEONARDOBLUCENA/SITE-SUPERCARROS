@@ -52279,6 +52279,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxypuanma9gsx4",
+      "createdAt": "2026-12-22T13:04:41.074Z",
+      "dataAtendimento": "2026-12-22",
+      "nomeCliente": "~Marcela",
+      "contatoCliente": "+55 81 8910-0003",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52315,5 +52331,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-22T12:44:12.180Z"
+  "updatedAt": "2026-12-22T13:04:42.065Z"
 }
