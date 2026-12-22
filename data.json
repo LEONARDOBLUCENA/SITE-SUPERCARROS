@@ -52380,6 +52380,22 @@
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
       "compartilhado": true
+    },
+    {
+      "id": "rmxz2xjxlzdalp3",
+      "createdAt": "2026-12-22T19:11:08.073Z",
+      "dataAtendimento": "2026-12-22",
+      "nomeCliente": "patricia",
+      "contatoCliente": "+598 91 000 813",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-22",
+      "valorVenda": "567.00",
+      "numeroPedido": "",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52416,5 +52432,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-22T18:26:44.691Z"
+  "updatedAt": "2026-12-22T19:11:09.528Z"
 }
