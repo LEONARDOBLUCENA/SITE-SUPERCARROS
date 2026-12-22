@@ -52343,6 +52343,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxytn2iuxiuqte",
+      "createdAt": "2026-12-22T14:51:02.406Z",
+      "dataAtendimento": "2026-12-22",
+      "nomeCliente": "~Daniel Delmonego Santos",
+      "contatoCliente": "+55 47 9978-1013",
+      "origem": "Senna",
+      "statusAtendimento": "Link enviado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-22",
+      "valorVenda": "661.50",
+      "numeroPedido": "#23181",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52379,5 +52395,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-22T13:08:25.097Z"
+  "updatedAt": "2026-12-22T14:51:03.818Z"
 }
