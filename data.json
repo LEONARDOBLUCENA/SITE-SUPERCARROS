@@ -52303,14 +52303,15 @@
       "nomeCliente": "eduardo",
       "contatoCliente": "+55 13 99624-0200",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-22",
+      "valorVenda": "980.00",
+      "numeroPedido": "23179",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-22T16:11:27.794Z"
     },
     {
       "id": "rmxypvtvxaloi2q",
@@ -52395,5 +52396,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-22T14:51:03.818Z"
+  "updatedAt": "2026-12-22T16:11:27.794Z"
 }
