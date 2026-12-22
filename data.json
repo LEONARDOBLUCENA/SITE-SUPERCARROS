@@ -52327,6 +52327,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxypz2moevnzsh",
+      "createdAt": "2026-12-22T13:08:23.952Z",
+      "dataAtendimento": "2026-12-22",
+      "nomeCliente": "~Beatriz Murro",
+      "contatoCliente": "+55 21 99693-6246",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52363,5 +52379,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-22T13:05:53.827Z"
+  "updatedAt": "2026-12-22T13:08:25.097Z"
 }
