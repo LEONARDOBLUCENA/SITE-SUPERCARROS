@@ -50073,14 +50073,15 @@
       "nomeCliente": "amanda",
       "contatoCliente": "+55 47 9770-2692",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Link enviado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
+      "dataVenda": "2026-12-22",
+      "valorVenda": "750.00",
+      "numeroPedido": "23183",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-22T17:31:23.128Z"
     },
     {
       "id": "rmxrm874r9k8uzb",
@@ -52397,5 +52398,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-22T16:12:23.698Z"
+  "updatedAt": "2026-12-22T17:31:23.129Z"
 }
