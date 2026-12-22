@@ -52263,6 +52263,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxyp3xocsgi3i5",
+      "createdAt": "2026-12-22T12:44:11.196Z",
+      "dataAtendimento": "2026-12-22",
+      "nomeCliente": "~David Castro",
+      "contatoCliente": "+55 55 9986-0277",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52299,5 +52315,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-22T12:32:54.181Z"
+  "updatedAt": "2026-12-22T12:44:12.180Z"
 }
