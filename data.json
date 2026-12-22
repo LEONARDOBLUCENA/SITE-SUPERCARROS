@@ -52295,6 +52295,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmxypun73ahiigi",
+      "createdAt": "2026-12-22T13:04:57.327Z",
+      "dataAtendimento": "2026-12-22",
+      "nomeCliente": "eduardo",
+      "contatoCliente": "+55 13 99624-0200",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52331,5 +52347,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-22T13:04:42.065Z"
+  "updatedAt": "2026-12-22T13:04:58.544Z"
 }
