@@ -44393,15 +44393,15 @@
       "nomeCliente": "cleyton",
       "contatoCliente": "+55 47 9911-2688",
       "origem": "WhatsApp",
-      "statusAtendimento": "Em negociação",
+      "statusAtendimento": "Recuperação",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-23",
+      "valorVenda": "850.00",
+      "numeroPedido": "23225",
+      "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-10T00:09:30.657Z"
+      "updatedAt": "2026-12-23T18:04:41.943Z"
     },
     {
       "id": "rmxg6hpanf1ewv2",
@@ -52806,5 +52806,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T17:35:48.898Z"
+  "updatedAt": "2026-12-23T18:04:41.943Z"
 }
