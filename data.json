@@ -52722,6 +52722,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy0expxly8xm3e",
+      "createdAt": "2026-12-23T17:34:57.417Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 55 9104-2581",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -52758,5 +52774,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T17:34:43.161Z"
+  "updatedAt": "2026-12-23T17:35:00.893Z"
 }
