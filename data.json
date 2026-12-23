@@ -52592,6 +52592,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy08ztebehx8kc",
+      "createdAt": "2026-12-23T14:48:37.523Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "~Rodrigo Ferreira",
+      "contatoCliente": "+55 11 94797-8980",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Link enviado",
+      "produtoInteresse": "",
+      "dataVenda": "20206-12-23",
+      "valorVenda": "1400.00",
+      "numeroPedido": "23205",
+      "statusPagamento": "Pendente",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52628,5 +52644,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T13:52:11.346Z"
+  "updatedAt": "2026-12-23T14:48:39.115Z"
 }
