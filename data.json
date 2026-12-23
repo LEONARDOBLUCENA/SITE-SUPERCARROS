@@ -52495,6 +52495,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy025yhtynapjh",
+      "createdAt": "2026-12-23T11:37:26.753Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "felipe",
+      "contatoCliente": "+55 11 98932-0656",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52531,5 +52547,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T11:31:33.801Z"
+  "updatedAt": "2026-12-23T11:37:28.031Z"
 }
