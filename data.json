@@ -52674,6 +52674,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy0ewlq3kvn1zi",
+      "createdAt": "2026-12-23T17:34:05.307Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "Juan",
+      "contatoCliente": "+55 37 9956-0809 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -52710,5 +52726,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T17:33:52.294Z"
+  "updatedAt": "2026-12-23T17:34:08.214Z"
 }
