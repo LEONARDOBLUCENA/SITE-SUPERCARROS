@@ -52447,6 +52447,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy01ur1cvzoqgy",
+      "createdAt": "2026-12-23T11:28:43.872Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "Isael",
+      "contatoCliente": "+55 15 98170-1377",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52483,5 +52499,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T11:27:24.089Z"
+  "updatedAt": "2026-12-23T11:28:45.066Z"
 }
