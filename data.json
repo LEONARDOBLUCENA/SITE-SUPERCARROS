@@ -52511,6 +52511,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy027eaz76kdqx",
+      "createdAt": "2026-12-23T11:38:33.899Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "magno",
+      "contatoCliente": "+55 22 99819-6685",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52547,5 +52563,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T11:37:28.031Z"
+  "updatedAt": "2026-12-23T11:38:35.198Z"
 }
