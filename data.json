@@ -52463,6 +52463,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy01xwae3x0bs2",
+      "createdAt": "2026-12-23T11:31:10.646Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "jorge",
+      "contatoCliente": "+55 71 9355-6265",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52499,5 +52515,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T11:28:45.066Z"
+  "updatedAt": "2026-12-23T11:31:11.658Z"
 }
