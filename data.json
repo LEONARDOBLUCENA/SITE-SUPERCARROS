@@ -52388,16 +52388,16 @@
       "dataAtendimento": "2026-12-22",
       "nomeCliente": "patricia",
       "contatoCliente": "+598 91 000 813",
-      "origem": "Senna",
+      "origem": "Evento",
       "statusAtendimento": "Pedido finalizado",
-      "produtoInteresse": "",
+      "produtoInteresse": "superpass",
       "dataVenda": "2026-12-22",
       "valorVenda": "567.00",
       "numeroPedido": "#1615",
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-22T19:19:30.321Z"
+      "updatedAt": "2026-12-23T16:55:14.025Z"
     },
     {
       "id": "rmxz3rk1p6bmzhl",
@@ -52694,5 +52694,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T16:53:31.978Z"
+  "updatedAt": "2026-12-23T16:55:14.025Z"
 }
