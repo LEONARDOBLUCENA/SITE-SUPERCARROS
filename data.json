@@ -52658,6 +52658,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-12-23T16:53:31.978Z"
+    },
+    {
+      "id": "rmy0ew9sm6k05uy",
+      "createdAt": "2026-12-23T17:33:49.846Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "Diego Pinsker",
+      "contatoCliente": "+54 9 3794 63-8955 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -52694,5 +52710,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T16:55:14.025Z"
+  "updatedAt": "2026-12-23T17:33:52.294Z"
 }
