@@ -52479,6 +52479,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy01ycyhdubboc",
+      "createdAt": "2026-12-23T11:31:32.249Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "Lua",
+      "contatoCliente": "+55 75 9156-5110",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52515,5 +52531,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T11:31:11.658Z"
+  "updatedAt": "2026-12-23T11:31:33.801Z"
 }
