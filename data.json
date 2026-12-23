@@ -48752,14 +48752,15 @@
       "nomeCliente": "Sem nome",
       "contatoCliente": "+55 55 9974-7185",
       "origem": "WhatsApp",
-      "statusAtendimento": "Dúvidas",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-22",
+      "valorVenda": "1650.00",
+      "numeroPedido": "23189",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-23T13:32:26.889Z"
     },
     {
       "id": "rmxouiovpllrfmk",
@@ -52611,5 +52612,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T11:40:47.606Z"
+  "updatedAt": "2026-12-23T13:32:26.889Z"
 }
