@@ -52649,14 +52649,15 @@
       "nomeCliente": "Carli",
       "contatoCliente": "+54 9 2974 72-0912",
       "origem": "Evento",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-23",
       "valorVenda": "594.00",
       "numeroPedido": "#1617",
-      "statusPagamento": "",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-23T16:53:31.978Z"
     }
   ],
   "siteVendas": [
@@ -52693,5 +52694,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T16:53:08.750Z"
+  "updatedAt": "2026-12-23T16:53:31.978Z"
 }
