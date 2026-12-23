@@ -15661,7 +15661,7 @@
       "dataAtendimento": "2026-10-03",
       "nomeCliente": "Breno",
       "contatoCliente": "+55 62 8267-6573",
-      "origem": "WhatsApp",
+      "origem": "Cara de Mau",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -15670,7 +15670,7 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-10-03T18:46:26.080Z"
+      "updatedAt": "2026-12-23T11:27:24.089Z"
     },
     {
       "id": "rmusqi6sjg31hph",
@@ -52483,5 +52483,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T11:24:48.364Z"
+  "updatedAt": "2026-12-23T11:27:24.089Z"
 }
