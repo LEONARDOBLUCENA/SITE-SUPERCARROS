@@ -52738,6 +52738,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy0eyaks3x8cz5",
+      "createdAt": "2026-12-23T17:35:24.173Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "Felipe Cândido",
+      "contatoCliente": "+55 66 9227-2174 ",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -52774,5 +52790,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T17:35:00.893Z"
+  "updatedAt": "2026-12-23T17:35:28.000Z"
 }
