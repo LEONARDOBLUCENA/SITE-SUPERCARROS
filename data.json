@@ -52770,6 +52770,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy0k955g5pk6ev",
+      "createdAt": "2026-12-23T20:03:48.436Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "Jean",
+      "contatoCliente": "+55 11 95035-3471 ",
+      "origem": "VOLTA10",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "296.26",
+      "numeroPedido": "23231",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -52806,5 +52822,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T18:26:35.867Z"
+  "updatedAt": "2026-12-23T20:03:49.878Z"
 }
