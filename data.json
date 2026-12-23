@@ -52543,6 +52543,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy029sa1q73bdu",
+      "createdAt": "2026-12-23T11:40:25.321Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "~Manoel Eudâmidas D. II",
+      "contatoCliente": "+55 89 8113-0313",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52579,5 +52595,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T11:39:00.722Z"
+  "updatedAt": "2026-12-23T11:40:26.769Z"
 }
