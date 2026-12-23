@@ -52690,6 +52690,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy0ewxnftoe9q8",
+      "createdAt": "2026-12-23T17:34:20.763Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "Luana",
+      "contatoCliente": "+55 62 8532-0505 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -52726,5 +52742,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T17:34:08.214Z"
+  "updatedAt": "2026-12-23T17:34:22.530Z"
 }
