@@ -52706,6 +52706,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy0exde0n1lavu",
+      "createdAt": "2026-12-23T17:34:41.160Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "Alice Barbosa",
+      "contatoCliente": "+55 21 95100-9292 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -52742,5 +52758,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T17:34:22.530Z"
+  "updatedAt": "2026-12-23T17:34:43.161Z"
 }
