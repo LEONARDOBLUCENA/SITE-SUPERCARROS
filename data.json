@@ -52882,6 +52882,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy0wgpnl4lsr9p",
+      "createdAt": "2026-12-24T01:45:36.993Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "Santiago",
+      "contatoCliente": "+55 19 97407-2454",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52918,5 +52934,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T01:45:16.288Z"
+  "updatedAt": "2026-12-24T01:45:38.889Z"
 }
