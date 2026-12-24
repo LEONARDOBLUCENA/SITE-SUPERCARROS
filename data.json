@@ -53127,6 +53127,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy1l1i6dosug42",
+      "createdAt": "2026-12-24T13:13:37.861Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "Fabiana Dieger ",
+      "contatoCliente": "+55 65 9958-3172 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "179.00",
+      "numeroPedido": "23251",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53163,5 +53179,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T11:04:33.382Z"
+  "updatedAt": "2026-12-24T13:13:39.564Z"
 }
