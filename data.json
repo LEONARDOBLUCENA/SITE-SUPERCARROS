@@ -53479,6 +53479,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy1s21cplq01w4",
+      "createdAt": "2026-12-24T16:30:00.025Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "Oliveirashow",
+      "contatoCliente": "+55 44 9877-4575 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53515,5 +53531,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T16:29:45.747Z"
+  "updatedAt": "2026-12-24T16:30:01.439Z"
 }
