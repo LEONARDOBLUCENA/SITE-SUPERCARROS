@@ -53511,6 +53511,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy1s2qrt6pj6hm",
+      "createdAt": "2026-12-24T16:30:32.969Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "Kaio",
+      "contatoCliente": "+55 11 97777-0093 ",
+      "origem": "VOLTA10",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53547,5 +53563,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T16:30:14.778Z"
+  "updatedAt": "2026-12-24T16:30:34.335Z"
 }
