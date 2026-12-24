@@ -53495,6 +53495,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy1s2bt7ms2zmu",
+      "createdAt": "2026-12-24T16:30:13.579Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "Dr. Luan Inácio",
+      "contatoCliente": "+55 75 8105-7620 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53531,5 +53547,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T16:30:01.439Z"
+  "updatedAt": "2026-12-24T16:30:14.778Z"
 }
