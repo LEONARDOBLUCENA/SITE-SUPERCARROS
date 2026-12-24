@@ -52898,6 +52898,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy0wh5c1he7s02",
+      "createdAt": "2026-12-24T01:45:57.313Z",
+      "dataAtendimento": "2026-12-22",
+      "nomeCliente": "~Enzo Dolabela Itaborahy",
+      "contatoCliente": "+55 31 9750-4485",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52934,5 +52950,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T01:45:38.889Z"
+  "updatedAt": "2026-12-24T01:45:58.485Z"
 }
