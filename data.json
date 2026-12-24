@@ -53869,6 +53869,24 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy24duu9t15cng",
+      "createdAt": "2026-12-24T22:15:06.849Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "santiago",
+      "contatoCliente": "+55 19 97407-2454",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-24",
+      "valorVenda": "639.50",
+      "numeroPedido": "23247",
+      "statusPagamento": "Pago",
+      "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
+      "vendedora": "gisele",
+      "vendedoraFinalizou": "bruna",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -53905,5 +53923,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-24T22:10:37.806Z"
+  "updatedAt": "2026-12-24T22:15:08.680Z"
 }
