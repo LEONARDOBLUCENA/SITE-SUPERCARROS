@@ -52866,6 +52866,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy0wg8rgj1vl51",
+      "createdAt": "2026-12-24T01:45:15.100Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "marcus",
+      "contatoCliente": "+55 11 97883-0161",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52902,5 +52918,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T01:44:36.396Z"
+  "updatedAt": "2026-12-24T01:45:16.288Z"
 }
