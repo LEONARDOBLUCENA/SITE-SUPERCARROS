@@ -53075,7 +53075,8 @@
       "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
-      "compartilhado": true
+      "compartilhado": true,
+      "updatedAt": "2026-12-24T02:16:58.781Z"
     }
   ],
   "siteVendas": [
@@ -53112,5 +53113,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T02:09:59.671Z"
+  "updatedAt": "2026-12-24T02:16:58.781Z"
 }
