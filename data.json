@@ -53873,6 +53873,24 @@
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
       "compartilhado": true
+    },
+    {
+      "id": "rmy24k6zb26yr58",
+      "createdAt": "2026-12-24T22:20:02.519Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "adriana",
+      "contatoCliente": "54) 99602-5515 ",
+      "origem": "Senna",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-24",
+      "valorVenda": "378.00",
+      "numeroPedido": "23259",
+      "statusPagamento": "Pago",
+      "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
+      "vendedora": "gisele",
+      "vendedoraFinalizou": "bruna",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -53909,5 +53927,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-24T22:17:36.496Z"
+  "updatedAt": "2026-12-24T22:20:04.575Z"
 }
