@@ -53624,6 +53624,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy1viyzavpo8e2",
+      "createdAt": "2026-12-24T18:07:08.950Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "vivia",
+      "contatoCliente": "+55 41 9128-1572",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -53660,5 +53676,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-24T18:06:45.396Z"
+  "updatedAt": "2026-12-24T18:07:11.053Z"
 }
