@@ -52930,6 +52930,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy0whzwmi9gdr6",
+      "createdAt": "2026-12-24T01:46:36.934Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "~Cássio Schive",
+      "contatoCliente": "+55 55 9939-0461",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52966,5 +52982,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T01:46:22.068Z"
+  "updatedAt": "2026-12-24T01:46:38.767Z"
 }
