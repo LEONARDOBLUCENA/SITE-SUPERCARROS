@@ -53143,6 +53143,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy1nfl8y5obx0a",
+      "createdAt": "2026-12-24T14:20:34.258Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "Adriana Patricia Rodrigues",
+      "contatoCliente": "(54) 99602-5515",
+      "origem": "Senna",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "359.10",
+      "numeroPedido": "23259",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53179,5 +53195,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T13:13:39.564Z"
+  "updatedAt": "2026-12-24T14:20:35.552Z"
 }
