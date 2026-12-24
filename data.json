@@ -53239,6 +53239,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy1par2gkuqezo",
+      "createdAt": "2026-12-24T15:12:47.752Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "Adriana",
+      "contatoCliente": "+55 54 9602-5515",
+      "origem": "Senna",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -53275,5 +53291,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T15:08:20.689Z"
+  "updatedAt": "2026-12-24T15:12:49.322Z"
 }
