@@ -53223,6 +53223,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy1p4zr4zeimwb",
+      "createdAt": "2026-12-24T15:08:19.072Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "leticia",
+      "contatoCliente": "+55 83 8668-2419",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -53259,5 +53275,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T14:48:41.869Z"
+  "updatedAt": "2026-12-24T15:08:20.689Z"
 }
