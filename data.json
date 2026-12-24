@@ -53560,6 +53560,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy1ts2zllhzs5v",
+      "createdAt": "2026-12-24T17:18:14.817Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "Monica Vogel",
+      "contatoCliente": "(51) 98441-9670",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53596,5 +53612,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T17:16:28.400Z"
+  "updatedAt": "2026-12-24T17:18:16.894Z"
 }
