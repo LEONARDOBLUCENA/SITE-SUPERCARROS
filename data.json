@@ -53351,6 +53351,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy1ry69gq4qyd8",
+      "createdAt": "2026-12-24T16:26:59.764Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "Igor Pontes",
+      "contatoCliente": "+55 41 9826-1049 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53387,5 +53403,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T16:26:43.572Z"
+  "updatedAt": "2026-12-24T16:27:01.387Z"
 }
