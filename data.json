@@ -48569,22 +48569,6 @@
       "vendedora": "gisele"
     },
     {
-      "id": "rmxookt4304tqbo",
-      "createdAt": "2026-12-15T12:31:37.059Z",
-      "dataAtendimento": "2026-12-15",
-      "nomeCliente": "~Ewerton Oliveira",
-      "contatoCliente": "+55 81 9790-0877",
-      "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
-      "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
-      "observacao": "",
-      "vendedora": "gisele"
-    },
-    {
       "id": "rmxoola0zgtfsf1",
       "createdAt": "2026-12-15T12:31:58.979Z",
       "dataAtendimento": "2026-12-15",
@@ -53907,5 +53891,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-24T22:15:15.242Z"
+  "updatedAt": "2026-12-24T22:16:58.012Z"
 }
