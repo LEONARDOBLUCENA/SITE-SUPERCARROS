@@ -53271,6 +53271,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy1ruqdara52r8",
+      "createdAt": "2026-12-24T16:24:19.198Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "Dra. Christian Lima",
+      "contatoCliente": "+55 43 9994-1817 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "1092.50",
+      "numeroPedido": "23273",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53307,5 +53323,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T15:22:59.833Z"
+  "updatedAt": "2026-12-24T16:24:20.987Z"
 }
