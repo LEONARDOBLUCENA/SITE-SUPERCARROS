@@ -53860,7 +53860,7 @@
     {
       "id": "rmy24h0nxhdn715",
       "createdAt": "2026-12-24T22:17:34.365Z",
-      "dataAtendimento": "2026-12-24",
+      "dataAtendimento": "2026-12-15",
       "nomeCliente": "ewerton",
       "contatoCliente": "+55 81 9790-0877",
       "origem": "WhatsApp",
@@ -53873,7 +53873,8 @@
       "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
-      "compartilhado": true
+      "compartilhado": true,
+      "updatedAt": "2026-12-24T22:21:39.004Z"
     },
     {
       "id": "rmy24k6zb26yr58",
@@ -53928,5 +53929,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-24T22:20:43.724Z"
+  "updatedAt": "2026-12-24T22:21:39.005Z"
 }
