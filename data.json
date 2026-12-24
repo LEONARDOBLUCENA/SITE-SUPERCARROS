@@ -52799,10 +52799,11 @@
       "produtoInteresse": "",
       "dataVenda": "2026-12-23",
       "valorVenda": "1050.00",
-      "numeroPedido": "23035",
+      "numeroPedido": "23235",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-24T11:02:08.452Z"
     },
     {
       "id": "rmy0wegi7pesl2g",
@@ -53146,5 +53147,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T11:01:49.042Z"
+  "updatedAt": "2026-12-24T11:02:08.452Z"
 }
