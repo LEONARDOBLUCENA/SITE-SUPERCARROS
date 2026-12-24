@@ -53159,6 +53159,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy1nty30q5oe8e",
+      "createdAt": "2026-12-24T14:31:44.076Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "jander",
+      "contatoCliente": "+55 54 9685-5803",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -53195,5 +53211,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T14:20:35.552Z"
+  "updatedAt": "2026-12-24T14:31:45.346Z"
 }
