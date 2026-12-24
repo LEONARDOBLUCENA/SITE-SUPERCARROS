@@ -53431,6 +53431,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy1s0ce5livjus",
+      "createdAt": "2026-12-24T16:28:41.021Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "Lucas Avelino",
+      "contatoCliente": "+55 16 99737-1998 ",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53467,5 +53483,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T16:28:25.295Z"
+  "updatedAt": "2026-12-24T16:28:42.841Z"
 }
