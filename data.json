@@ -53770,6 +53770,22 @@
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
       "compartilhado": true
+    },
+    {
+      "id": "rmy1znyoykpquz8",
+      "createdAt": "2026-12-24T20:03:00.322Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "lorena",
+      "contatoCliente": "+54 9 11 4400-2375",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -53806,5 +53822,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-24T19:48:39.289Z"
+  "updatedAt": "2026-12-24T20:03:02.657Z"
 }
