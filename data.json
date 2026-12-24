@@ -53303,6 +53303,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy1rwzkchqde2s",
+      "createdAt": "2026-12-24T16:26:04.428Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "Marcelo",
+      "contatoCliente": "+55 62 8254-5010 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53339,5 +53355,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T16:25:52.523Z"
+  "updatedAt": "2026-12-24T16:26:05.849Z"
 }
