@@ -52994,6 +52994,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy0wqg5cad3w75",
+      "createdAt": "2026-12-24T01:53:11.232Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "emir",
+      "contatoCliente": "+55 21 99966-2904",
+      "origem": "",
+      "statusAtendimento": "Link enviado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-23",
+      "valorVenda": "749.50",
+      "numeroPedido": "23221",
+      "statusPagamento": "Pendente",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -53030,5 +53046,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T01:48:03.021Z"
+  "updatedAt": "2026-12-24T01:53:12.415Z"
 }
