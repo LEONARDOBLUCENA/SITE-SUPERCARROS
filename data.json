@@ -53026,6 +53026,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy0wv81e5hqtvi",
+      "createdAt": "2026-12-24T01:56:54.002Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "ERIC",
+      "contatoCliente": "+55 11 91218-9084",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -53062,5 +53078,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T01:56:25.840Z"
+  "updatedAt": "2026-12-24T01:56:55.672Z"
 }
