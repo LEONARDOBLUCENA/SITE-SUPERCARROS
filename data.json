@@ -52802,6 +52802,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy0wegi7pesl2g",
+      "createdAt": "2026-12-24T01:43:51.823Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "marcondes",
+      "contatoCliente": "+55 66 9967-6541",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52838,5 +52854,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-23T22:07:09.683Z"
+  "updatedAt": "2026-12-24T01:43:53.297Z"
 }
