@@ -49399,17 +49399,18 @@
       "id": "rmxq6ayz3byhs1p",
       "createdAt": "2026-12-16T13:35:37.359Z",
       "dataAtendimento": "2026-12-16",
-      "nomeCliente": "Sem nome ",
+      "nomeCliente": "Moises",
       "contatoCliente": "+55 11 98852-0948",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "valorVenda": "3192.00",
+      "numeroPedido": "23237",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-24T11:01:49.042Z"
     },
     {
       "id": "rmxq6bfmxuoyda0",
@@ -53145,5 +53146,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T03:24:03.855Z"
+  "updatedAt": "2026-12-24T11:01:49.042Z"
 }
