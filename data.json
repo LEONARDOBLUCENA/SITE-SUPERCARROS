@@ -53828,14 +53828,15 @@
       "nomeCliente": "~~júlia chiesa",
       "contatoCliente": "+55 47 8489-7844",
       "origem": "WhatsApp",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-24",
       "valorVenda": "580.00",
       "numeroPedido": "23293",
-      "statusPagamento": "Pendente",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-24T22:04:25.547Z"
     },
     {
       "id": "rmy23vwbh09jcwc",
@@ -53888,5 +53889,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-24T22:01:10.816Z"
+  "updatedAt": "2026-12-24T22:04:25.547Z"
 }
