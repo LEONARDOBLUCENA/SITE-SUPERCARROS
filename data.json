@@ -53111,6 +53111,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy1gfdawukr9o5",
+      "createdAt": "2026-12-24T11:04:26.648Z",
+      "dataAtendimento": "2026-12-18",
+      "nomeCliente": "Heitor",
+      "contatoCliente": "+55 21 99746-9527",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "2650.00",
+      "numeroPedido": "23201",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53147,5 +53163,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T11:02:08.452Z"
+  "updatedAt": "2026-12-24T11:04:33.382Z"
 }
