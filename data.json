@@ -53010,6 +53010,22 @@
       "statusPagamento": "Pendente",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy0wulf8oa79rf",
+      "createdAt": "2026-12-24T01:56:24.692Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "Tamires",
+      "contatoCliente": "+55 75 9241-8126",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -53046,5 +53062,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T01:53:12.415Z"
+  "updatedAt": "2026-12-24T01:56:25.840Z"
 }
