@@ -52914,6 +52914,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy0whn37ro2qdu",
+      "createdAt": "2026-12-24T01:46:20.323Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 16 99258-3860",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52950,5 +52966,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T01:45:58.485Z"
+  "updatedAt": "2026-12-24T01:46:22.068Z"
 }
