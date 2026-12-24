@@ -53415,6 +53415,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy1rzz9vj9ketf",
+      "createdAt": "2026-12-24T16:28:24.019Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "Tom",
+      "contatoCliente": "+55 11 97712-6414 ",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53451,5 +53467,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T16:28:02.650Z"
+  "updatedAt": "2026-12-24T16:28:25.295Z"
 }
