@@ -52850,6 +52850,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy0wfdg3q8cziz",
+      "createdAt": "2026-12-24T01:44:34.515Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "andre luiz",
+      "contatoCliente": "+55 19 99753-9820",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -52886,5 +52902,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T01:44:24.499Z"
+  "updatedAt": "2026-12-24T01:44:36.396Z"
 }
