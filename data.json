@@ -53383,6 +53383,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy1rz76cfyr1tb",
+      "createdAt": "2026-12-24T16:27:47.604Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "Cris Albuquerque",
+      "contatoCliente": "+55 11 96333-5622 ",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53419,5 +53435,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T16:27:21.973Z"
+  "updatedAt": "2026-12-24T16:27:48.920Z"
 }
