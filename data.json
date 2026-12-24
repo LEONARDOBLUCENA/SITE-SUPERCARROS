@@ -53893,6 +53893,22 @@
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
       "compartilhado": true
+    },
+    {
+      "id": "rmy2771apwit3et",
+      "createdAt": "2026-12-24T23:33:47.473Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "marcos",
+      "contatoCliente": "+55 16 99213-3374",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Link enviado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-24",
+      "valorVenda": "980.00",
+      "numeroPedido": "",
+      "statusPagamento": "Pendente",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -53929,5 +53945,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-24T22:21:39.005Z"
+  "updatedAt": "2026-12-24T23:33:49.917Z"
 }
