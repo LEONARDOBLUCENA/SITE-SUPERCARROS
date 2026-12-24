@@ -53447,6 +53447,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy1s1ch32qf0ei",
+      "createdAt": "2026-12-24T16:29:27.783Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "Thiago Rocha",
+      "contatoCliente": "+55 11 94995-1176 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53483,5 +53499,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T16:28:42.841Z"
+  "updatedAt": "2026-12-24T16:29:28.883Z"
 }
