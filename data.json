@@ -53367,6 +53367,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy1rym77fgl58s",
+      "createdAt": "2026-12-24T16:27:20.419Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "Gabriel Dias",
+      "contatoCliente": "+55 41 9723-4859 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53403,5 +53419,5 @@
       "updatedAt": "2026-12-22T12:12:42.583Z"
     }
   ],
-  "updatedAt": "2026-12-24T16:27:01.387Z"
+  "updatedAt": "2026-12-24T16:27:21.973Z"
 }
