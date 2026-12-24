@@ -53704,6 +53704,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy1vmtivg6jg6k",
+      "createdAt": "2026-12-24T18:10:08.503Z",
+      "dataAtendimento": "2026-12-24",
+      "nomeCliente": "fabio",
+      "contatoCliente": "+55 17 99741-3981",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -53740,5 +53756,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-24T18:09:43.982Z"
+  "updatedAt": "2026-12-24T18:10:10.387Z"
 }
