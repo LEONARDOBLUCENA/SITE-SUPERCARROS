@@ -54672,6 +54672,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy3gi3lnrnbm7z",
+      "createdAt": "2026-12-25T20:42:06.395Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "~👩🏻‍🏫 Math Teacher (∞)",
+      "contatoCliente": "+55 79 9821-6283",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -54708,5 +54724,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T20:18:36.092Z"
+  "updatedAt": "2026-12-25T20:42:07.746Z"
 }
