@@ -54185,6 +54185,24 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy3bb6kr4zi6gd",
+      "createdAt": "2026-12-25T18:16:45.579Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "adalberto",
+      "contatoCliente": "+55 63 8447-9744",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-25",
+      "valorVenda": "220.00",
+      "numeroPedido": "22345",
+      "statusPagamento": "Pago",
+      "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
+      "vendedora": "gisele",
+      "vendedoraFinalizou": "bruna",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -54221,5 +54239,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T18:14:50.868Z"
+  "updatedAt": "2026-12-25T18:16:47.202Z"
 }
