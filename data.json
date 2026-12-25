@@ -54510,6 +54510,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy3cy2evlwj480",
+      "createdAt": "2026-12-25T19:02:32.887Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Berguia",
+      "contatoCliente": "+55 88 9950-0360",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -54546,5 +54562,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T19:02:10.045Z"
+  "updatedAt": "2026-12-25T19:02:34.000Z"
 }
