@@ -53945,6 +53945,22 @@
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
       "compartilhado": true
+    },
+    {
+      "id": "rmy3awbre6vt6qh",
+      "createdAt": "2026-12-25T18:05:12.458Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Vanessa Dutra",
+      "contatoCliente": "+55 51 9416-1700 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53981,5 +53997,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T17:50:14.296Z"
+  "updatedAt": "2026-12-25T18:05:15.046Z"
 }
