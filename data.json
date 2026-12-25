@@ -54137,6 +54137,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy3b6tkz95afxr",
+      "createdAt": "2026-12-25T18:13:22.115Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Bárbara Tomain",
+      "contatoCliente": "+55 62 8298-8888 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -54173,5 +54189,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T18:11:34.544Z"
+  "updatedAt": "2026-12-25T18:13:25.587Z"
 }
