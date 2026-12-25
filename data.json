@@ -54057,6 +54057,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy3b2jd93nr9y5",
+      "createdAt": "2026-12-25T18:10:02.253Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Milena Nunes",
+      "contatoCliente": "+55 11 97169-2793 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -54093,5 +54109,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T18:09:41.840Z"
+  "updatedAt": "2026-12-25T18:10:03.512Z"
 }
