@@ -54526,6 +54526,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy3cyc6giztjfj",
+      "createdAt": "2026-12-25T19:02:45.544Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 43 9600-3358",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -54562,5 +54578,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T19:02:34.000Z"
+  "updatedAt": "2026-12-25T19:02:46.910Z"
 }
