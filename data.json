@@ -54478,6 +54478,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy3cwxh9lalpyl",
+      "createdAt": "2026-12-25T19:01:39.837Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "rafael",
+      "contatoCliente": "+55 43 9609-3808",
+      "origem": "Agendamento",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -54514,5 +54530,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T18:35:59.706Z"
+  "updatedAt": "2026-12-25T19:01:40.999Z"
 }
