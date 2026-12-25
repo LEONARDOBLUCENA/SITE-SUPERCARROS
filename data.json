@@ -53901,14 +53901,15 @@
       "nomeCliente": "marcos",
       "contatoCliente": "+55 16 99213-3374",
       "origem": "WhatsApp",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-24",
       "valorVenda": "980.00",
-      "numeroPedido": "",
-      "statusPagamento": "Pendente",
+      "numeroPedido": "#1619",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-25T00:36:40.022Z"
     }
   ],
   "siteVendas": [
@@ -53945,5 +53946,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-24T23:33:49.917Z"
+  "updatedAt": "2026-12-25T00:36:40.022Z"
 }
