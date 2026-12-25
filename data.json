@@ -54267,6 +54267,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy3beez6scv58k",
+      "createdAt": "2026-12-25T18:19:16.434Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Lucas Collet",
+      "contatoCliente": "+55 31 9541-1701 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -54303,5 +54319,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T18:18:55.779Z"
+  "updatedAt": "2026-12-25T18:19:18.038Z"
 }
