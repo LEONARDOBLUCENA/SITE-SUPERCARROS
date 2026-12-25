@@ -54105,6 +54105,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy3b39rjtr4vkp",
+      "createdAt": "2026-12-25T18:10:36.463Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Artvan Paisagismo",
+      "contatoCliente": "+55 51 8013-1817 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -54141,5 +54157,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T18:10:37.900Z"
+  "updatedAt": "2026-12-25T18:10:57.509Z"
 }
