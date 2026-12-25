@@ -53536,14 +53536,15 @@
       "nomeCliente": "Monica Vogel",
       "contatoCliente": "(51) 98441-9670",
       "origem": "Carrinho Abandonado",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "valorVenda": "655.50",
+      "numeroPedido": "23297",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-25T11:04:15.218Z"
     },
     {
       "id": "rmy1ujv85p33wj1",
@@ -53946,5 +53947,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T00:36:40.022Z"
+  "updatedAt": "2026-12-25T11:04:15.218Z"
 }
