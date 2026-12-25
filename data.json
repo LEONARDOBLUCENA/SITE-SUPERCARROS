@@ -54203,6 +54203,22 @@
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
       "compartilhado": true
+    },
+    {
+      "id": "rmy3bb7gf2xhlrc",
+      "createdAt": "2026-12-25T18:16:46.719Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Kah",
+      "contatoCliente": "+55 11 98995-3296 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -54239,5 +54255,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T18:16:47.202Z"
+  "updatedAt": "2026-12-25T18:16:48.625Z"
 }
