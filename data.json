@@ -53977,6 +53977,22 @@
       "statusPagamento": "Pendente",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy3azlun02tvl2",
+      "createdAt": "2026-12-25T18:07:45.503Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Romulo",
+      "contatoCliente": "+55 21 98766-3068 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "542.45",
+      "numeroPedido": "23343",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -54013,5 +54029,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T18:06:54.731Z"
+  "updatedAt": "2026-12-25T18:07:47.375Z"
 }
