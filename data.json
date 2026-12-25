@@ -54009,6 +54009,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy3b0ropo0ou2m",
+      "createdAt": "2026-12-25T18:08:39.721Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Vagner",
+      "contatoCliente": "+55 18 99726-9043 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -54045,5 +54061,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T18:08:11.008Z"
+  "updatedAt": "2026-12-25T18:08:41.340Z"
 }
