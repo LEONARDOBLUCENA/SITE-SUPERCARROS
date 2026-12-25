@@ -54363,6 +54363,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy3bh7pnk4m2nu",
+      "createdAt": "2026-12-25T18:21:26.987Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Leo Sousa",
+      "contatoCliente": "+55 62 9322-7536 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -54399,5 +54415,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T18:21:12.160Z"
+  "updatedAt": "2026-12-25T18:21:28.487Z"
 }
