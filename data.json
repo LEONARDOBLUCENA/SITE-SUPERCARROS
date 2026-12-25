@@ -54025,6 +54025,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy3b17nml3cgel",
+      "createdAt": "2026-12-25T18:09:00.418Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "s/José Renato ",
+      "contatoCliente": "+55 17 98195-6224",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -54061,5 +54077,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T18:08:41.340Z"
+  "updatedAt": "2026-12-25T18:09:02.180Z"
 }
