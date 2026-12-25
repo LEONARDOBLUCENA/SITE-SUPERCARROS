@@ -54347,6 +54347,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy3bgv2fl1mplk",
+      "createdAt": "2026-12-25T18:21:10.599Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Marlene Alves",
+      "contatoCliente": "+55 69 9320-2714 ",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -54383,5 +54399,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T18:20:54.971Z"
+  "updatedAt": "2026-12-25T18:21:12.160Z"
 }
