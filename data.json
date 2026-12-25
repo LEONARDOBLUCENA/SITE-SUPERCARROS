@@ -53993,6 +53993,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy3b04bxxbxw3x",
+      "createdAt": "2026-12-25T18:08:09.453Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Gabriel",
+      "contatoCliente": "+55 54 9642-3437 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -54029,5 +54045,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T18:07:47.375Z"
+  "updatedAt": "2026-12-25T18:08:11.008Z"
 }
