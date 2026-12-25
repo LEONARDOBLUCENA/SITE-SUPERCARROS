@@ -54542,6 +54542,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy3cz23ltzlr1h",
+      "createdAt": "2026-12-25T19:03:19.137Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "g",
+      "contatoCliente": "+55 54 9937-3728",
+      "origem": "Voucher Porsche",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -54578,5 +54594,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T19:02:46.910Z"
+  "updatedAt": "2026-12-25T19:03:20.630Z"
 }
