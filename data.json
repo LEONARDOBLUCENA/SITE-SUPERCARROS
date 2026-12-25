@@ -54630,7 +54630,7 @@
       "dataAtendimento": "2026-12-25",
       "nomeCliente": "Nilmar Galli",
       "contatoCliente": "+55 54 9707-2441",
-      "origem": "Upgrade Site",
+      "origem": "Agendamento",
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -54639,7 +54639,7 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-25T20:18:19.752Z"
+      "updatedAt": "2026-12-25T20:18:36.092Z"
     },
     {
       "id": "rmy3f78f4y0nbtr",
@@ -54708,5 +54708,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T20:18:19.752Z"
+  "updatedAt": "2026-12-25T20:18:36.092Z"
 }
