@@ -53961,6 +53961,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy3ayhdfqkpii6",
+      "createdAt": "2026-12-25T18:06:53.043Z",
+      "dataAtendimento": "2026-12-06",
+      "nomeCliente": "Adriano Ferrarini Pereira",
+      "contatoCliente": "+55 41 8484-9926",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-25",
+      "valorVenda": "550.00",
+      "numeroPedido": "",
+      "statusPagamento": "Pendente",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -53997,5 +54013,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T18:05:15.046Z"
+  "updatedAt": "2026-12-25T18:06:54.731Z"
 }
