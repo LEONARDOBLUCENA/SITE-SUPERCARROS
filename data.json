@@ -55498,6 +55498,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy4on1xh13fcov",
+      "createdAt": "2026-12-26T17:17:40.613Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "Liliane",
+      "contatoCliente": "+55 19 98817-2005",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -55534,5 +55550,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T17:11:28.346Z"
+  "updatedAt": "2026-12-26T17:17:41.826Z"
 }
