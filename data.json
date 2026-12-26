@@ -54969,7 +54969,7 @@
       "dataAtendimento": "2026-12-25",
       "nomeCliente": "~Claudia González",
       "contatoCliente": "+598 97 733 981",
-      "origem": "WhatsApp",
+      "origem": "Evento",
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-25",
@@ -54978,7 +54978,7 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-26T02:59:12.556Z"
+      "updatedAt": "2026-12-26T03:01:29.709Z"
     }
   ],
   "siteVendas": [
@@ -55015,5 +55015,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T02:59:12.556Z"
+  "updatedAt": "2026-12-26T03:01:29.709Z"
 }
