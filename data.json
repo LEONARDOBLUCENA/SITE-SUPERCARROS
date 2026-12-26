@@ -54688,6 +54688,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy3p1bdb8mruj6",
+      "createdAt": "2026-12-26T00:40:59.855Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "~Maisa Maciel",
+      "contatoCliente": "+55 55 9914-7857",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -54724,5 +54740,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-25T20:42:07.746Z"
+  "updatedAt": "2026-12-26T00:41:01.620Z"
 }
