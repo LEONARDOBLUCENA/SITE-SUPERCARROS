@@ -55240,6 +55240,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy4l87k02ljyrq",
+      "createdAt": "2026-12-26T15:42:09.216Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "~Caio Bonemer M. Pouzato",
+      "contatoCliente": "+55 43 9110-2506",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-26",
+      "valorVenda": "434.00",
+      "numeroPedido": "23415",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -55276,5 +55292,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T15:30:14.890Z"
+  "updatedAt": "2026-12-26T15:42:11.735Z"
 }
