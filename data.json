@@ -55128,6 +55128,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy4k9wt3kk9j83",
+      "createdAt": "2026-12-26T15:15:28.983Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "emerson",
+      "contatoCliente": "+55 83 8818-1956",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -55164,5 +55180,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T15:13:16.652Z"
+  "updatedAt": "2026-12-26T15:15:29.948Z"
 }
