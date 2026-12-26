@@ -54833,6 +54833,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy3pi3ov21417y",
+      "createdAt": "2026-12-26T00:54:03.055Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Avner Fernandes",
+      "contatoCliente": "+55 31 7125-5807",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -54869,5 +54885,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T00:52:20.931Z"
+  "updatedAt": "2026-12-26T00:54:04.514Z"
 }
