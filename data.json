@@ -55045,6 +55045,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy4hykk6ewps1r",
+      "createdAt": "2026-12-26T14:10:40.662Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "vanessa",
+      "contatoCliente": "+55 41 8849-0373",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-26",
+      "valorVenda": "587.00",
+      "numeroPedido": "23395",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -55081,5 +55097,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T13:56:58.565Z"
+  "updatedAt": "2026-12-26T14:10:42.001Z"
 }
