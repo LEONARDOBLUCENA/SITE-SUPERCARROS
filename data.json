@@ -55012,6 +55012,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy4gg0t1zcodn1",
+      "createdAt": "2026-12-26T13:28:15.637Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "~James Schot",
+      "contatoCliente": "+55 11 94731-1900",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -55048,5 +55064,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T13:07:53.814Z"
+  "updatedAt": "2026-12-26T13:28:17.233Z"
 }
