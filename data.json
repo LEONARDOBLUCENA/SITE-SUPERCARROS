@@ -54882,6 +54882,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy3q6gg6p5mw5f",
+      "createdAt": "2026-12-26T01:12:59.334Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "~Gabriel Efraim",
+      "contatoCliente": "+55 47 9116-1800",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -54918,5 +54934,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T01:03:29.602Z"
+  "updatedAt": "2026-12-26T01:13:00.710Z"
 }
