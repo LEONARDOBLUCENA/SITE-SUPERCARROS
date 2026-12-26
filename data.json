@@ -32933,14 +32933,15 @@
       "nomeCliente": "andressa",
       "contatoCliente": "+55 11 97500-1278",
       "origem": "",
-      "statusAtendimento": "Em negociação",
+      "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "pagar barato",
       "dataVenda": "",
       "valorVenda": "",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-26T00:58:09.779Z"
     },
     {
       "id": "rmwf328cpzmhvvu",
@@ -54901,5 +54902,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T00:57:44.736Z"
+  "updatedAt": "2026-12-26T00:58:09.779Z"
 }
