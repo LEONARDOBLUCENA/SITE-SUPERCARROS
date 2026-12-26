@@ -54785,6 +54785,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy3peuyqf0alzj",
+      "createdAt": "2026-12-26T00:51:31.778Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "aline",
+      "contatoCliente": "+55 43 8404-2335",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -54821,5 +54837,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T00:51:09.198Z"
+  "updatedAt": "2026-12-26T00:51:33.718Z"
 }
