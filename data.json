@@ -55224,6 +55224,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy4ksvgv4sv5f7",
+      "createdAt": "2026-12-26T15:30:13.711Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "Vih",
+      "contatoCliente": "+55 19 98368-7615 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -55260,5 +55276,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T15:29:59.494Z"
+  "updatedAt": "2026-12-26T15:30:14.890Z"
 }
