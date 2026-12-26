@@ -55192,6 +55192,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy4kruowa9xo8s",
+      "createdAt": "2026-12-26T15:29:26.048Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "Van",
+      "contatoCliente": "+55 11 91445-2216 ",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -55228,5 +55244,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T15:28:57.950Z"
+  "updatedAt": "2026-12-26T15:29:27.307Z"
 }
