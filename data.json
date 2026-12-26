@@ -55029,6 +55029,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy4hgx8zd0sqwm",
+      "createdAt": "2026-12-26T13:56:57.299Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Carlos E. Franco",
+      "contatoCliente": "+55 92 8138-0171",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "137.00",
+      "numeroPedido": "23351",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -55065,5 +55081,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T13:51:31.522Z"
+  "updatedAt": "2026-12-26T13:56:58.565Z"
 }
