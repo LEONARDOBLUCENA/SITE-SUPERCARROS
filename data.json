@@ -54736,6 +54736,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy3p3hf4ume6co",
+      "createdAt": "2026-12-26T00:42:41.008Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "~Matheus Rizzo",
+      "contatoCliente": "+55 18 99713-5142",
+      "origem": "Agendamento",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -54772,5 +54788,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T00:42:19.944Z"
+  "updatedAt": "2026-12-26T00:42:43.035Z"
 }
