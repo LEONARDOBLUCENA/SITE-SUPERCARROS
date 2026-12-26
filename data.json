@@ -53587,14 +53587,15 @@
       "nomeCliente": "Sem nome",
       "contatoCliente": "+55 61 9181-1350",
       "origem": "Cara de Mau",
-      "statusAtendimento": "Dúvidas",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-26",
+      "valorVenda": "80.00",
+      "numeroPedido": "23383",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-26T13:07:53.814Z"
     },
     {
       "id": "rmy1viyzavpo8e2",
@@ -55047,5 +55048,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T13:04:59.978Z"
+  "updatedAt": "2026-12-26T13:07:53.814Z"
 }
