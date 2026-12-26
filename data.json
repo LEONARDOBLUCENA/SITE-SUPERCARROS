@@ -55450,6 +55450,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy4oe240iqqk4f",
+      "createdAt": "2026-12-26T17:10:40.944Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "~Luan Dias",
+      "contatoCliente": "+55 48 8420-0010",
+      "origem": "Vídeos",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -55486,5 +55502,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T17:10:21.068Z"
+  "updatedAt": "2026-12-26T17:10:42.080Z"
 }
