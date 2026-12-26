@@ -55531,6 +55531,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy4slz9a9g6915",
+      "createdAt": "2026-12-26T19:08:48.958Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "Elizeu@Fresk",
+      "contatoCliente": "+55 42 9952-9879 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "465.50",
+      "numeroPedido": "23423",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -55567,5 +55583,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T18:11:07.351Z"
+  "updatedAt": "2026-12-26T19:08:50.392Z"
 }
