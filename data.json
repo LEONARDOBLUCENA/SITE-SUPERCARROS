@@ -54768,6 +54768,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy3pci16ekgxp8",
+      "createdAt": "2026-12-26T00:49:41.706Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "cleni",
+      "contatoCliente": "+55 41 9183-6757",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -54804,5 +54820,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T00:46:58.777Z"
+  "updatedAt": "2026-12-26T00:49:43.042Z"
 }
