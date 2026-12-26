@@ -52921,7 +52921,7 @@
       "id": "rmy0wiiszs3dnbg",
       "createdAt": "2026-12-24T01:47:01.427Z",
       "dataAtendimento": "2026-12-23",
-      "nomeCliente": "sem nome",
+      "nomeCliente": "~Kauã Riskowski",
       "contatoCliente": "+55 41 9883-3802",
       "origem": "Upgrade Site",
       "statusAtendimento": "Primeiro atendimento",
@@ -52931,7 +52931,8 @@
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-26T00:51:09.198Z"
     },
     {
       "id": "rmy0wjidiny4svl",
@@ -54820,5 +54821,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T00:49:43.042Z"
+  "updatedAt": "2026-12-26T00:51:09.198Z"
 }
