@@ -55354,6 +55354,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy4obbfqrubade",
+      "createdAt": "2026-12-26T17:08:33.062Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "julia",
+      "contatoCliente": "+55 81 8977-1910",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -55390,5 +55406,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T17:08:15.445Z"
+  "updatedAt": "2026-12-26T17:08:34.115Z"
 }
