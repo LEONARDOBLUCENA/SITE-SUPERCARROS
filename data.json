@@ -55370,6 +55370,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy4obndzemyccv",
+      "createdAt": "2026-12-26T17:08:48.551Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "ale",
+      "contatoCliente": "+55 14 98134-6016",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -55406,5 +55422,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T17:08:34.115Z"
+  "updatedAt": "2026-12-26T17:08:49.799Z"
 }
