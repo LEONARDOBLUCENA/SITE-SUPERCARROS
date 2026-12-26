@@ -54849,6 +54849,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy3piqgvgdvjoa",
+      "createdAt": "2026-12-26T00:54:32.575Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "Eric Akira Suguimoto",
+      "contatoCliente": "(19) 99369 5201",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -54885,5 +54901,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T00:54:04.514Z"
+  "updatedAt": "2026-12-26T00:54:35.027Z"
 }
