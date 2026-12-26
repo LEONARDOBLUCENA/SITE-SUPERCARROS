@@ -55482,6 +55482,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy4of1vt89ybpr",
+      "createdAt": "2026-12-26T17:11:27.305Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "~Diego Dantas",
+      "contatoCliente": "+55 81 8189-3406",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -55518,5 +55534,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T17:11:05.122Z"
+  "updatedAt": "2026-12-26T17:11:28.346Z"
 }
