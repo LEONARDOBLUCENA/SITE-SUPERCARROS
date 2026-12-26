@@ -55418,6 +55418,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy4odakbvduis7",
+      "createdAt": "2026-12-26T17:10:05.243Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "~Matheus Nunes",
+      "contatoCliente": "+55 53 9148-9718",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -55454,5 +55470,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T17:09:53.882Z"
+  "updatedAt": "2026-12-26T17:10:06.342Z"
 }
