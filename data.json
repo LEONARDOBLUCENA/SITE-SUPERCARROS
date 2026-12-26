@@ -55176,6 +55176,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy4kr7xcjv63tm",
+      "createdAt": "2026-12-26T15:28:56.544Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "Cris",
+      "contatoCliente": "+55 51 8011-5159 ~",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -55212,5 +55228,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T15:28:11.644Z"
+  "updatedAt": "2026-12-26T15:28:57.950Z"
 }
