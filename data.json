@@ -54995,6 +54995,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy4fm2uv7hxlna",
+      "createdAt": "2026-12-26T13:04:58.615Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "danilo",
+      "contatoCliente": "+55 67 9922-0241",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-26",
+      "valorVenda": "300.00",
+      "numeroPedido": "23389",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -55031,5 +55047,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T11:41:51.389Z"
+  "updatedAt": "2026-12-26T13:04:59.978Z"
 }
