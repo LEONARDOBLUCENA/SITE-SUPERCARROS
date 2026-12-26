@@ -54752,6 +54752,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy3p8ytsdaarth",
+      "createdAt": "2026-12-26T00:46:56.848Z",
+      "dataAtendimento": "2026-12-25",
+      "nomeCliente": "~Alan Vargas",
+      "contatoCliente": "+55 51 9646-7698",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -54788,5 +54804,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T00:42:43.035Z"
+  "updatedAt": "2026-12-26T00:46:58.777Z"
 }
