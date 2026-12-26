@@ -54844,14 +54844,15 @@
       "nomeCliente": "Avner Fernandes",
       "contatoCliente": "+55 31 7125-5807",
       "origem": "Cara de Mau",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-25",
+      "valorVenda": "275.50",
+      "numeroPedido": "23397",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-26T14:18:54.967Z"
     },
     {
       "id": "rmy3piqgvgdvjoa",
@@ -55097,5 +55098,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T14:10:42.001Z"
+  "updatedAt": "2026-12-26T14:18:54.967Z"
 }
