@@ -55080,6 +55080,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy4jtqbphhatdk",
+      "createdAt": "2026-12-26T15:02:54.085Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "Denise  Bressan - Advogada",
+      "contatoCliente": "+55 48 8817-2523",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "297.00",
+      "numeroPedido": "23407",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -55116,5 +55132,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T14:44:03.610Z"
+  "updatedAt": "2026-12-26T15:02:55.390Z"
 }
