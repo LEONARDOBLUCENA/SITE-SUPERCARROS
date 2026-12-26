@@ -53584,7 +53584,7 @@
       "id": "rmy1vifnsyb8h7c",
       "createdAt": "2026-12-24T18:06:43.912Z",
       "dataAtendimento": "2026-12-24",
-      "nomeCliente": "Sem nome",
+      "nomeCliente": "yam",
       "contatoCliente": "+55 61 9181-1350",
       "origem": "Cara de Mau",
       "statusAtendimento": "Pedido finalizado",
@@ -53595,7 +53595,7 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-26T13:07:53.814Z"
+      "updatedAt": "2026-12-26T14:34:37.960Z"
     },
     {
       "id": "rmy1viyzavpo8e2",
@@ -55099,5 +55099,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T14:34:00.214Z"
+  "updatedAt": "2026-12-26T14:34:37.960Z"
 }
