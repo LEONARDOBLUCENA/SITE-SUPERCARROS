@@ -54926,14 +54926,15 @@
       "nomeCliente": "jacque",
       "contatoCliente": "+55 91 8207-6105",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-26",
+      "valorVenda": "310.00",
+      "numeroPedido": "23385",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-26T14:37:03.541Z"
     },
     {
       "id": "rmy3rfq5inv0lqn",
@@ -55099,5 +55100,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T14:34:37.960Z"
+  "updatedAt": "2026-12-26T14:37:03.541Z"
 }
