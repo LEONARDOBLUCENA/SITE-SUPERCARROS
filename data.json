@@ -55506,14 +55506,15 @@
       "nomeCliente": "Liliane",
       "contatoCliente": "+55 19 98817-2005",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Em negociação",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
+      "dataVenda": "2026-12-26",
+      "valorVenda": "850.00",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-26T17:32:06.583Z"
     }
   ],
   "siteVendas": [
@@ -55550,5 +55551,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T17:17:41.826Z"
+  "updatedAt": "2026-12-26T17:32:06.583Z"
 }
