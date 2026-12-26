@@ -54716,14 +54716,15 @@
       "nomeCliente": "rodrigo",
       "contatoCliente": "+55 45 9922-1453",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-26",
+      "valorVenda": "297.00",
+      "numeroPedido": "23381",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-26T14:34:00.214Z"
     },
     {
       "id": "rmy3p2zpz1vndyy",
@@ -55098,5 +55099,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T14:18:54.967Z"
+  "updatedAt": "2026-12-26T14:34:00.214Z"
 }
