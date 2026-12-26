@@ -55169,14 +55169,15 @@
       "nomeCliente": "Francisco Gleidson Da Silva Brandao",
       "contatoCliente": "+55 85 98118-6980 ",
       "origem": "Carrinho Abandonado",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "valorVenda": "1111.50",
+      "numeroPedido": "23419",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-26T19:12:39.339Z"
     },
     {
       "id": "rmy4kr7xcjv63tm",
@@ -55599,5 +55600,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T19:12:01.149Z"
+  "updatedAt": "2026-12-26T19:12:39.339Z"
 }
