@@ -55160,6 +55160,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy4kq7xxnwm0v2",
+      "createdAt": "2026-12-26T15:28:09.909Z",
+      "dataAtendimento": "2026-12-26",
+      "nomeCliente": "Francisco Gleidson Da Silva Brandao",
+      "contatoCliente": "+55 85 98118-6980 ",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -55196,5 +55212,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T15:21:29.699Z"
+  "updatedAt": "2026-12-26T15:28:11.644Z"
 }
