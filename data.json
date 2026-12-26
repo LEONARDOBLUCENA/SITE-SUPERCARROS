@@ -55096,6 +55096,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy4k01vyvk5ket",
+      "createdAt": "2026-12-26T15:07:49.006Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "Eder Oliveira",
+      "contatoCliente": "+55 11 92115-2730",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-26",
+      "valorVenda": "1092.50",
+      "numeroPedido": "23409",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -55132,5 +55148,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-26T15:02:55.390Z"
+  "updatedAt": "2026-12-26T15:07:50.813Z"
 }
