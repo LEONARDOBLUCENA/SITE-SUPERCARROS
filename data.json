@@ -56079,6 +56079,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy6arzlwgmyh23",
+      "createdAt": "2026-12-27T20:25:08.612Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "~César Rick 🕷",
+      "contatoCliente": "+55 91 8036-5678",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56115,5 +56131,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-27T20:22:20.932Z"
+  "updatedAt": "2026-12-27T20:25:10.039Z"
 }
