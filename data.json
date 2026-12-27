@@ -55887,6 +55887,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy67bma6p1d00x",
+      "createdAt": "2026-12-27T18:48:25.998Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "~Eduardo Schultz",
+      "contatoCliente": "+55 11 99185-2458",
+      "origem": "Outro",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "locação diaria",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -55923,5 +55939,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-27T18:47:27.844Z"
+  "updatedAt": "2026-12-27T18:48:27.394Z"
 }
