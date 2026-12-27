@@ -56047,6 +56047,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy69vvpnpvfuiq",
+      "createdAt": "2026-12-27T20:00:10.571Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "luana",
+      "contatoCliente": "+55 83 9802-4900",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56083,5 +56099,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-27T19:56:09.896Z"
+  "updatedAt": "2026-12-27T20:00:12.395Z"
 }
