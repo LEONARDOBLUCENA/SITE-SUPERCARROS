@@ -55583,6 +55583,22 @@
       "vendedoraFinalizou": "bruna",
       "compartilhado": true,
       "updatedAt": "2026-12-27T11:21:33.444Z"
+    },
+    {
+      "id": "rmy5uo4btub8kcb",
+      "createdAt": "2026-12-27T12:54:14.249Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "João Pedro",
+      "contatoCliente": "+55 62 9152-6289 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "253.93",
+      "numeroPedido": "23481",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -55619,5 +55635,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-27T11:21:33.444Z"
+  "updatedAt": "2026-12-27T12:54:15.950Z"
 }
