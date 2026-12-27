@@ -55572,16 +55572,17 @@
       "nomeCliente": "Isael",
       "contatoCliente": "+55 15 98170-1377 ",
       "origem": "Senna",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "359.10",
       "numeroPedido": "23457",
-      "statusPagamento": "",
+      "statusPagamento": "Pago",
       "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
-      "compartilhado": true
+      "compartilhado": true,
+      "updatedAt": "2026-12-27T11:21:33.444Z"
     }
   ],
   "siteVendas": [
@@ -55618,5 +55619,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-27T11:21:11.729Z"
+  "updatedAt": "2026-12-27T11:21:33.444Z"
 }
