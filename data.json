@@ -55647,6 +55647,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy5uswzfrdr3nm",
+      "createdAt": "2026-12-27T12:57:58.011Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "Paulista",
+      "contatoCliente": "+55 47 9287-9400 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -55683,5 +55699,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-27T12:57:42.127Z"
+  "updatedAt": "2026-12-27T12:57:59.070Z"
 }
