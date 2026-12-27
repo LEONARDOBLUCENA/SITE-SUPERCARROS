@@ -56063,6 +56063,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy6aocun55brse",
+      "createdAt": "2026-12-27T20:22:19.151Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "rcn",
+      "contatoCliente": "+55 92 8512-0932",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56099,5 +56115,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-27T20:00:12.395Z"
+  "updatedAt": "2026-12-27T20:22:20.932Z"
 }
