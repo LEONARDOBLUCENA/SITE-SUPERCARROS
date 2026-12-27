@@ -55663,6 +55663,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy5ute206r1rrd",
+      "createdAt": "2026-12-27T12:58:20.136Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "Victor Varela",
+      "contatoCliente": "+55 62 8260-6088 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -55699,5 +55715,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-27T12:57:59.070Z"
+  "updatedAt": "2026-12-27T12:58:21.387Z"
 }
