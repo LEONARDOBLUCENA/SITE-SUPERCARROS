@@ -56143,6 +56143,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy6dlo6w8jh06u",
+      "createdAt": "2026-12-27T21:44:12.728Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "~Bruno Paiva",
+      "contatoCliente": "+55 35 9174-3656",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56179,5 +56195,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-27T21:43:11.358Z"
+  "updatedAt": "2026-12-27T21:44:14.275Z"
 }
