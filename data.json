@@ -55743,6 +55743,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy5uw5sa6odqg7",
+      "createdAt": "2026-12-27T13:00:29.386Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 48 9218-4241",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -55779,5 +55795,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-27T13:00:15.911Z"
+  "updatedAt": "2026-12-27T13:00:31.081Z"
 }
