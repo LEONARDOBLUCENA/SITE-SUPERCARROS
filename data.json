@@ -55855,6 +55855,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy679qi6d9ksh3",
+      "createdAt": "2026-12-27T18:46:58.158Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "vivian",
+      "contatoCliente": "(11) 91010 3007",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -55891,5 +55907,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-27T18:46:18.766Z"
+  "updatedAt": "2026-12-27T18:46:59.963Z"
 }
