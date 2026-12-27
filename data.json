@@ -55999,6 +55999,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy69kl1j4n5ymr",
+      "createdAt": "2026-12-27T19:51:23.527Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "maria",
+      "contatoCliente": "+55 85 8853-9172",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56035,5 +56051,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-27T18:50:46.676Z"
+  "updatedAt": "2026-12-27T19:51:24.854Z"
 }
