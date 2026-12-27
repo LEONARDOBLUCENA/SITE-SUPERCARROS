@@ -55839,6 +55839,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy678u6kpz24js",
+      "createdAt": "2026-12-27T18:46:16.268Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "karla",
+      "contatoCliente": "(79) 98851 7567",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -55875,5 +55891,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-27T18:13:10.382Z"
+  "updatedAt": "2026-12-27T18:46:18.766Z"
 }
