@@ -46970,18 +46970,18 @@
       "id": "rmxkg55pktp0ujs",
       "createdAt": "2026-12-12T13:24:25.256Z",
       "dataAtendimento": "2026-12-12",
-      "nomeCliente": "Sem nome",
+      "nomeCliente": "davi",
       "contatoCliente": "+55 73 9845-0317",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Em negociação",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "mustang 5.0 - drive + 1 carona, 2  ingressos de visitação, + 1 foto digital para realizarem na sessão interna e + 1 simulador de f1 estático",
-      "dataVenda": "",
-      "valorVenda": "590.00",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-27",
+      "valorVenda": "560.50",
+      "numeroPedido": "23511",
+      "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-12T23:09:09.171Z"
+      "updatedAt": "2026-12-27T21:38:36.983Z"
     },
     {
       "id": "rmxkg6fifbty4f6",
@@ -56147,5 +56147,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-27T20:58:07.555Z"
+  "updatedAt": "2026-12-27T21:38:36.983Z"
 }
