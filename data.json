@@ -55791,6 +55791,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy5uyvd73818sr",
+      "createdAt": "2026-12-27T13:02:35.851Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "Robson Cruz Do Nascimento",
+      "contatoCliente": "+55 92 99338-7940",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -55827,5 +55843,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-27T13:00:59.225Z"
+  "updatedAt": "2026-12-27T13:02:36.939Z"
 }
