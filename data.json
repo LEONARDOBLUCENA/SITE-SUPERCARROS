@@ -56255,6 +56255,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy6kjv3v16wk7p",
+      "createdAt": "2026-12-28T00:58:45.691Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 65 9617-3123",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56291,5 +56307,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-28T00:50:20.832Z"
+  "updatedAt": "2026-12-28T00:58:46.844Z"
 }
