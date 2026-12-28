@@ -56332,14 +56332,15 @@
       "nomeCliente": "Jéssica Nogueira",
       "contatoCliente": "+55 15 97403-0196 ",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "540.00",
       "numeroPedido": "23541",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-28T17:37:36.375Z"
     }
   ],
   "siteVendas": [
@@ -56376,5 +56377,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-28T17:37:24.613Z"
+  "updatedAt": "2026-12-28T17:37:36.375Z"
 }
