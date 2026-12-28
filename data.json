@@ -49571,10 +49571,11 @@
       "produtoInteresse": "upgrade",
       "dataVenda": "2026-12-16",
       "valorVenda": "236.55",
-      "numeroPedido": "+55 11 94706-7430",
+      "numeroPedido": "22903 e 22901",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-28T01:53:10.945Z"
     },
     {
       "id": "rmxqfr3y10nd9ia",
@@ -56324,5 +56325,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-28T01:47:09.867Z"
+  "updatedAt": "2026-12-28T01:53:10.946Z"
 }
