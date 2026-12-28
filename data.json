@@ -56271,6 +56271,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy6lop8stdlwhj",
+      "createdAt": "2026-12-28T01:30:30.988Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "~Ilarindo Vital",
+      "contatoCliente": "+55 43 9612-4457",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56307,5 +56323,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-28T00:58:46.844Z"
+  "updatedAt": "2026-12-28T01:30:33.168Z"
 }
