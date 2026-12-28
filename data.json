@@ -46976,12 +46976,12 @@
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "mustang 5.0 - drive + 1 carona, 2  ingressos de visitação,  2 simulador de f1 estático",
       "dataVenda": "2026-12-27",
-      "valorVenda": "560.50",
+      "valorVenda": "590.00",
       "numeroPedido": "23511",
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-27T21:44:54.430Z"
+      "updatedAt": "2026-12-28T00:50:20.832Z"
     },
     {
       "id": "rmxkg6fifbty4f6",
@@ -56291,5 +56291,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-28T00:34:50.280Z"
+  "updatedAt": "2026-12-28T00:50:20.832Z"
 }
