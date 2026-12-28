@@ -56308,6 +56308,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-12-28T02:50:40.145Z"
+    },
+    {
+      "id": "rmy7bjpxtm12kg4",
+      "createdAt": "2026-12-28T13:34:28.625Z",
+      "dataAtendimento": "2026-12-21",
+      "nomeCliente": "Orlando Souza Da Silva Nascimento",
+      "contatoCliente": "+55 22 99616-5726",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-24",
+      "valorVenda": "274.00",
+      "numeroPedido": "23245",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -56344,5 +56360,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-28T12:25:29.905Z"
+  "updatedAt": "2026-12-28T13:34:30.072Z"
 }
