@@ -56298,14 +56298,15 @@
       "nomeCliente": "Lucas Polito Intini",
       "contatoCliente": "+55 19 99828-2292",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-27",
       "valorVenda": "319.50",
       "numeroPedido": "23519",
-      "statusPagamento": "Pendente",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-28T02:50:40.145Z"
     }
   ],
   "siteVendas": [
@@ -56342,5 +56343,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-28T02:46:19.639Z"
+  "updatedAt": "2026-12-28T02:50:40.145Z"
 }
