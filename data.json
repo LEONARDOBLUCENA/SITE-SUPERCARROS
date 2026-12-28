@@ -56290,6 +56290,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy6oe67aaagiaz",
+      "createdAt": "2026-12-28T02:46:18.598Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "Lucas Polito Intini",
+      "contatoCliente": "+55 19 99828-2292",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Link enviado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-27",
+      "valorVenda": "319.50",
+      "numeroPedido": "23519",
+      "statusPagamento": "Pendente",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56326,5 +56342,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-28T01:55:56.645Z"
+  "updatedAt": "2026-12-28T02:46:19.639Z"
 }
