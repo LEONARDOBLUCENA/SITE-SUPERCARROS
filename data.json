@@ -56223,6 +56223,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy6joiu4tu6kot",
+      "createdAt": "2026-12-28T00:34:23.452Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "Crizélida",
+      "contatoCliente": "+55 51 9798-2263",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56259,5 +56275,5 @@
       "updatedAt": "2026-12-24T17:58:45.241Z"
     }
   ],
-  "updatedAt": "2026-12-28T00:33:59.199Z"
+  "updatedAt": "2026-12-28T00:34:25.230Z"
 }
