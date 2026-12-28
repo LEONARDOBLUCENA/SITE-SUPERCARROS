@@ -56324,6 +56324,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmy7k83nits777f",
+      "createdAt": "2026-12-28T17:37:23.070Z",
+      "dataAtendimento": "2026-12-28",
+      "nomeCliente": "Jéssica Nogueira",
+      "contatoCliente": "+55 15 97403-0196 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "540.00",
+      "numeroPedido": "23541",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -56360,5 +56376,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-28T13:34:30.072Z"
+  "updatedAt": "2026-12-28T17:37:24.613Z"
 }
