@@ -56620,6 +56620,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy992knkgy324q",
+      "createdAt": "2026-12-29T22:00:41.744Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "~S.L",
+      "contatoCliente": "+55 86 9948-4455",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56656,5 +56672,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:00:26.400Z"
+  "updatedAt": "2026-12-29T22:00:42.773Z"
 }
