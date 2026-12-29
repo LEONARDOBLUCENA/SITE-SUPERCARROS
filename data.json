@@ -56491,6 +56491,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy90f3ienfs4b9",
+      "createdAt": "2026-12-29T17:58:29.510Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "luria",
+      "contatoCliente": "+55 34 9274-1927",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56527,5 +56543,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T17:49:01.456Z"
+  "updatedAt": "2026-12-29T17:58:30.992Z"
 }
