@@ -57807,6 +57807,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9c3o3hp7qp0p",
+      "createdAt": "2026-12-29T23:25:31.709Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Lucas Felipe S Ramos",
+      "contatoCliente": "(47) 98839-6261",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Recuperação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57843,5 +57859,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:23:36.858Z"
+  "updatedAt": "2026-12-29T23:25:33.768Z"
 }
