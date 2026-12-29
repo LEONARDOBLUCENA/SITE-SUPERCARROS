@@ -57567,6 +57567,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9aqa33zb2ij9",
+      "createdAt": "2026-12-29T22:47:07.407Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Adry",
+      "contatoCliente": "+55 41 9655-8506",
+      "origem": "VOLTA10",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57603,5 +57619,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:46:40.959Z"
+  "updatedAt": "2026-12-29T22:47:09.260Z"
 }
