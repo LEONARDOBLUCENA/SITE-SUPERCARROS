@@ -57583,6 +57583,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9ar2s7714ly9",
+      "createdAt": "2026-12-29T22:47:44.599Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "~Leandro Heinz",
+      "contatoCliente": "+55 48 9683-8683",
+      "origem": "Outro",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57619,5 +57635,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:47:09.260Z"
+  "updatedAt": "2026-12-29T22:47:46.261Z"
 }
