@@ -14156,15 +14156,16 @@
       "dataAtendimento": "2026-09-29",
       "nomeCliente": "~Thais Neto",
       "contatoCliente": "+55 21 97958-1194",
-      "origem": "",
+      "origem": "Prime Gourmet",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-29",
+      "valorVenda": "270.00",
+      "numeroPedido": "32627",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-29T17:16:38.063Z"
     },
     {
       "id": "rmun19mo6q6iurq",
@@ -56474,5 +56475,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T17:15:15.002Z"
+  "updatedAt": "2026-12-29T17:16:38.063Z"
 }
