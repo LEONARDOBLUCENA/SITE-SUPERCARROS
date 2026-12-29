@@ -57631,6 +57631,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9bm4lz9ecgqs",
+      "createdAt": "2026-12-29T23:11:53.303Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Rafaela Matroniani",
+      "contatoCliente": "(11) 97364 4168",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Recuperação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57667,5 +57683,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:11:20.052Z"
+  "updatedAt": "2026-12-29T23:11:54.980Z"
 }
