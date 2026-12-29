@@ -52567,22 +52567,6 @@
       "vendedora": "gisele"
     },
     {
-      "id": "rmy06z7xr8wuo72",
-      "createdAt": "2026-12-23T13:52:10.479Z",
-      "dataAtendimento": "2026-12-23",
-      "nomeCliente": "~marcus Lahoz",
-      "contatoCliente": "+55 41 9689-3849",
-      "origem": "Upgrade Site",
-      "statusAtendimento": "Em negociação",
-      "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
-      "observacao": "",
-      "vendedora": "gisele"
-    },
-    {
       "id": "rmy08ztebehx8kc",
       "createdAt": "2026-12-23T14:48:37.523Z",
       "dataAtendimento": "2026-12-23",
@@ -56624,5 +56608,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T20:38:54.108Z"
+  "updatedAt": "2026-12-29T20:39:05.795Z"
 }
