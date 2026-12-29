@@ -56700,6 +56700,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy995bcxzpvde2",
+      "createdAt": "2026-12-29T22:02:49.665Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 92 9176-6625",
+      "origem": "VOLTA10",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56736,5 +56752,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:02:38.060Z"
+  "updatedAt": "2026-12-29T22:02:51.297Z"
 }
