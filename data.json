@@ -57100,6 +57100,22 @@
       "statusPagamento": "Pendente",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy99mzf1ohttq0",
+      "createdAt": "2026-12-29T22:16:33.997Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Thiago Giacomossi",
+      "contatoCliente": "+55 48 9867-0963",
+      "origem": "Outro",
+      "statusAtendimento": "Outros",
+      "produtoInteresse": "venda de carro byd",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57136,5 +57152,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:15:49.078Z"
+  "updatedAt": "2026-12-29T22:16:35.540Z"
 }
