@@ -56433,12 +56433,13 @@
       "origem": "Carrinho Abandonado",
       "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
+      "dataVenda": "2026-12-29",
+      "valorVenda": "297.00",
       "numeroPedido": "23605",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-29T17:47:46.912Z"
     },
     {
       "id": "rmy8z0izvxlsdxt",
@@ -56525,5 +56526,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T17:46:42.746Z"
+  "updatedAt": "2026-12-29T17:47:46.912Z"
 }
