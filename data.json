@@ -56972,6 +56972,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy99co7dbwnhtu",
+      "createdAt": "2026-12-29T22:08:32.905Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "evelin",
+      "contatoCliente": "+55 31 8529-5186",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57008,5 +57024,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:08:11.444Z"
+  "updatedAt": "2026-12-29T22:08:34.637Z"
 }
