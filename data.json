@@ -57711,6 +57711,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9bou8bfr6toj",
+      "createdAt": "2026-12-29T23:13:59.819Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Sarita Galbes",
+      "contatoCliente": "(19) 98363 6689",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Recuperação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57747,5 +57763,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:13:40.291Z"
+  "updatedAt": "2026-12-29T23:14:01.552Z"
 }
