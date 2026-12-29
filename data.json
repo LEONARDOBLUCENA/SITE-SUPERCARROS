@@ -57535,6 +57535,22 @@
       "vendedora": "bruna",
       "vendedoraFinalizou": "gisele",
       "compartilhado": true
+    },
+    {
+      "id": "rmy9ap36682x9vy",
+      "createdAt": "2026-12-29T22:46:11.790Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "~Edi Muxfeldt",
+      "contatoCliente": "+55 54 9135-8225",
+      "origem": "Vídeos",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57571,5 +57587,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:45:56.340Z"
+  "updatedAt": "2026-12-29T22:46:13.853Z"
 }
