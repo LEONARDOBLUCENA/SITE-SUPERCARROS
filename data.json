@@ -57469,6 +57469,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9an476klzl25",
+      "createdAt": "2026-12-29T22:44:39.810Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "lucas",
+      "contatoCliente": "+55 94 8448-3710",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57505,5 +57521,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:44:14.712Z"
+  "updatedAt": "2026-12-29T22:44:41.510Z"
 }
