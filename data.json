@@ -56748,6 +56748,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy996hmck6669n",
+      "createdAt": "2026-12-29T22:03:44.436Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Lilian Velez  @lilianfisiopelvica+55 67 9918-1950",
+      "contatoCliente": "+55 67 9918-1950",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56784,5 +56800,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:03:30.116Z"
+  "updatedAt": "2026-12-29T22:03:46.063Z"
 }
