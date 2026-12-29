@@ -56341,6 +56341,22 @@
       "observacao": "",
       "vendedora": "bruna",
       "updatedAt": "2026-12-28T17:37:36.375Z"
+    },
+    {
+      "id": "rmy8nvpfczd65bs",
+      "createdAt": "2026-12-29T12:07:29.400Z",
+      "dataAtendimento": "2026-12-27",
+      "nomeCliente": "~Henrique Vaz Sforsim",
+      "contatoCliente": "+55 11 95822-9359",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56377,5 +56393,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-28T17:37:36.375Z"
+  "updatedAt": "2026-12-29T12:07:31.027Z"
 }
