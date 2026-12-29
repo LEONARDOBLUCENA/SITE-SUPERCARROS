@@ -57325,6 +57325,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9aj2bp3ke143",
+      "createdAt": "2026-12-29T22:41:30.757Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "~Wallace Oliveira 🍺🥩",
+      "contatoCliente": "+55 31 9299-4280",
+      "origem": "Vídeos",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57361,5 +57377,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:41:19.167Z"
+  "updatedAt": "2026-12-29T22:41:32.374Z"
 }
