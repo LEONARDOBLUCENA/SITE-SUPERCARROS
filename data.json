@@ -56357,6 +56357,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy8offgfm3kszo",
+      "createdAt": "2026-12-29T12:22:49.599Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 81 9924-1883",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56393,5 +56409,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T12:07:31.027Z"
+  "updatedAt": "2026-12-29T12:22:50.743Z"
 }
