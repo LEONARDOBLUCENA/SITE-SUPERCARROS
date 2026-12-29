@@ -56556,6 +56556,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-12-29T18:23:34.224Z"
+    },
+    {
+      "id": "rmy92j9mmnz0grl",
+      "createdAt": "2026-12-29T18:57:43.294Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Teófilo junior",
+      "contatoCliente": "+55 22 99809-1088",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-29",
+      "valorVenda": "1470.00",
+      "numeroPedido": "",
+      "statusPagamento": "Pendente",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56592,5 +56608,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T18:23:34.224Z"
+  "updatedAt": "2026-12-29T18:57:45.026Z"
 }
