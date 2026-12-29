@@ -56812,6 +56812,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9986719z6yck",
+      "createdAt": "2026-12-29T22:05:02.941Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "~Agropecuária Roso",
+      "contatoCliente": "+55 54 9909-4687",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56848,5 +56864,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:04:49.238Z"
+  "updatedAt": "2026-12-29T22:05:05.104Z"
 }
