@@ -57004,6 +57004,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy99hp4oyj2aie",
+      "createdAt": "2026-12-29T22:12:27.384Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "~Benedito",
+      "contatoCliente": "+55 15 99770-7070",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57040,5 +57056,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:09:41.451Z"
+  "updatedAt": "2026-12-29T22:12:29.096Z"
 }
