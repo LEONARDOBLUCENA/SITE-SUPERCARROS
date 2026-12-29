@@ -57084,6 +57084,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy99lzlghanwxn",
+      "createdAt": "2026-12-29T22:15:47.572Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "gab",
+      "contatoCliente": "+55 11 98711-5293",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Link enviado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-29",
+      "valorVenda": "297.00",
+      "numeroPedido": "23619",
+      "statusPagamento": "Pendente",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57120,5 +57136,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:15:03.990Z"
+  "updatedAt": "2026-12-29T22:15:49.078Z"
 }
