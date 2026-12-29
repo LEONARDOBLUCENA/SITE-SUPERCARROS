@@ -56570,6 +56570,24 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy965cx88my929",
+      "createdAt": "2026-12-29T20:38:52.844Z",
+      "dataAtendimento": "2026-12-23",
+      "nomeCliente": "MARCUS ANDRE DE AZEVEDO LAHOZ",
+      "contatoCliente": "+55 41 9689-3849",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-29",
+      "valorVenda": "500.00",
+      "numeroPedido": "23233",
+      "statusPagamento": "Pago",
+      "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
+      "vendedora": "bruna",
+      "vendedoraFinalizou": "gisele",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -56606,5 +56624,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T20:38:14.229Z"
+  "updatedAt": "2026-12-29T20:38:54.108Z"
 }
