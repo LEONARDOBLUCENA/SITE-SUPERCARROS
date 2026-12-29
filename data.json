@@ -57679,6 +57679,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9bnu0hc7ahoc",
+      "createdAt": "2026-12-29T23:13:12.881Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Edipo Roso",
+      "contatoCliente": "(54) 99909 4687",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Recuperação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57715,5 +57731,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:12:43.686Z"
+  "updatedAt": "2026-12-29T23:13:14.956Z"
 }
