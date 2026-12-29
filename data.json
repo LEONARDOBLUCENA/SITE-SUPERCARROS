@@ -56908,6 +56908,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy99azh69u46wj",
+      "createdAt": "2026-12-29T22:07:14.202Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "~Edson Soares Leite",
+      "contatoCliente": "+55 19 99696-2830",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56944,5 +56960,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:06:52.415Z"
+  "updatedAt": "2026-12-29T22:07:15.827Z"
 }
