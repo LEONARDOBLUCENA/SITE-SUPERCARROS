@@ -57855,6 +57855,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9cj0ohhk9tf0",
+      "createdAt": "2026-12-29T23:37:27.857Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "~Maicon Luiz Scarmin",
+      "contatoCliente": "+55 16 99734-1529",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57891,5 +57907,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:37:08.645Z"
+  "updatedAt": "2026-12-29T23:37:29.076Z"
 }
