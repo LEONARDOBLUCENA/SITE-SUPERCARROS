@@ -57871,6 +57871,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9cjqtfaolc49",
+      "createdAt": "2026-12-29T23:38:01.731Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "~Gabriela Kowalski",
+      "contatoCliente": "+55 41 9841-1412",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57907,5 +57923,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:37:29.076Z"
+  "updatedAt": "2026-12-29T23:38:03.426Z"
 }
