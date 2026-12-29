@@ -57132,6 +57132,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy99r59rr29lwe",
+      "createdAt": "2026-12-29T22:19:48.207Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "luzia",
+      "contatoCliente": "+55 69 9346-1850",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57168,5 +57184,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:17:18.263Z"
+  "updatedAt": "2026-12-29T22:19:49.641Z"
 }
