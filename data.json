@@ -57727,6 +57727,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9bufwor90fgv",
+      "createdAt": "2026-12-29T23:18:21.192Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "nagila",
+      "contatoCliente": "+55 88 8884-1821",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Recuperação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57763,5 +57779,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:14:01.552Z"
+  "updatedAt": "2026-12-29T23:18:22.712Z"
 }
