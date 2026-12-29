@@ -57180,6 +57180,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9afc7tbcuglg",
+      "createdAt": "2026-12-29T22:38:36.953Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Jarbas",
+      "contatoCliente": "+55 71 8738-3222",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57216,5 +57232,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:38:04.176Z"
+  "updatedAt": "2026-12-29T22:38:38.590Z"
 }
