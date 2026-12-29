@@ -57228,6 +57228,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9ag6iyomtg96",
+      "createdAt": "2026-12-29T22:39:16.234Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "luigi",
+      "contatoCliente": "+55 47 8837-5187",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57264,5 +57280,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:39:06.698Z"
+  "updatedAt": "2026-12-29T22:39:18.022Z"
 }
