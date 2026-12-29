@@ -56684,6 +56684,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy99512wnrp3z4",
+      "createdAt": "2026-12-29T22:02:36.344Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Maiara",
+      "contatoCliente": "+55 11 97767-6923",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56720,5 +56736,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:02:14.803Z"
+  "updatedAt": "2026-12-29T22:02:38.060Z"
 }
