@@ -56844,6 +56844,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9991hdpejmjf",
+      "createdAt": "2026-12-29T22:05:43.489Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "~TAIS N. RIBEIRO",
+      "contatoCliente": "+55 55 9632-9076",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56880,5 +56896,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:05:22.624Z"
+  "updatedAt": "2026-12-29T22:05:45.265Z"
 }
