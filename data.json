@@ -57615,6 +57615,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9bldynrk8r3u",
+      "createdAt": "2026-12-29T23:11:18.767Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Sabrina Vilaça",
+      "contatoCliente": "(33) 99915 1723",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Recuperação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57651,5 +57667,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:10:53.981Z"
+  "updatedAt": "2026-12-29T23:11:20.052Z"
 }
