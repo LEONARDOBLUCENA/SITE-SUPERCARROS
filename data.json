@@ -57052,6 +57052,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy99j8xs8gx7v3",
+      "createdAt": "2026-12-29T22:13:39.712Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "leticia",
+      "contatoCliente": "+55 19 99713-4121",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57088,5 +57104,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:13:08.464Z"
+  "updatedAt": "2026-12-29T22:13:41.381Z"
 }
