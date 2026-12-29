@@ -56636,6 +56636,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy993cennsslqv",
+      "createdAt": "2026-12-29T22:01:17.711Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Sandro Signore",
+      "contatoCliente": "+55 45 9944-6239",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56672,5 +56688,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:00:42.773Z"
+  "updatedAt": "2026-12-29T22:01:19.151Z"
 }
