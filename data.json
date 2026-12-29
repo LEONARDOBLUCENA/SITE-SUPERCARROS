@@ -56365,14 +56365,15 @@
       "nomeCliente": "Sem nome",
       "contatoCliente": "+55 81 9924-1883",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-29",
+      "valorVenda": "3000.00",
+      "numeroPedido": "23591",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-29T14:40:46.629Z"
     },
     {
       "id": "rmy8oh2oz4hvr8i",
@@ -56441,5 +56442,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T14:19:32.527Z"
+  "updatedAt": "2026-12-29T14:40:46.629Z"
 }
