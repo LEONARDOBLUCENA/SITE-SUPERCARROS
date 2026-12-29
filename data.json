@@ -57647,6 +57647,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9bmq20eajuz3",
+      "createdAt": "2026-12-29T23:12:21.096Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Andre Rieger",
+      "contatoCliente": "(11) 99995 9593",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Recuperação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57683,5 +57699,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:11:54.980Z"
+  "updatedAt": "2026-12-29T23:12:22.464Z"
 }
