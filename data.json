@@ -56373,6 +56373,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy8oh2oz4hvr8i",
+      "createdAt": "2026-12-29T12:24:06.371Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "~Rosilene Costa",
+      "contatoCliente": "+55 21 99367-7102",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56409,5 +56425,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T12:22:50.743Z"
+  "updatedAt": "2026-12-29T12:24:08.087Z"
 }
