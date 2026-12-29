@@ -57517,6 +57517,24 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9aophh687uml",
+      "createdAt": "2026-12-29T22:45:54.053Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Guilherme",
+      "contatoCliente": "+55 19 98168-5896",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "[Compartilhado] Bruna iniciou; Gisele finalizou.",
+      "vendedora": "bruna",
+      "vendedoraFinalizou": "gisele",
+      "compartilhado": true
     }
   ],
   "siteVendas": [
@@ -57553,5 +57571,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:45:21.656Z"
+  "updatedAt": "2026-12-29T22:45:56.340Z"
 }
