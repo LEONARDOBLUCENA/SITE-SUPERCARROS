@@ -57196,6 +57196,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9afl1tqymn65",
+      "createdAt": "2026-12-29T22:38:48.401Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "renato",
+      "contatoCliente": "+55 84 8725-6459",
+      "origem": "VOLTA10",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57232,5 +57248,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:38:38.590Z"
+  "updatedAt": "2026-12-29T22:38:49.953Z"
 }
