@@ -57357,6 +57357,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9ak0rrwts18t",
+      "createdAt": "2026-12-29T22:42:15.399Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "keyla",
+      "contatoCliente": "+55 15 99667-0174",
+      "origem": "Vídeos",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57393,5 +57409,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:41:57.160Z"
+  "updatedAt": "2026-12-29T22:42:19.006Z"
 }
