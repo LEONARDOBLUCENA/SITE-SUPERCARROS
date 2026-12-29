@@ -57437,6 +57437,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9am45ev19ktc",
+      "createdAt": "2026-12-29T22:43:53.090Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "vlara",
+      "contatoCliente": "+55 11 94733-3415",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57473,5 +57489,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:43:34.859Z"
+  "updatedAt": "2026-12-29T22:43:54.625Z"
 }
