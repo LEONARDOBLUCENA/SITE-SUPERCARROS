@@ -57309,6 +57309,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9ais717ujss7",
+      "createdAt": "2026-12-29T22:41:17.629Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "~IRIS CONTRERAS",
+      "contatoCliente": "+56 9 9240 1803",
+      "origem": "Vídeos",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57345,5 +57361,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:41:03.481Z"
+  "updatedAt": "2026-12-29T22:41:19.167Z"
 }
