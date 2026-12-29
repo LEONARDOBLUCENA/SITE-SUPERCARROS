@@ -56892,6 +56892,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy99ah0764hcj5",
+      "createdAt": "2026-12-29T22:06:50.263Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "vivviane",
+      "contatoCliente": "+55 11 91144-3026",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56928,5 +56944,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:06:28.076Z"
+  "updatedAt": "2026-12-29T22:06:52.415Z"
 }
