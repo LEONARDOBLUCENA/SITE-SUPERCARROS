@@ -56539,6 +56539,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy91487f0eaf40",
+      "createdAt": "2026-12-29T18:18:01.995Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "prince",
+      "contatoCliente": "+55 21 99123-0446",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Link enviado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-29",
+      "valorVenda": "1128.50",
+      "numeroPedido": "23607",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56575,5 +56591,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T17:59:49.567Z"
+  "updatedAt": "2026-12-29T18:18:03.173Z"
 }
