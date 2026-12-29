@@ -56668,6 +56668,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy994j8ujblsk4",
+      "createdAt": "2026-12-29T22:02:13.230Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "j",
+      "contatoCliente": "+55 21 98183-0002",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56704,5 +56720,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:01:57.777Z"
+  "updatedAt": "2026-12-29T22:02:14.803Z"
 }
