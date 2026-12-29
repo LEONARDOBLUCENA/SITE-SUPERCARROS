@@ -56940,6 +56940,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy99bts9hsi5r1",
+      "createdAt": "2026-12-29T22:07:53.481Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "~Thayã Coelho Peixoto",
+      "contatoCliente": "+55 95 9128-5581",
+      "origem": "Agendamento",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56976,5 +56992,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:07:35.003Z"
+  "updatedAt": "2026-12-29T22:07:55.108Z"
 }
