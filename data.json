@@ -57020,6 +57020,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy99i6ffmgtfb1",
+      "createdAt": "2026-12-29T22:12:49.803Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Jaqueline ",
+      "contatoCliente": "+55 19 98170-9945",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57056,5 +57072,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:12:29.096Z"
+  "updatedAt": "2026-12-29T22:12:51.614Z"
 }
