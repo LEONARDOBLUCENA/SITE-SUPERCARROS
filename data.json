@@ -56732,6 +56732,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy996581gjv9oe",
+      "createdAt": "2026-12-29T22:03:28.369Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Eni",
+      "contatoCliente": "+55 34 8824-6461",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56768,5 +56784,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:03:15.155Z"
+  "updatedAt": "2026-12-29T22:03:30.116Z"
 }
