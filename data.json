@@ -56988,6 +56988,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy99e3rp2f3t6u",
+      "createdAt": "2026-12-29T22:09:39.733Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "~Rodrigo Simonetti",
+      "contatoCliente": "+55 11 95619-3644",
+      "origem": "Outro",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "dreams",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57024,5 +57040,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:08:34.637Z"
+  "updatedAt": "2026-12-29T22:09:41.451Z"
 }
