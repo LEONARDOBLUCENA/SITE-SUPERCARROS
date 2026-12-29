@@ -57116,6 +57116,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy99nwat1l6tt8",
+      "createdAt": "2026-12-29T22:17:16.613Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "~Dra Sibeli Alves",
+      "contatoCliente": "+55 74 9969-2688",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "23615",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57152,5 +57168,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:16:35.540Z"
+  "updatedAt": "2026-12-29T22:17:18.263Z"
 }
