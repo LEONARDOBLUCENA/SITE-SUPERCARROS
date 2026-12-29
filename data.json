@@ -57695,6 +57695,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy9bodsp12ofo1",
+      "createdAt": "2026-12-29T23:13:38.521Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "Ana Muniz",
+      "contatoCliente": "(22) 97401 8837",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Recuperação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57731,5 +57747,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:13:14.956Z"
+  "updatedAt": "2026-12-29T23:13:40.291Z"
 }
