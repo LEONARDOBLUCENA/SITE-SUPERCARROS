@@ -56422,6 +56422,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy8yvgk8aqca1p",
+      "createdAt": "2026-12-29T17:15:13.688Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "cristovao",
+      "contatoCliente": "+55 82 9832-2998",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "23605",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -56458,5 +56474,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T17:09:03.409Z"
+  "updatedAt": "2026-12-29T17:15:15.002Z"
 }
