@@ -57036,6 +57036,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmy99ijgbyq5k1p",
+      "createdAt": "2026-12-29T22:13:06.683Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "renata",
+      "contatoCliente": "+55 28 99252-2848",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57072,5 +57088,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T22:12:51.614Z"
+  "updatedAt": "2026-12-29T22:13:08.464Z"
 }
