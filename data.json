@@ -56547,14 +56547,15 @@
       "nomeCliente": "prince",
       "contatoCliente": "+55 21 99123-0446",
       "origem": "Prime Gourmet",
-      "statusAtendimento": "Link enviado",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-29",
       "valorVenda": "1128.50",
       "numeroPedido": "23607",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-29T18:23:34.224Z"
     }
   ],
   "siteVendas": [
@@ -56591,5 +56592,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T18:18:03.173Z"
+  "updatedAt": "2026-12-29T18:23:34.224Z"
 }
