@@ -58325,6 +58325,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyahs6xpwniuv0",
+      "createdAt": "2026-12-30T18:52:20.125Z",
+      "dataAtendimento": "2026-12-30",
+      "nomeCliente": "ANTONIO CARLOS SENA",
+      "contatoCliente": "+55 21 99038-1289 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58361,5 +58377,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T18:52:06.946Z"
+  "updatedAt": "2026-12-30T18:52:21.697Z"
 }
