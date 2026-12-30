@@ -58486,6 +58486,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyaie7ddgdsdye",
+      "createdAt": "2026-12-30T19:09:27.121Z",
+      "dataAtendimento": "2026-12-28",
+      "nomeCliente": "Lucas Patrick",
+      "contatoCliente": "+55 73 8851-5122 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58522,5 +58538,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T19:09:10.778Z"
+  "updatedAt": "2026-12-30T19:09:29.146Z"
 }
