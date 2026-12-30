@@ -58502,6 +58502,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyaifoapfjwlby",
+      "createdAt": "2026-12-30T19:10:35.713Z",
+      "dataAtendimento": "2026-12-28",
+      "nomeCliente": "David G",
+      "contatoCliente": "+55 89 8144-2489 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58538,5 +58554,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T19:09:29.146Z"
+  "updatedAt": "2026-12-30T19:10:37.366Z"
 }
