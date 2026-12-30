@@ -58374,6 +58374,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyaht91p1kwfna",
+      "createdAt": "2026-12-30T18:53:09.517Z",
+      "dataAtendimento": "2026-12-28",
+      "nomeCliente": "Idenilson Oliveira",
+      "contatoCliente": "+55 11 98551-0829 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58410,5 +58426,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T18:54:59.179Z"
+  "updatedAt": "2026-12-30T18:53:11.230Z"
 }
