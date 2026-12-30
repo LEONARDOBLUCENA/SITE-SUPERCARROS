@@ -57999,6 +57999,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmya2pzdqkt3eyf",
+      "createdAt": "2026-12-30T11:50:42.782Z",
+      "dataAtendimento": "2026-12-30",
+      "nomeCliente": "~Zaide",
+      "contatoCliente": "+55 88 8175-9527",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -58035,5 +58051,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-30T11:45:03.511Z"
+  "updatedAt": "2026-12-30T11:50:44.231Z"
 }
