@@ -58196,6 +58196,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyah1zx98gtl5i",
+      "createdAt": "2026-12-30T18:31:57.981Z",
+      "dataAtendimento": "2026-12-30",
+      "nomeCliente": "Carla Gabriele",
+      "contatoCliente": "+55 21 99754-5469",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-30",
+      "valorVenda": "880.00",
+      "numeroPedido": "23681",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -58232,5 +58248,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T18:28:34.687Z"
+  "updatedAt": "2026-12-30T18:31:59.151Z"
 }
