@@ -57887,6 +57887,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmya257hdwkvpvp",
+      "createdAt": "2026-12-30T11:34:33.505Z",
+      "dataAtendimento": "2026-12-29",
+      "nomeCliente": "jaoa vitor",
+      "contatoCliente": "+55 19 98340-4116",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57923,5 +57939,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-29T23:38:03.426Z"
+  "updatedAt": "2026-12-30T11:34:34.666Z"
 }
