@@ -58031,6 +58031,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmya38jp9bshkgm",
+      "createdAt": "2026-12-30T12:05:08.925Z",
+      "dataAtendimento": "2026-12-30",
+      "nomeCliente": "~Humberto Mateus",
+      "contatoCliente": "+55 83 9661-8330",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -58067,5 +58083,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-30T11:52:18.401Z"
+  "updatedAt": "2026-12-30T12:05:10.646Z"
 }
