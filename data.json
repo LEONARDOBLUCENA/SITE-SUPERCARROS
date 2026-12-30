@@ -58390,6 +58390,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyahvg9voye6l1",
+      "createdAt": "2026-12-30T18:54:52.195Z",
+      "dataAtendimento": "2026-12-28",
+      "nomeCliente": "Kühl Rodrigo",
+      "contatoCliente": "+55 47 9154-5666 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58426,5 +58442,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T18:53:11.230Z"
+  "updatedAt": "2026-12-30T18:54:53.782Z"
 }
