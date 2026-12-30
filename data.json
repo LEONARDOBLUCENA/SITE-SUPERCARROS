@@ -58406,6 +58406,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyaibgbe0hrqm4",
+      "createdAt": "2026-12-30T19:07:18.746Z",
+      "dataAtendimento": "2026-12-28",
+      "nomeCliente": "Gabriela Vieira",
+      "contatoCliente": "+55 27 99660-8356 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58442,5 +58458,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T18:54:53.782Z"
+  "updatedAt": "2026-12-30T19:07:20.252Z"
 }
