@@ -52084,14 +52084,15 @@
       "nomeCliente": "~Cassiano Morais",
       "contatoCliente": "+55 54 8428-5983",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-30",
+      "valorVenda": "749.00",
+      "numeroPedido": "23659",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-30T15:44:46.932Z"
     },
     {
       "id": "rmxwm8bgb1bsd85",
@@ -58166,5 +58167,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T15:02:51.746Z"
+  "updatedAt": "2026-12-30T15:44:46.932Z"
 }
