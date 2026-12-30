@@ -58009,7 +58009,7 @@
       "nomeCliente": "~Zaide",
       "contatoCliente": "+55 88 8175-9527",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-30",
       "valorVenda": "360.00",
@@ -58017,7 +58017,7 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-30T17:09:45.195Z"
+      "updatedAt": "2026-12-30T18:41:15.127Z"
     },
     {
       "id": "rmya2rzrcm6qehi",
@@ -58280,5 +58280,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T18:39:01.503Z"
+  "updatedAt": "2026-12-30T18:41:15.127Z"
 }
