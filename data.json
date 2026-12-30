@@ -58011,12 +58011,13 @@
       "origem": "WhatsApp",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-30",
+      "valorVenda": "360.00",
+      "numeroPedido": "23663",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-30T17:09:45.195Z"
     },
     {
       "id": "rmya2rzrcm6qehi",
@@ -58167,5 +58168,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T15:44:46.932Z"
+  "updatedAt": "2026-12-30T17:09:45.195Z"
 }
