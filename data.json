@@ -58164,6 +58164,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyagwcm6wc8ur7",
+      "createdAt": "2026-12-30T18:27:34.494Z",
+      "dataAtendimento": "2026-12-30",
+      "nomeCliente": "mateus",
+      "contatoCliente": "+55 51 9989-4143",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -58200,5 +58216,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T18:09:14.947Z"
+  "updatedAt": "2026-12-30T18:27:36.595Z"
 }
