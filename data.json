@@ -57959,14 +57959,15 @@
       "nomeCliente": "rodrigo",
       "contatoCliente": "+55 11 96996-4665",
       "origem": "Patrocinados",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-30",
+      "valorVenda": "350.00",
+      "numeroPedido": "23643",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-30T12:48:15.641Z"
     },
     {
       "id": "rmya2gftmkvgyd5",
@@ -58083,5 +58084,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-30T12:05:10.646Z"
+  "updatedAt": "2026-12-30T12:48:15.641Z"
 }
