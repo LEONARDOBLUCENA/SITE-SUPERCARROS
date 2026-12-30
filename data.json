@@ -58422,6 +58422,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyaic1s3elwkph",
+      "createdAt": "2026-12-30T19:07:46.563Z",
+      "dataAtendimento": "2026-12-28",
+      "nomeCliente": "Vanderleia",
+      "contatoCliente": "+55 54 9632-2622 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58458,5 +58474,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T19:07:20.252Z"
+  "updatedAt": "2026-12-30T19:07:48.641Z"
 }
