@@ -56317,14 +56317,15 @@
       "nomeCliente": "~Henrique Vaz Sforsim",
       "contatoCliente": "+55 11 95822-9359",
       "origem": "Patrocinados",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-30",
+      "valorVenda": "137.00",
+      "numeroPedido": "23653",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-30T18:42:57.960Z"
     },
     {
       "id": "rmy8offgfm3kszo",
@@ -58312,5 +58313,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T18:39:49.847Z"
+  "updatedAt": "2026-12-30T18:42:57.960Z"
 }
