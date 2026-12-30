@@ -57935,6 +57935,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmya2dqhaqsyyd1",
+      "createdAt": "2026-12-30T11:41:11.374Z",
+      "dataAtendimento": "2026-12-30",
+      "nomeCliente": "amanda",
+      "contatoCliente": "+55 11 96713-6951",
+      "origem": "Vídeos",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57971,5 +57987,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-30T11:36:07.640Z"
+  "updatedAt": "2026-12-30T11:41:12.277Z"
 }
