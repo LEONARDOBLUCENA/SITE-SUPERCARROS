@@ -58064,6 +58064,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmya5etjrari1pb",
+      "createdAt": "2026-12-30T13:06:00.855Z",
+      "dataAtendimento": "2026-12-30",
+      "nomeCliente": "~João Suzin",
+      "contatoCliente": "+55 96 9196-4858",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -58100,5 +58116,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-30T12:59:42.913Z"
+  "updatedAt": "2026-12-30T13:06:02.418Z"
 }
