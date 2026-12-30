@@ -57903,6 +57903,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmya25h39sy4o6q",
+      "createdAt": "2026-12-30T11:34:45.957Z",
+      "dataAtendimento": "2026-12-30",
+      "nomeCliente": "Carlos",
+      "contatoCliente": "+55 71 9100-5105",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57939,5 +57955,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-30T11:34:34.666Z"
+  "updatedAt": "2026-12-30T11:34:47.088Z"
 }
