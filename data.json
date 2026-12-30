@@ -58454,6 +58454,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyaid9lbl6ajou",
+      "createdAt": "2026-12-30T19:08:43.343Z",
+      "dataAtendimento": "2026-12-28",
+      "nomeCliente": "Jeanne",
+      "contatoCliente": "+55 37 9170-6889 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58490,5 +58506,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T19:08:22.098Z"
+  "updatedAt": "2026-12-30T19:08:45.167Z"
 }
