@@ -58438,6 +58438,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyaicrmk4tyhuz",
+      "createdAt": "2026-12-30T19:08:20.060Z",
+      "dataAtendimento": "2026-12-28",
+      "nomeCliente": "GranBuild",
+      "contatoCliente": "+55 43 9981-4652 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58474,5 +58490,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T19:07:48.641Z"
+  "updatedAt": "2026-12-30T19:08:22.098Z"
 }
