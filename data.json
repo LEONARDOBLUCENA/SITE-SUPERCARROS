@@ -58074,12 +58074,13 @@
       "origem": "Upgrade Site",
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-30",
+      "valorVenda": "700.00",
+      "numeroPedido": "23647",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-30T13:52:18.868Z"
     },
     {
       "id": "rmya6olvcc8awhv",
@@ -58132,5 +58133,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-30T13:41:38.382Z"
+  "updatedAt": "2026-12-30T13:52:18.868Z"
 }
