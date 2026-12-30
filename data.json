@@ -58534,6 +58534,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyapm01tsq6886",
+      "createdAt": "2026-12-30T22:31:28.194Z",
+      "dataAtendimento": "2026-12-30",
+      "nomeCliente": "Matheus ",
+      "contatoCliente": "+55 51 92004-2366",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "228.00",
+      "numeroPedido": "23683",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58570,5 +58586,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T19:11:07.758Z"
+  "updatedAt": "2026-12-30T22:31:29.658Z"
 }
