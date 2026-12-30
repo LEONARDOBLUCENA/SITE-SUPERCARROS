@@ -58132,6 +58132,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyaf6rxzkz675c",
+      "createdAt": "2026-12-30T17:39:41.687Z",
+      "dataAtendimento": "2026-12-30",
+      "nomeCliente": "bia",
+      "contatoCliente": "+55 11 96337-4361",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -58168,5 +58184,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T17:09:45.195Z"
+  "updatedAt": "2026-12-30T17:39:42.878Z"
 }
