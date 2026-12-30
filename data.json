@@ -58109,14 +58109,15 @@
       "nomeCliente": "~Jonny",
       "contatoCliente": "+55 41 9623-8688",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Recuperação",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-30",
       "valorVenda": "297.00",
       "numeroPedido": "23651",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-30T18:54:59.178Z"
     },
     {
       "id": "rmya9l297anadce",
@@ -58409,5 +58410,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T18:52:53.128Z"
+  "updatedAt": "2026-12-30T18:54:59.179Z"
 }
