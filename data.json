@@ -58341,6 +58341,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyahsi1qkzgljo",
+      "createdAt": "2026-12-30T18:52:34.526Z",
+      "dataAtendimento": "2026-12-28",
+      "nomeCliente": "Sem nome ",
+      "contatoCliente": "+55 92 8436-0941",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58377,5 +58393,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T18:52:21.697Z"
+  "updatedAt": "2026-12-30T18:52:36.405Z"
 }
