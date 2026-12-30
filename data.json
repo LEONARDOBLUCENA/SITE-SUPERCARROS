@@ -58518,6 +58518,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyaigbqyqx7wix",
+      "createdAt": "2026-12-30T19:11:06.106Z",
+      "dataAtendimento": "2026-12-28",
+      "nomeCliente": "Tales Maguetas",
+      "contatoCliente": "+55 17 99673-1747 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58554,5 +58570,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T19:10:37.366Z"
+  "updatedAt": "2026-12-30T19:11:07.758Z"
 }
