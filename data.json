@@ -58228,6 +58228,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyahb12ajlnnbz",
+      "createdAt": "2026-12-30T18:38:59.362Z",
+      "dataAtendimento": "2026-12-30",
+      "nomeCliente": "Marcos",
+      "contatoCliente": "+55 62 9210-9415 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58264,5 +58280,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T18:38:46.097Z"
+  "updatedAt": "2026-12-30T18:39:01.503Z"
 }
