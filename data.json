@@ -58309,6 +58309,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyahrver6kobc0",
+      "createdAt": "2026-12-30T18:52:05.187Z",
+      "dataAtendimento": "2026-12-28",
+      "nomeCliente": "Jocelio Filho",
+      "contatoCliente": "+55 13 99628-1091 ",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58345,5 +58361,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T18:51:46.019Z"
+  "updatedAt": "2026-12-30T18:52:06.946Z"
 }
