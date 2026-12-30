@@ -57919,6 +57919,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmya2779q5x0ma7",
+      "createdAt": "2026-12-30T11:36:06.542Z",
+      "dataAtendimento": "2026-12-30",
+      "nomeCliente": "ana caroline",
+      "contatoCliente": "+55 85 8908-3443",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -57955,5 +57971,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-30T11:34:47.088Z"
+  "updatedAt": "2026-12-30T11:36:07.640Z"
 }
