@@ -58021,17 +58021,18 @@
       "id": "rmya2rzrcm6qehi",
       "createdAt": "2026-12-30T11:52:16.584Z",
       "dataAtendimento": "2026-12-30",
-      "nomeCliente": "Sem nome",
+      "nomeCliente": "brunoi",
       "contatoCliente": "+55 49 9933-9220",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-30",
+      "valorVenda": "297.00",
+      "numeroPedido": "23645",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-30T13:53:09.988Z"
     },
     {
       "id": "rmya38jp9bshkgm",
@@ -58133,5 +58134,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-30T13:52:36.391Z"
+  "updatedAt": "2026-12-30T13:53:09.988Z"
 }
