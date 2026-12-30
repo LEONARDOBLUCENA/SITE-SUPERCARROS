@@ -58072,7 +58072,7 @@
       "nomeCliente": "~João Suzin",
       "contatoCliente": "+55 96 9196-4858",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "2026-12-30",
       "valorVenda": "700.00",
@@ -58080,7 +58080,7 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-30T13:52:18.868Z"
+      "updatedAt": "2026-12-30T13:52:36.391Z"
     },
     {
       "id": "rmya6olvcc8awhv",
@@ -58133,5 +58133,5 @@
       "updatedAt": "2026-12-28T12:25:29.905Z"
     }
   ],
-  "updatedAt": "2026-12-30T13:52:18.868Z"
+  "updatedAt": "2026-12-30T13:52:36.391Z"
 }
