@@ -58114,6 +58114,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmya9l297anadce",
+      "createdAt": "2026-12-30T15:02:50.539Z",
+      "dataAtendimento": "2026-12-30",
+      "nomeCliente": "Juliana Coratini",
+      "contatoCliente": "+55 21 99730-4495 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "456.00",
+      "numeroPedido": "23665",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58150,5 +58166,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-30T14:10:03.155Z"
+  "updatedAt": "2026-12-30T15:02:51.746Z"
 }
