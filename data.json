@@ -58688,7 +58688,7 @@
       "dataAtendimento": "2026-12-31",
       "nomeCliente": "~Priscilla Nielly",
       "contatoCliente": "+55 86 9835-8327",
-      "origem": "Upgrade Site",
+      "origem": "Prime Gourmet",
       "statusAtendimento": "Dúvidas",
       "produtoInteresse": "",
       "dataVenda": "",
@@ -58696,7 +58696,8 @@
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-31T18:00:24.107Z"
     },
     {
       "id": "rmybuu2bk1l8rki",
@@ -58750,5 +58751,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T17:53:08.439Z"
+  "updatedAt": "2026-12-31T18:00:24.107Z"
 }
