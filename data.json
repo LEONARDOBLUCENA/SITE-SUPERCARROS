@@ -58894,6 +58894,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyc1p2yu26gvo0",
+      "createdAt": "2026-12-31T20:57:33.510Z",
+      "dataAtendimento": "2026-12-31",
+      "nomeCliente": "matheus oliveira",
+      "contatoCliente": "+55 11 93209-1975",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -58930,5 +58946,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T20:54:34.985Z"
+  "updatedAt": "2026-12-31T20:57:34.379Z"
 }
