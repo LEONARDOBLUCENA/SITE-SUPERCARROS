@@ -58633,6 +58633,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyboas3v5w3bgj",
+      "createdAt": "2026-12-31T14:42:31.243Z",
+      "dataAtendimento": "2026-12-31",
+      "nomeCliente": "Cristhian schmitz",
+      "contatoCliente": "+55 21 98631-8687 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "267.30",
+      "numeroPedido": "23711",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58669,5 +58685,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T13:10:02.065Z"
+  "updatedAt": "2026-12-31T14:42:32.279Z"
 }
