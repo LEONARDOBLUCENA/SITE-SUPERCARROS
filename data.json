@@ -58705,14 +58705,15 @@
       "nomeCliente": "~Alyson Miranda",
       "contatoCliente": "+55 11 94516-9745",
       "origem": "WhatsApp",
-      "statusAtendimento": "Dúvidas",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
-      "dataVenda": "",
-      "valorVenda": "",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "dataVenda": "2026-12-31",
+      "valorVenda": "1370.00",
+      "numeroPedido": "23727",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2026-12-31T17:53:08.439Z"
     }
   ],
   "siteVendas": [
@@ -58749,5 +58750,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T17:45:30.564Z"
+  "updatedAt": "2026-12-31T17:53:08.439Z"
 }
