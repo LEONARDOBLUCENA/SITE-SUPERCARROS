@@ -58558,14 +58558,15 @@
       "nomeCliente": "Edilene Gomes Zollo",
       "contatoCliente": "(79) 99803-9934",
       "origem": "Cara de Mau",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "85.50",
       "numeroPedido": "23685",
-      "statusPagamento": "",
+      "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2026-12-31T10:43:51.520Z"
     }
   ],
   "siteVendas": [
@@ -58602,5 +58603,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T10:43:39.364Z"
+  "updatedAt": "2026-12-31T10:43:51.520Z"
 }
