@@ -58681,6 +58681,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmybutn401eaq5z",
+      "createdAt": "2026-12-31T17:45:08.928Z",
+      "dataAtendimento": "2026-12-31",
+      "nomeCliente": "~Priscilla Nielly",
+      "contatoCliente": "+55 86 9835-8327",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -58717,5 +58733,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T17:11:44.464Z"
+  "updatedAt": "2026-12-31T17:45:10.369Z"
 }
