@@ -58768,7 +58768,7 @@
       "id": "rmybvv1jm4r1836",
       "createdAt": "2026-12-31T18:14:13.906Z",
       "dataAtendimento": "2026-12-31",
-      "nomeCliente": "paola",
+      "nomeCliente": "paola - só ingressos",
       "contatoCliente": "53) 98409-3978",
       "origem": "Upgrade Site",
       "statusAtendimento": "Pedido finalizado",
@@ -58780,7 +58780,8 @@
       "observacao": "[Compartilhado] Gisele iniciou; Bruna finalizou.",
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
-      "compartilhado": true
+      "compartilhado": true,
+      "updatedAt": "2026-12-31T18:14:47.666Z"
     }
   ],
   "siteVendas": [
@@ -58817,5 +58818,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T18:14:15.019Z"
+  "updatedAt": "2026-12-31T18:14:47.666Z"
 }
