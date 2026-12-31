@@ -58697,6 +58697,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmybuu2bk1l8rki",
+      "createdAt": "2026-12-31T17:45:28.640Z",
+      "dataAtendimento": "2026-12-31",
+      "nomeCliente": "~Alyson Miranda",
+      "contatoCliente": "+55 11 94516-9745",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -58733,5 +58749,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T17:45:10.369Z"
+  "updatedAt": "2026-12-31T17:45:30.564Z"
 }
