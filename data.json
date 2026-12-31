@@ -58617,6 +58617,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmybkzs6de8ucam",
+      "createdAt": "2026-12-31T13:09:59.269Z",
+      "dataAtendimento": "2026-12-31",
+      "nomeCliente": "Lucca",
+      "contatoCliente": "+55 93 9153-9468 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "23699",
+      "dataVenda": "",
+      "valorVenda": "282.15",
+      "numeroPedido": "",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58653,5 +58669,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T13:02:25.617Z"
+  "updatedAt": "2026-12-31T13:10:02.065Z"
 }
