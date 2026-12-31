@@ -58814,6 +58814,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyby5ozrlt5r0r",
+      "createdAt": "2026-12-31T19:18:30.087Z",
+      "dataAtendimento": "2026-12-31",
+      "nomeCliente": "~Italo falcao",
+      "contatoCliente": "+55 31 9459-2040",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -58850,5 +58866,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T19:08:33.338Z"
+  "updatedAt": "2026-12-31T19:18:31.154Z"
 }
