@@ -58567,6 +58567,22 @@
       "observacao": "",
       "vendedora": "bruna",
       "updatedAt": "2026-12-31T10:43:51.520Z"
+    },
+    {
+      "id": "rmybi204hgrk69z",
+      "createdAt": "2026-12-31T11:47:44.033Z",
+      "dataAtendimento": "2026-12-31",
+      "nomeCliente": "Andressa Vieira",
+      "contatoCliente": "+55 11 98014-1843 ",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "1311.00",
+      "numeroPedido": "23697",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58603,5 +58619,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T10:43:51.520Z"
+  "updatedAt": "2026-12-31T11:47:45.337Z"
 }
