@@ -58862,6 +58862,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmybz7qc15x0cuq",
+      "createdAt": "2026-12-31T19:48:04.753Z",
+      "dataAtendimento": "2026-12-31",
+      "nomeCliente": "Patrícia Rocha",
+      "contatoCliente": "(11) 91459 3315",
+      "origem": "Cara de Mau",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -58898,5 +58914,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T19:25:15.916Z"
+  "updatedAt": "2026-12-31T19:48:05.844Z"
 }
