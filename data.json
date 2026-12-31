@@ -58649,6 +58649,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyboglg5hpflr9",
+      "createdAt": "2026-12-31T14:47:02.549Z",
+      "dataAtendimento": "2026-12-28",
+      "nomeCliente": "Regina ",
+      "contatoCliente": "+55 31 9669-5530",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2026-12-31",
+      "valorVenda": "137.00",
+      "numeroPedido": "23715",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58685,5 +58701,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T14:42:32.279Z"
+  "updatedAt": "2026-12-31T14:47:03.920Z"
 }
