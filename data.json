@@ -58798,6 +58798,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmybxsv5zw7ua22",
+      "createdAt": "2026-12-31T19:08:31.559Z",
+      "dataAtendimento": "2026-12-31",
+      "nomeCliente": "Vinicius",
+      "contatoCliente": "+55 11 99402-0916",
+      "origem": "Vídeos",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -58834,5 +58850,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T19:08:14.711Z"
+  "updatedAt": "2026-12-31T19:08:33.338Z"
 }
