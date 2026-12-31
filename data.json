@@ -14161,11 +14161,11 @@
       "produtoInteresse": "",
       "dataVenda": "2026-12-29",
       "valorVenda": "270.00",
-      "numeroPedido": "32627",
+      "numeroPedido": "23601",
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2026-12-29T17:47:58.527Z"
+      "updatedAt": "2026-12-31T18:17:48.627Z"
     },
     {
       "id": "rmun19mo6q6iurq",
@@ -58818,5 +58818,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T18:14:47.666Z"
+  "updatedAt": "2026-12-31T18:17:48.627Z"
 }
