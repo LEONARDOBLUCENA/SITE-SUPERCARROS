@@ -58830,6 +58830,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmybyb0o8k7ak1d",
+      "createdAt": "2026-12-31T19:22:38.504Z",
+      "dataAtendimento": "2026-12-31",
+      "nomeCliente": "wf",
+      "contatoCliente": "+55 21 98919-8915",
+      "origem": "Patrocinados",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -58866,5 +58882,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T19:18:31.154Z"
+  "updatedAt": "2026-12-31T19:22:39.552Z"
 }
