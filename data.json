@@ -58715,6 +58715,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2026-12-31T17:53:08.439Z"
+    },
+    {
+      "id": "rmybvdueb6zjswl",
+      "createdAt": "2026-12-31T18:00:51.491Z",
+      "dataAtendimento": "2026-12-31",
+      "nomeCliente": "~Bruno Niewinski",
+      "contatoCliente": "+55 55 9722-1465",
+      "origem": "Voucher Porsche",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -58751,5 +58767,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T18:00:24.107Z"
+  "updatedAt": "2026-12-31T18:00:52.779Z"
 }
