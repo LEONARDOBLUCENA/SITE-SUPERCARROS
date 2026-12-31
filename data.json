@@ -58601,6 +58601,22 @@
       "vendedora": "gisele",
       "vendedoraFinalizou": "bruna",
       "compartilhado": true
+    },
+    {
+      "id": "rmybkq0xlcnnwoi",
+      "createdAt": "2026-12-31T13:02:24.057Z",
+      "dataAtendimento": "2026-12-31",
+      "nomeCliente": "Maicon Schultz De Oliveira",
+      "contatoCliente": "+55 51 9351-2429",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "658.35",
+      "numeroPedido": "23705",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -58637,5 +58653,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2026-12-31T12:16:35.362Z"
+  "updatedAt": "2026-12-31T13:02:25.617Z"
 }
