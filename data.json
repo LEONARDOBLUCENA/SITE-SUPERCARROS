@@ -59146,11 +59146,12 @@
       "statusAtendimento": "Primeiro atendimento",
       "produtoInteresse": "",
       "dataVenda": "",
-      "valorVenda": "",
+      "valorVenda": "590.00",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2027-01-01T20:42:59.288Z"
     },
     {
       "id": "rmydgld3ijlth34",
@@ -59204,5 +59205,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T20:42:46.306Z"
+  "updatedAt": "2027-01-01T20:42:59.288Z"
 }
