@@ -59151,6 +59151,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmydgld3ijlth34",
+      "createdAt": "2027-01-01T20:42:20.430Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "~Felipe Goulart",
+      "contatoCliente": "+55 41 9766-3297",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59187,5 +59203,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T20:41:38.521Z"
+  "updatedAt": "2027-01-01T20:42:21.960Z"
 }
