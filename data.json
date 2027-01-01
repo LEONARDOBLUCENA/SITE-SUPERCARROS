@@ -59459,6 +59459,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmydjr5t0g369ez",
+      "createdAt": "2027-01-01T22:10:49.764Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "dani",
+      "contatoCliente": "+55 41 9743-3078",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59495,5 +59511,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T22:10:35.739Z"
+  "updatedAt": "2027-01-01T22:10:51.976Z"
 }
