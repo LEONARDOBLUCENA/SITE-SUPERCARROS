@@ -59006,6 +59006,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyd8b6l5kocuep",
+      "createdAt": "2027-01-01T16:50:28.505Z",
+      "dataAtendimento": "2026-12-31",
+      "nomeCliente": "Artur Tosta Marques",
+      "contatoCliente": "(62) 99499-7382",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2027-01-01",
+      "valorVenda": "253.93",
+      "numeroPedido": "23755",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -59042,5 +59058,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T16:29:54.726Z"
+  "updatedAt": "2027-01-01T16:50:29.823Z"
 }
