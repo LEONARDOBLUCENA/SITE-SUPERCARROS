@@ -59395,6 +59395,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmydjo8c9uypicc",
+      "createdAt": "2027-01-01T22:08:33.081Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "davi",
+      "contatoCliente": "+55 11 99837-7293",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59431,5 +59447,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T22:08:16.344Z"
+  "updatedAt": "2027-01-01T22:08:34.843Z"
 }
