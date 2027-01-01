@@ -59135,6 +59135,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmydgkf8c43offv",
+      "createdAt": "2027-01-01T20:41:36.540Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "~Andreia Puiatti",
+      "contatoCliente": "+55 11 97543-9079",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59171,5 +59187,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T19:43:33.134Z"
+  "updatedAt": "2027-01-01T20:41:38.521Z"
 }
