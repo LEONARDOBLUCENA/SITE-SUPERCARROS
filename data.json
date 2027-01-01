@@ -59379,6 +59379,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmydjnugo54iya5",
+      "createdAt": "2027-01-01T22:08:15.096Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "Lara",
+      "contatoCliente": "+598 91 291 706",
+      "origem": "Vídeos",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59415,5 +59431,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T22:07:56.003Z"
+  "updatedAt": "2027-01-01T22:08:16.344Z"
 }
