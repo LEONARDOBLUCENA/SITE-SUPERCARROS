@@ -59330,6 +59330,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmydjlpek9ea83l",
+      "createdAt": "2027-01-01T22:06:35.228Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "~Daniel Miller 📲",
+      "contatoCliente": "+55 93 9144-0052",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Dúvidas",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59366,5 +59382,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T22:06:16.241Z"
+  "updatedAt": "2027-01-01T22:06:36.740Z"
 }
