@@ -59038,6 +59038,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyd8doq905hsz2",
+      "createdAt": "2027-01-01T16:52:25.329Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "Lucas Ramos Pfaender",
+      "contatoCliente": "(61) 99620-2002",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "282.15",
+      "numeroPedido": "23749",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -59074,5 +59090,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T16:51:23.528Z"
+  "updatedAt": "2027-01-01T16:52:26.727Z"
 }
