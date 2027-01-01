@@ -59555,6 +59555,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmydjtbrjli6g61",
+      "createdAt": "2027-01-01T22:12:30.799Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 47 8849-6043",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59591,5 +59607,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T22:12:10.543Z"
+  "updatedAt": "2027-01-01T22:12:32.322Z"
 }
