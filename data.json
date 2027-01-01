@@ -59491,6 +59491,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmydjs2mftzs8lr",
+      "createdAt": "2027-01-01T22:11:32.295Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "kaue",
+      "contatoCliente": "+55 21 96704-4102",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59527,5 +59543,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T22:11:18.423Z"
+  "updatedAt": "2027-01-01T22:11:33.608Z"
 }
