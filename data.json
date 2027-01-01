@@ -59539,6 +59539,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmydjsurk6c0sl7",
+      "createdAt": "2027-01-01T22:12:08.768Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "~Matheus Marsiglio",
+      "contatoCliente": "+54 9 11 2678-8172",
+      "origem": "Vídeos",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59575,5 +59591,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T22:11:57.920Z"
+  "updatedAt": "2027-01-01T22:12:10.543Z"
 }
