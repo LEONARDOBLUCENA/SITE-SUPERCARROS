@@ -59054,6 +59054,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyd8ewy1ioy8d0",
+      "createdAt": "2027-01-01T16:53:22.633Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "Vanessa Salines Damasio",
+      "contatoCliente": "(51) 98178-4156",
+      "origem": "",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "137.00",
+      "numeroPedido": "23743",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -59090,5 +59106,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T16:52:26.727Z"
+  "updatedAt": "2027-01-01T16:53:23.742Z"
 }
