@@ -59281,6 +59281,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmydjjsm1bkpaju",
+      "createdAt": "2027-01-01T22:05:06.073Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "Sem nome",
+      "contatoCliente": "+55 45 9970-1918",
+      "origem": "Outro",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "Chamado no cadastro",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59317,5 +59333,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T22:04:32.840Z"
+  "updatedAt": "2027-01-01T22:05:07.458Z"
 }
