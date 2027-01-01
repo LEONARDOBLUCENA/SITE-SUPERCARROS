@@ -59096,14 +59096,15 @@
       "nomeCliente": "mairon",
       "contatoCliente": "+55 41 9720-5864",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
-      "produtoInteresse": "",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "camaro branco",
       "dataVenda": "",
-      "valorVenda": "",
+      "valorVenda": "420.00",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2027-01-01T22:07:56.003Z"
     },
     {
       "id": "rmydca35lq4iv1x",
@@ -59414,5 +59415,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T22:07:17.760Z"
+  "updatedAt": "2027-01-01T22:07:56.003Z"
 }
