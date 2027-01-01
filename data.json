@@ -57561,14 +57561,15 @@
       "nomeCliente": "Adry",
       "contatoCliente": "+55 41 9655-8506",
       "origem": "VOLTA10",
-      "statusAtendimento": "Dúvidas",
+      "statusAtendimento": "Em negociação",
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2027-01-01T22:05:43.269Z"
     },
     {
       "id": "rmy9ar2s7714ly9",
@@ -59333,5 +59334,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T22:05:07.458Z"
+  "updatedAt": "2027-01-01T22:05:43.269Z"
 }
