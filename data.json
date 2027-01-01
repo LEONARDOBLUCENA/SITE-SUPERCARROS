@@ -59314,6 +59314,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmydjl9s5jf6dsd",
+      "createdAt": "2027-01-01T22:06:14.981Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "amanda",
+      "contatoCliente": "+55 53 9152-0865",
+      "origem": "Pontos externos",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59350,5 +59366,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T22:06:00.783Z"
+  "updatedAt": "2027-01-01T22:06:16.241Z"
 }
