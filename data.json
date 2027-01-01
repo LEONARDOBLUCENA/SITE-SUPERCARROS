@@ -59143,15 +59143,15 @@
       "nomeCliente": "~Andreia Puiatti",
       "contatoCliente": "+55 11 97543-9079",
       "origem": "WhatsApp",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "590.00",
-      "numeroPedido": "",
-      "statusPagamento": "",
+      "numeroPedido": "23795",
+      "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "gisele",
-      "updatedAt": "2027-01-01T20:42:59.288Z"
+      "updatedAt": "2027-01-01T21:36:58.803Z"
     },
     {
       "id": "rmydgld3ijlth34",
@@ -59205,5 +59205,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T20:42:59.288Z"
+  "updatedAt": "2027-01-01T21:36:58.803Z"
 }
