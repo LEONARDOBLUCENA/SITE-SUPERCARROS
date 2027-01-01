@@ -59046,14 +59046,15 @@
       "nomeCliente": "Lucas Ramos Pfaender",
       "contatoCliente": "(61) 99620-2002",
       "origem": "",
-      "statusAtendimento": "Primeiro atendimento",
+      "statusAtendimento": "Pedido finalizado",
       "produtoInteresse": "",
       "dataVenda": "",
       "valorVenda": "282.15",
       "numeroPedido": "23749",
       "statusPagamento": "Pago",
       "observacao": "",
-      "vendedora": "bruna"
+      "vendedora": "bruna",
+      "updatedAt": "2027-01-01T16:53:34.526Z"
     },
     {
       "id": "rmyd8ewy1ioy8d0",
@@ -59106,5 +59107,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T16:53:23.742Z"
+  "updatedAt": "2027-01-01T16:53:34.526Z"
 }
