@@ -59022,6 +59022,22 @@
       "statusPagamento": "Pago",
       "observacao": "",
       "vendedora": "bruna"
+    },
+    {
+      "id": "rmyd8cc0wrs0dau",
+      "createdAt": "2027-01-01T16:51:22.208Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "Rogério Eduardo De Faria Brandão",
+      "contatoCliente": "(11) 99947-5636",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "253.00",
+      "numeroPedido": "23753",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "bruna"
     }
   ],
   "siteVendas": [
@@ -59058,5 +59074,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T16:50:29.823Z"
+  "updatedAt": "2027-01-01T16:51:23.528Z"
 }
