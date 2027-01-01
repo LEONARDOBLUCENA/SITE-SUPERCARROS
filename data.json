@@ -59169,6 +59169,22 @@
       "observacao": "",
       "vendedora": "gisele",
       "updatedAt": "2027-01-01T20:42:46.306Z"
+    },
+    {
+      "id": "rmydinccjlcxgl1",
+      "createdAt": "2027-01-01T21:39:52.003Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "~Guilherme Henrique",
+      "contatoCliente": "+55 86 9419-0580",
+      "origem": "Prime Gourmet",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59205,5 +59221,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T21:36:58.803Z"
+  "updatedAt": "2027-01-01T21:39:53.536Z"
 }
