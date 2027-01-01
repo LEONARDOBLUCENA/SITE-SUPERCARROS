@@ -59427,6 +59427,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmydjqh7ggf8fjx",
+      "createdAt": "2027-01-01T22:10:17.884Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "~Audifax Franca Filho",
+      "contatoCliente": "+55 81 9719-7619",
+      "origem": "Carrinho Abandonado",
+      "statusAtendimento": "Pedido finalizado",
+      "produtoInteresse": "",
+      "dataVenda": "2027-01-01",
+      "valorVenda": "323.50",
+      "numeroPedido": "23787",
+      "statusPagamento": "Pago",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59463,5 +59479,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T22:09:04.443Z"
+  "updatedAt": "2027-01-01T22:10:19.313Z"
 }
