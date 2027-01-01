@@ -59159,14 +59159,15 @@
       "nomeCliente": "~Felipe Goulart",
       "contatoCliente": "+55 41 9766-3297",
       "origem": "Upgrade Site",
-      "statusAtendimento": "Primeiro atendimento",
-      "produtoInteresse": "",
+      "statusAtendimento": "Em negociação",
+      "produtoInteresse": "drive + 1 carona ",
       "dataVenda": "",
-      "valorVenda": "",
+      "valorVenda": "420.00",
       "numeroPedido": "",
       "statusPagamento": "",
       "observacao": "",
-      "vendedora": "gisele"
+      "vendedora": "gisele",
+      "updatedAt": "2027-01-01T20:42:46.306Z"
     }
   ],
   "siteVendas": [
@@ -59203,5 +59204,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T20:42:21.960Z"
+  "updatedAt": "2027-01-01T20:42:46.306Z"
 }
