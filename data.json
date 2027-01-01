@@ -58974,6 +58974,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyd7j6dpn0ieg0",
+      "createdAt": "2027-01-01T16:28:41.869Z",
+      "dataAtendimento": "2027-01-01",
+      "nomeCliente": "celso",
+      "contatoCliente": "+55 27 99981-5758",
+      "origem": "Agendamento",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59010,5 +59026,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T16:28:17.993Z"
+  "updatedAt": "2027-01-01T16:28:43.650Z"
 }
