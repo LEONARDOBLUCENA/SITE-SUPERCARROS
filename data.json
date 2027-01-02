@@ -59747,6 +59747,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyecjowbslp531",
+      "createdAt": "2027-01-02T11:36:50.123Z",
+      "dataAtendimento": "2027-01-02",
+      "nomeCliente": "Angelica",
+      "contatoCliente": "+55 51 9109-0951",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59783,5 +59799,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-02T11:35:51.811Z"
+  "updatedAt": "2027-01-02T11:36:51.715Z"
 }
