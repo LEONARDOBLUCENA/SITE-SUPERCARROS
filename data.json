@@ -59731,6 +59731,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyeciesg1thsl8",
+      "createdAt": "2027-01-02T11:35:50.368Z",
+      "dataAtendimento": "2027-01-02",
+      "nomeCliente": "~Matheus Martins",
+      "contatoCliente": "+55 21 97687-3139",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59767,5 +59783,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-02T11:35:08.801Z"
+  "updatedAt": "2027-01-02T11:35:51.811Z"
 }
