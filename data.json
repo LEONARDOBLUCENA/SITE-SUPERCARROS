@@ -59779,6 +59779,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyecn2bhi2905c",
+      "createdAt": "2027-01-02T11:39:27.485Z",
+      "dataAtendimento": "2027-01-02",
+      "nomeCliente": "~Iuri Daghetti Chiodelli",
+      "contatoCliente": "+55 51 9599-6697",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59815,5 +59831,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-02T11:38:20.164Z"
+  "updatedAt": "2027-01-02T11:39:28.578Z"
 }
