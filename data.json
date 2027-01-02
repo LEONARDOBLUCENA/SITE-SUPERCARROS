@@ -59651,6 +59651,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyec9t32zjeipw",
+      "createdAt": "2027-01-02T11:29:08.990Z",
+      "dataAtendimento": "2027-01-02",
+      "nomeCliente": "~Marcelly Vidal",
+      "contatoCliente": "+55 24 99964-1986",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59687,5 +59703,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-02T11:28:33.839Z"
+  "updatedAt": "2027-01-02T11:29:10.692Z"
 }
