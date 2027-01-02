@@ -59875,6 +59875,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyedcfrnz1y2xd",
+      "createdAt": "2027-01-02T11:59:11.315Z",
+      "dataAtendimento": "2027-01-02",
+      "nomeCliente": "~Artenio Braz",
+      "contatoCliente": "+55 85 8778-8331",
+      "origem": "Upgrade Site",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59911,5 +59927,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-02T11:56:06.545Z"
+  "updatedAt": "2027-01-02T11:59:13.253Z"
 }
