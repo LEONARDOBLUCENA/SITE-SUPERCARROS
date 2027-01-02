@@ -59827,6 +59827,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyed0auoc5ayiq",
+      "createdAt": "2027-01-02T11:49:45.072Z",
+      "dataAtendimento": "2027-01-02",
+      "nomeCliente": "~Ivan Josoé Farias",
+      "contatoCliente": "+55 51 8140-8805",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59863,5 +59879,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-02T11:47:35.270Z"
+  "updatedAt": "2027-01-02T11:49:46.402Z"
 }
