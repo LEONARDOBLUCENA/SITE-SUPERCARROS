@@ -59619,6 +59619,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyec6d5j6sm4bz",
+      "createdAt": "2027-01-02T11:26:28.375Z",
+      "dataAtendimento": "2026-12-31",
+      "nomeCliente": "~Marcelo Martins",
+      "contatoCliente": "+55 32 9977-3832",
+      "origem": "Vídeos",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59655,5 +59671,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-01T22:13:42.760Z"
+  "updatedAt": "2027-01-02T11:26:29.727Z"
 }
