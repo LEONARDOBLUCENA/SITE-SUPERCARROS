@@ -59811,6 +59811,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyecxh4vkzthjm",
+      "createdAt": "2027-01-02T11:47:33.247Z",
+      "dataAtendimento": "2027-01-02",
+      "nomeCliente": "~Gabriela Vanzelli",
+      "contatoCliente": "+55 44 9901-9716",
+      "origem": "",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59847,5 +59863,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-02T11:43:06.526Z"
+  "updatedAt": "2027-01-02T11:47:35.270Z"
 }
