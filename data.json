@@ -59699,6 +59699,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyech3j379f9hd",
+      "createdAt": "2027-01-02T11:34:49.119Z",
+      "dataAtendimento": "2027-01-02",
+      "nomeCliente": "~Paola Salla",
+      "contatoCliente": "+55 55 9904-0988",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59735,5 +59751,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-02T11:33:36.413Z"
+  "updatedAt": "2027-01-02T11:34:50.428Z"
 }
