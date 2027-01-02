@@ -59683,6 +59683,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyecfif9g2s4jt",
+      "createdAt": "2027-01-02T11:33:35.109Z",
+      "dataAtendimento": "2027-01-02",
+      "nomeCliente": "ceará",
+      "contatoCliente": "+55 11 94026-1999",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59719,5 +59735,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-02T11:32:43.018Z"
+  "updatedAt": "2027-01-02T11:33:36.413Z"
 }
