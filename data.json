@@ -59763,6 +59763,22 @@
       "statusPagamento": "",
       "observacao": "",
       "vendedora": "gisele"
+    },
+    {
+      "id": "rmyeclkrg0kjvri",
+      "createdAt": "2027-01-02T11:38:18.076Z",
+      "dataAtendimento": "2027-01-02",
+      "nomeCliente": "~Gabriel Rocha",
+      "contatoCliente": "+55 31 9721-4599",
+      "origem": "WhatsApp",
+      "statusAtendimento": "Primeiro atendimento",
+      "produtoInteresse": "",
+      "dataVenda": "",
+      "valorVenda": "",
+      "numeroPedido": "",
+      "statusPagamento": "",
+      "observacao": "",
+      "vendedora": "gisele"
     }
   ],
   "siteVendas": [
@@ -59799,5 +59815,5 @@
       "updatedAt": "2026-12-30T14:02:28.246Z"
     }
   ],
-  "updatedAt": "2027-01-02T11:36:51.715Z"
+  "updatedAt": "2027-01-02T11:38:20.164Z"
 }
